@@ -62,6 +62,9 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "/"
+  },
+  verification: {
+    google: "37e9YpxDEtDqcZ5CBjaZKhbPwgdVx3qCz6gyUhZrhH4"
   }
 };
 
