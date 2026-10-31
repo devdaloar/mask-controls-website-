@@ -24,9 +24,16 @@ export default function CallTracker() {
             event_label: "Phone Call Click"
           });
 
-          // 2. Dedicated custom event for GTM & GA4
+          // 2. Dedicated custom event for GTM & GA4 (supports both naming styles)
           w.dataLayer.push({
             event: "phone_call_click",
+            event_category: "Lead",
+            event_label: buttonText,
+            phone_number: telNumber,
+            call_source: window.location.pathname
+          });
+          w.dataLayer.push({
+            event: "Phone Call Click",
             event_category: "Lead",
             event_label: buttonText,
             phone_number: telNumber,

@@ -66,6 +66,16 @@ export const metadata: Metadata = {
   },
   verification: {
     google: "37e9YpxDEtDqcZ5CBjaZKhbPwgdVx3qCz6gyUhZrhH4"
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/icon.png", type: "image/png" },
+      { url: "/images/favicon.png", sizes: "512x512", type: "image/png" }
+    ],
+    apple: [
+      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" }
+    ]
   }
 };
 
