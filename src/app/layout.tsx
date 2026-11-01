@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import CallTracker from "@/components/CallTracker";
+import ChunkRecovery from "@/components/ChunkRecovery";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -115,6 +116,7 @@ export default function RootLayout({
         <Footer />
         <WhatsAppButton />
         <CallTracker />
+        <ChunkRecovery />
       </body>
     </html>
   );
