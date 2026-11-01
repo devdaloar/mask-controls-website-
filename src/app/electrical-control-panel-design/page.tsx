@@ -30,14 +30,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Custom Electrical Control Panel Design & Manufacturing | MASK Control Systems Ltd",
-  description: "UK-based engineers designing and building bespoke electrical control panels, PLC systems, motor control centres (MCC), and automated control solutions worldwide.",
+  title: "Custom Electrical Control Panel Design & Manufacture UK",
+  description: "Bespoke electrical control panel design, MCC manufacturing, and PLC integration built to BS EN 61439 standards by UK specialist engineers.",
   alternates: {
     canonical: "https://maskcontrols.com/electrical-control-panel-design/"
   },
   openGraph: {
-    title: "Custom Electrical Control Panel Design & Manufacturing | MASK Control Systems Ltd",
-    description: "UK-based engineers designing and building bespoke electrical control panels, PLC systems, and automation solutions for industrial applications worldwide.",
+    title: "Custom Electrical Control Panel Design & Manufacture UK",
+    description: "Bespoke electrical control panel design, MCC manufacturing, and PLC integration built to BS EN 61439 standards by UK specialist engineers.",
     url: "https://maskcontrols.com/electrical-control-panel-design/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

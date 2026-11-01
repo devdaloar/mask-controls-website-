@@ -41,14 +41,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Food & FMCG Automation Solutions | MASK Control Systems Ltd",
-  description: "UK-engineered automation solutions for food, beverage, and FMCG manufacturers. Hygienic washdown control panels, robotic palletizing, PLC integration, and OEE optimization worldwide.",
+  title: "Food & FMCG Automation: Hygienic Control Panels UK",
+  description: "Hygienic washdown control panels, robotic palletizing, and high-speed PLC automation engineered to boost OEE in food manufacturing.",
   alternates: {
     canonical: "https://maskcontrols.com/industries/food-fmcg-automation/"
   },
   openGraph: {
-    title: "Food & FMCG Automation Solutions | MASK Control Systems Ltd",
-    description: "UK-engineered automation solutions for food, beverage, and FMCG manufacturers. Hygienic control panels, robotic palletizing, PLC integration, and OEE optimization worldwide.",
+    title: "Food & FMCG Automation: Hygienic Control Panels UK",
+    description: "Hygienic washdown control panels, robotic palletizing, and high-speed PLC automation engineered to boost OEE in food manufacturing.",
     url: "https://maskcontrols.com/industries/food-fmcg-automation/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

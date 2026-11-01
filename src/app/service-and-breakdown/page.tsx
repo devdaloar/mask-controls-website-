@@ -38,14 +38,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Industrial Servicing, Breakdown & Technical Support | MASK Control Systems Ltd",
-  description: "Fast, reliable automation support from a UK-based engineering team—minimising downtime and keeping your production running worldwide.",
+  title: "24/7 Industrial Breakdown Support & PLC Diagnostics",
+  description: "Rapid-response industrial automation repairs, PLC diagnostics, and preventive maintenance to restore plant production fast.",
   alternates: {
     canonical: "https://maskcontrols.com/service-and-breakdown/"
   },
   openGraph: {
-    title: "Industrial Servicing, Breakdown & Technical Support | MASK Control Systems Ltd",
-    description: "Emergency breakdown response, PLC diagnostics, electrical fault finding, and preventative maintenance across the UK and worldwide.",
+    title: "24/7 Industrial Breakdown Support & PLC Diagnostics",
+    description: "Rapid-response industrial automation repairs, PLC diagnostics, and preventive maintenance to restore plant production fast.",
     url: "https://maskcontrols.com/service-and-breakdown/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

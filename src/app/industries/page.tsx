@@ -42,14 +42,14 @@ import {
 import { industriesList, servicesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Industrial Automation by Sector | Industries We Serve | MASK Control Systems Ltd",
-  description: "UK-engineered industrial automation, bespoke control panels, and PLC systems delivered across Food & FMCG, Aerospace, Defence, Pharma, Marine, Automotive, Logistics, and Water Utilities.",
+  title: "Industrial Automation Across Manufacturing Sectors",
+  description: "Tailored industrial automation, control panels, and PLC systems engineered for aerospace, automotive, food, water, and pharmaceuticals.",
   alternates: {
     canonical: "https://maskcontrols.com/industries/"
   },
   openGraph: {
-    title: "Industrial Automation by Sector | Industries We Serve | MASK Control Systems Ltd",
-    description: "UK-engineered industrial automation, bespoke control panels, and PLC systems delivered across Food & FMCG, Aerospace, Defence, Pharma, Marine, Automotive, Logistics, and Water Utilities.",
+    title: "Industrial Automation Across Manufacturing Sectors",
+    description: "Tailored industrial automation, control panels, and PLC systems engineered for aerospace, automotive, food, water, and pharmaceuticals.",
     url: "https://maskcontrols.com/industries/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

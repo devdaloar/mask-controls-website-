@@ -39,14 +39,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Unitronics PLC Programming & Automation Solutions | MASK Control Systems Ltd",
-  description: "Specialist Unitronics PLC programming, HMI integration, UniStream and Vision series automation solutions engineered in the UK and delivered worldwide.",
+  title: "Unitronics PLC Programming & HMI Control Systems UK",
+  description: "Specialist Unitronics PLC & all-in-one HMI programming. UniStream and Vision series automation, troubleshooting, and retrofit solutions.",
   alternates: {
     canonical: "https://maskcontrols.com/unitronics-plc/"
   },
   openGraph: {
-    title: "Unitronics PLC Programming & Automation Solutions | MASK Control Systems Ltd",
-    description: "Specialist Unitronics PLC programming, HMI integration, and automation solutions engineered in the UK and delivered worldwide for efficient, reliable industrial systems.",
+    title: "Unitronics PLC Programming & HMI Control Systems UK",
+    description: "Specialist Unitronics PLC & all-in-one HMI programming. UniStream and Vision series automation, troubleshooting, and retrofit solutions.",
     url: "https://maskcontrols.com/unitronics-plc/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

@@ -50,14 +50,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About MASK Control Systems | UK Industrial Automation Engineers Since 2013",
-  description: "MASK Control Systems is a UK-based industrial automation company founded in 2013. Learn about our engineering team, certifications, and the clients who trust us worldwide.",
+  title: "UK Industrial Automation Engineers & Control Specialists",
+  description: "Meet our UK industrial automation engineering team. Delivering turnkey PLC programming, bespoke control panels, and automation support since 2013.",
   alternates: {
     canonical: "https://maskcontrols.com/about/"
   },
   openGraph: {
-    title: "About MASK Control Systems | UK Industrial Automation Engineers Since 2013",
-    description: "MASK Control Systems is a UK-based industrial automation company founded in 2013. Learn about our engineering team, certifications, and the clients who trust us worldwide.",
+    title: "UK Industrial Automation Engineers & Control Specialists",
+    description: "Meet our UK industrial automation engineering team. Delivering turnkey PLC programming, bespoke control panels, and automation support since 2013.",
     url: "https://maskcontrols.com/about/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

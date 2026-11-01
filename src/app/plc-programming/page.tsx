@@ -31,14 +31,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "PLC Programming Services for Industrial Automation | MASK Control Systems Ltd",
-  description: "Custom PLC programming, control system development, and automation solutions engineered in the UK and delivered worldwide to improve efficiency, reliability, and production performance.",
+  title: "Custom PLC Programming Services | Siemens & Mitsubishi",
+  description: "Specialist PLC programming and automation software engineering in the UK. Expert logic development for Siemens, Mitsubishi, and Unitronics.",
   alternates: {
     canonical: "https://maskcontrols.com/plc-programming/"
   },
   openGraph: {
-    title: "PLC Programming Services for Industrial Automation | MASK Control Systems Ltd",
-    description: "Custom PLC programming, control system development, and automation solutions engineered in the UK and delivered worldwide.",
+    title: "Custom PLC Programming Services | Siemens & Mitsubishi",
+    description: "Specialist PLC programming and automation software engineering in the UK. Expert logic development for Siemens, Mitsubishi, and Unitronics.",
     url: "https://maskcontrols.com/plc-programming/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

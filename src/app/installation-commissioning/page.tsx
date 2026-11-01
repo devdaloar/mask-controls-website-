@@ -36,14 +36,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Industrial Installation & Commissioning Services | MASK Control Systems Ltd",
-  description: "UK-based automation engineers deliver professional installation, system commissioning, and on-site support ensuring your equipment performs from day one, worldwide.",
+  title: "Industrial Installation & Commissioning Services UK",
+  description: "Professional on-site industrial installation, SAT/FAT testing, and electrical commissioning ensuring zero-defect startup worldwide.",
   alternates: {
     canonical: "https://maskcontrols.com/installation-commissioning/"
   },
   openGraph: {
-    title: "Industrial Installation & Commissioning Services | MASK Control Systems Ltd",
-    description: "Professional industrial equipment installation, electrical hookup, PLC commissioning, and SAT validation across the UK and worldwide.",
+    title: "Industrial Installation & Commissioning Services UK",
+    description: "Professional on-site industrial installation, SAT/FAT testing, and electrical commissioning ensuring zero-defect startup worldwide.",
     url: "https://maskcontrols.com/installation-commissioning/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

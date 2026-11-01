@@ -16,14 +16,14 @@ import BlogInteractiveArchive from "@/components/blog/BlogInteractiveArchive";
 import { blogPosts } from "@/data/blog";
 
 export const metadata: Metadata = {
-  title: "Technical Blog & Industrial Automation Insights | MASK Control Systems Ltd",
-  description: "Read technical articles, engineering analysis, and industry guides on PLC programming, control panel design, systems integration, and UK manufacturing trends.",
+  title: "Industrial Automation Engineering Guides & Insights",
+  description: "Technical guides, engineering insights, and practical advice on PLC programming, control panel design, SCADA, and modern UK manufacturing.",
   alternates: {
     canonical: "https://maskcontrols.com/blog/"
   },
   openGraph: {
-    title: "Technical Blog & Industrial Automation Insights | MASK Control Systems Ltd",
-    description: "Read technical articles, engineering analysis, and industry guides on PLC programming, control panel design, and UK manufacturing trends.",
+    title: "Industrial Automation Engineering Guides & Insights",
+    description: "Technical guides, engineering insights, and practical advice on PLC programming, control panel design, SCADA, and modern UK manufacturing.",
     url: "https://maskcontrols.com/blog/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

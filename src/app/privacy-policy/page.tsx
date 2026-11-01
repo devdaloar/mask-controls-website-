@@ -18,14 +18,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | UK GDPR & Data Protection | MASK Control Systems Ltd",
-  description: "Mask Control Systems Limited's official Privacy Policy. Learn how we collect, process, and safeguard your personal and industrial project data in compliance with UK GDPR and DPA 2018.",
+  title: "Privacy Policy & UK GDPR Compliance Information",
+  description: "Read our UK GDPR compliant privacy policy explaining how we securely handle, store, and protect your personal and business inquiry data.",
   alternates: {
     canonical: "https://maskcontrols.com/privacy-policy/"
   },
   openGraph: {
-    title: "Privacy Policy | UK GDPR & Data Protection | MASK Control Systems Ltd",
-    description: "Mask Control Systems Limited's official Privacy Policy. Learn how we collect, process, and safeguard your personal and industrial project data in compliance with UK GDPR and DPA 2018.",
+    title: "Privacy Policy & UK GDPR Compliance Information",
+    description: "Read our UK GDPR compliant privacy policy explaining how we securely handle, store, and protect your personal and business inquiry data.",
     url: "https://maskcontrols.com/privacy-policy/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

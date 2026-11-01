@@ -38,14 +38,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Industrial Systems Integration Services | MASK Control Systems Ltd",
-  description: "Seamlessly connect your machinery, PLC systems, SCADA, and production processes with UK-based automation engineers delivering reliable integration solutions worldwide.",
+  title: "Industrial Systems Integration & SCADA Telemetry UK",
+  description: "Connect machinery, PLC architectures, SCADA networks, and ERP systems with seamless industrial integration services across the UK.",
   alternates: {
     canonical: "https://maskcontrols.com/systems-integration/"
   },
   openGraph: {
-    title: "Industrial Systems Integration Services | MASK Control Systems Ltd",
-    description: "Seamlessly connect your machinery, PLC systems, and production processes with UK-based automation engineers delivering reliable integration solutions worldwide.",
+    title: "Industrial Systems Integration & SCADA Telemetry UK",
+    description: "Connect machinery, PLC architectures, SCADA networks, and ERP systems with seamless industrial integration services across the UK.",
     url: "https://maskcontrols.com/systems-integration/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

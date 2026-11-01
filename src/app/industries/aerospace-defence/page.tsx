@@ -48,14 +48,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Aerospace & Defence Automation Solutions | MASK Control Systems Ltd",
-  description: "UK-engineered automation solutions for aerospace and defence manufacturers. AS9100 & DEFCON aligned PLC programming, control panels, functional safety, and systems integration worldwide.",
+  title: "Aerospace & Defence Automation: AS9100 Systems UK",
+  description: "DEFCON & AS9100 aligned automation engineering. Bespoke test rigs, GSE control panels, and high-reliability PLC systems for aerospace.",
   alternates: {
     canonical: "https://maskcontrols.com/industries/aerospace-defence/"
   },
   openGraph: {
-    title: "Aerospace & Defence Automation Solutions | MASK Control Systems Ltd",
-    description: "UK-engineered automation solutions for aerospace and defence manufacturers. AS9100 & DEFCON aligned PLC programming, control panels, functional safety, and systems integration worldwide.",
+    title: "Aerospace & Defence Automation: AS9100 Systems UK",
+    description: "DEFCON & AS9100 aligned automation engineering. Bespoke test rigs, GSE control panels, and high-reliability PLC systems for aerospace.",
     url: "https://maskcontrols.com/industries/aerospace-defence/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

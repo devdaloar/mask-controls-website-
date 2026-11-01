@@ -22,14 +22,14 @@ import {
 import TestimonialsInteractiveGrid from "@/components/testimonials/TestimonialsInteractiveGrid";
 
 export const metadata: Metadata = {
-  title: "Client Testimonials | Industrial Automation Success Stories | MASK Control Systems Ltd",
-  description: "Read client testimonials on industrial automation, PLC systems, control panel design, and turnkey engineering services delivering reliability, efficiency, and results worldwide.",
+  title: "Client Reviews & Proven Engineering Success Stories",
+  description: "Read real client reviews and testimonials on our turnkey automation, bespoke control panels, and expert PLC programming delivered on time.",
   alternates: {
     canonical: "https://maskcontrols.com/testimonials/"
   },
   openGraph: {
-    title: "Client Testimonials | Industrial Automation Success Stories | MASK Control Systems Ltd",
-    description: "Read verified client testimonials on industrial automation, PLC systems, and engineering services delivering reliability, efficiency, and results worldwide.",
+    title: "Client Reviews & Proven Engineering Success Stories",
+    description: "Read real client reviews and testimonials on our turnkey automation, bespoke control panels, and expert PLC programming delivered on time.",
     url: "https://maskcontrols.com/testimonials/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

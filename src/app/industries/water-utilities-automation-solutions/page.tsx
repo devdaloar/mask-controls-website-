@@ -52,14 +52,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Water & Utilities Automation: SCADA & Telemetry | MASK Control Systems Ltd",
-  description: "UK-engineered water and wastewater automation solutions. MCERTS and Environment Agency aligned SCADA, telemetry integration, pump station controls, and unmanned monitoring worldwide.",
+  title: "Water & Utilities Automation: SCADA & Telemetry UK",
+  description: "MCERTS and Environment Agency aligned SCADA, telemetry integration, pump station controls, and unmanned monitoring for UK water treatment.",
   alternates: {
     canonical: "https://maskcontrols.com/industries/water-utilities-automation-solutions/"
   },
   openGraph: {
-    title: "Water & Utilities Automation: SCADA & Telemetry | MASK Control Systems Ltd",
-    description: "UK-engineered water and wastewater automation solutions. MCERTS and Environment Agency aligned SCADA, telemetry integration, pump station controls, and unmanned monitoring worldwide.",
+    title: "Water & Utilities Automation: SCADA & Telemetry UK",
+    description: "MCERTS and Environment Agency aligned SCADA, telemetry integration, pump station controls, and unmanned monitoring for UK water treatment.",
     url: "https://maskcontrols.com/industries/water-utilities-automation-solutions/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

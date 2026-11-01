@@ -29,14 +29,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Industrial Automation Solutions & PLC Systems | MASK Control Systems Ltd",
-  description: "Advanced industrial automation engineering, custom PLC programming, HMI development, and control system integration designed to optimize manufacturing operations worldwide.",
+  title: "Industrial Automation Solutions & Smart PLC Systems UK",
+  description: "Expert industrial automation engineering, deterministic PLC controls, HMI development, and systems integration to boost production output.",
   alternates: {
     canonical: "https://maskcontrols.com/automation/"
   },
   openGraph: {
-    title: "Industrial Automation Solutions & PLC Systems | MASK Control Systems Ltd",
-    description: "UK-based automation specialists delivering custom PLC programming, HMI development, control system engineering, and legacy upgrades.",
+    title: "Industrial Automation Solutions & Smart PLC Systems UK",
+    description: "Expert industrial automation engineering, deterministic PLC controls, HMI development, and systems integration to boost production output.",
     url: "https://maskcontrols.com/automation/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

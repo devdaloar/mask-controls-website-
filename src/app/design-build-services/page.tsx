@@ -31,14 +31,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Bespoke Machine Design & Build Services | MASK Control Systems Ltd",
-  description: "UK-based automation engineers designing and building custom machinery, 2D/3D CAD models, proof of concepts, and turnkey industrial systems delivered worldwide.",
+  title: "Bespoke Machine Design & Build Services UK Engineers",
+  description: "UK bespoke machine design and build. From 2D/3D CAD and proof of concept to full turnkey automated machinery and plant integration.",
   alternates: {
     canonical: "https://maskcontrols.com/design-build-services/"
   },
   openGraph: {
-    title: "Bespoke Machine Design & Build Services | MASK Control Systems Ltd",
-    description: "UK-based automation engineers designing and building custom machinery and industrial systems tailored to your production requirements delivered worldwide.",
+    title: "Bespoke Machine Design & Build Services UK Engineers",
+    description: "UK bespoke machine design and build. From 2D/3D CAD and proof of concept to full turnkey automated machinery and plant integration.",
     url: "https://maskcontrols.com/design-build-services/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

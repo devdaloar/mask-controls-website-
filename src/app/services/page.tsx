@@ -27,14 +27,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Industrial Automation Services & Engineering Solutions | MASK Control Systems Ltd",
-  description: "UK-based industrial automation specialists delivering bespoke machinery design & build, custom electrical control panels, PLC programming, systems integration, and full lifecycle support worldwide.",
+  title: "Industrial Automation, PLC Programming & Panel Services",
+  description: "End-to-end industrial automation services across the UK. Custom machine design, control panels, PLC programming, and full lifecycle support.",
   alternates: {
     canonical: "https://maskcontrols.com/services/"
   },
   openGraph: {
-    title: "Industrial Automation Services & Engineering Solutions | MASK Control Systems Ltd",
-    description: "Bespoke engineering, PLC systems, control panel design, and full project lifecycle support to manufacturers worldwide.",
+    title: "Industrial Automation, PLC Programming & Panel Services",
+    description: "End-to-end industrial automation services across the UK. Custom machine design, control panels, PLC programming, and full lifecycle support.",
     url: "https://maskcontrols.com/services/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

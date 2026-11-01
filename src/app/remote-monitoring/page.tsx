@@ -40,14 +40,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Industrial Remote Monitoring & Smart Automation Solutions | MASK Control Systems Ltd",
-  description: "Monitor, analyse, and optimise your production systems in real time with secure, cloud-based remote monitoring solutions engineered in the UK, deployed worldwide.",
+  title: "Industrial Remote Monitoring & Smart IIoT Telemetry",
+  description: "Secure cloud-based remote monitoring, real-time telemetry, and predictive maintenance for industrial plants to eliminate downtime.",
   alternates: {
     canonical: "https://maskcontrols.com/remote-monitoring/"
   },
   openGraph: {
-    title: "Industrial Remote Monitoring & Smart Automation Solutions | MASK Control Systems Ltd",
-    description: "Monitor, analyse, and optimise your production systems in real time with secure, cloud-based remote monitoring solutions engineered in the UK, deployed worldwide.",
+    title: "Industrial Remote Monitoring & Smart IIoT Telemetry",
+    description: "Secure cloud-based remote monitoring, real-time telemetry, and predictive maintenance for industrial plants to eliminate downtime.",
     url: "https://maskcontrols.com/remote-monitoring/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

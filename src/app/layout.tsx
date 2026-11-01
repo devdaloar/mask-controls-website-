@@ -24,10 +24,10 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://maskcontrols.com"),
   title: {
-    default: "Industrial Automation Experts | End-to-End Bespoke Systems | MASK Control Systems",
-    template: "%s | MASK Control Systems Limited"
+    default: "Bespoke Industrial Automation & PLC Systems | MASK Controls",
+    template: "%s"
   },
-  description: "Industrial automation solutions with end-to-end bespoke systems. Reduce downtime, cut costs, and scale production across the UK and worldwide.",
+  description: "UK bespoke industrial automation solutions, PLC programming, and control panels. Reduce downtime and scale production with turnkey engineering.",
   keywords: [
     "industrial automation UK",
     "bespoke machinery manufacturer",
@@ -44,8 +44,8 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://maskcontrols.com/",
     siteName: "Mask Control Systems Limited",
-    title: "Industrial Automation Experts | End-to-End Bespoke Systems",
-    description: "Industrial automation solutions with end-to-end bespoke systems. Reduce downtime, cut costs, and scale production across the UK and worldwide.",
+    title: "Bespoke Industrial Automation & PLC Systems | MASK Controls",
+    description: "UK bespoke industrial automation solutions, PLC programming, and control panels. Reduce downtime and scale production with turnkey engineering.",
     images: [
       {
         url: "/images/hero-automation.jpg",
@@ -57,12 +57,12 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Industrial Automation Experts | End-to-End Bespoke Systems",
-    description: "Industrial automation solutions with end-to-end bespoke systems. Reduce downtime, cut costs, and scale production across the UK and worldwide.",
+    title: "Bespoke Industrial Automation & PLC Systems | MASK Controls",
+    description: "UK bespoke industrial automation solutions, PLC programming, and control panels. Reduce downtime and scale production with turnkey engineering.",
     images: ["/images/hero-automation.jpg"]
   },
   alternates: {
-    canonical: "/"
+    canonical: "https://maskcontrols.com/"
   },
   verification: {
     google: "37e9YpxDEtDqcZ5CBjaZKhbPwgdVx3qCz6gyUhZrhH4"

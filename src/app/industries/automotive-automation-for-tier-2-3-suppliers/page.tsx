@@ -52,14 +52,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Automotive Automation for Tier 2/3 Suppliers | MASK Control Systems Ltd",
-  description: "UK-engineered automotive automation solutions for Tier 2 and Tier 3 suppliers. IATF 16949 compliant PLC programming, PPAP readiness, Cpk process stability, and assembly integration worldwide.",
+  title: "Automotive Automation for Tier 2 & Tier 3 Suppliers",
+  description: "IATF 16949 compliant PLC programming, PPAP readiness, and automated assembly solutions engineered for UK automotive component suppliers.",
   alternates: {
     canonical: "https://maskcontrols.com/industries/automotive-automation-for-tier-2-3-suppliers/"
   },
   openGraph: {
-    title: "Automotive Automation for Tier 2/3 Suppliers | MASK Control Systems Ltd",
-    description: "UK-engineered automotive automation solutions for Tier 2 and Tier 3 suppliers. IATF 16949 compliant PLC programming, PPAP readiness, Cpk process stability, and assembly integration worldwide.",
+    title: "Automotive Automation for Tier 2 & Tier 3 Suppliers",
+    description: "IATF 16949 compliant PLC programming, PPAP readiness, and automated assembly solutions engineered for UK automotive component suppliers.",
     url: "https://maskcontrols.com/industries/automotive-automation-for-tier-2-3-suppliers/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

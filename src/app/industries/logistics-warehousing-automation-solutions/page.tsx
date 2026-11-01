@@ -55,14 +55,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Logistics & Warehousing Automation Solutions | MASK Control Systems Ltd",
-  description: "UK-engineered logistics and warehouse automation solutions. Seamless conveyor control, AGV integration, WMS connectivity, and high-speed sortation systems worldwide.",
+  title: "Logistics & Warehouse Automation: AGV & Conveyors",
+  description: "End-to-end warehouse automation, high-speed sortation, AGV integration, and WMS connected conveyor controls for UK distribution hubs.",
   alternates: {
     canonical: "https://maskcontrols.com/industries/logistics-warehousing-automation-solutions/"
   },
   openGraph: {
-    title: "Logistics & Warehousing Automation Solutions | MASK Control Systems Ltd",
-    description: "UK-engineered logistics and warehouse automation solutions. Seamless conveyor control, AGV integration, WMS connectivity, and high-speed sortation systems worldwide.",
+    title: "Logistics & Warehouse Automation: AGV & Conveyors",
+    description: "End-to-end warehouse automation, high-speed sortation, AGV integration, and WMS connected conveyor controls for UK distribution hubs.",
     url: "https://maskcontrols.com/industries/logistics-warehousing-automation-solutions/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

@@ -52,14 +52,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Pharmaceutical & Medical Automation Solutions | MASK Control Systems Ltd",
-  description: "UK-engineered automation solutions for pharmaceutical and medical device manufacturers. GMP, GAMP, and FDA 21 CFR Part 11 compliant clean-room PLC systems, control panels, and data integrity.",
+  title: "Pharma & Medical Automation: GAMP 5 & 21 CFR Part 11",
+  description: "Cleanroom automation, GAMP 5 validation, batch control, and 21 CFR Part 11 compliant PLC systems for pharmaceutical manufacturers.",
   alternates: {
     canonical: "https://maskcontrols.com/industries/pharmaceutical-medical/"
   },
   openGraph: {
-    title: "Pharmaceutical & Medical Automation Solutions | MASK Control Systems Ltd",
-    description: "UK-engineered automation solutions for pharmaceutical and medical device manufacturers. GMP, GAMP, and FDA 21 CFR Part 11 compliant clean-room PLC systems, control panels, and data integrity.",
+    title: "Pharma & Medical Automation: GAMP 5 & 21 CFR Part 11",
+    description: "Cleanroom automation, GAMP 5 validation, batch control, and 21 CFR Part 11 compliant PLC systems for pharmaceutical manufacturers.",
     url: "https://maskcontrols.com/industries/pharmaceutical-medical/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

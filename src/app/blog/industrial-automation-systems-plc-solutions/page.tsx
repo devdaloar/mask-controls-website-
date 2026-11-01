@@ -26,14 +26,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Industrial Automation Systems: A Complete Guide to Efficiency, PLC Solutions & Modern Manufacturing | MASK Control Systems Ltd",
-  description: "A complete technical guide to industrial automation systems, PLC architecture, deterministic controls, SCADA telemetry, and legacy plant modernization.",
+  title: "Industrial Automation Systems: PLC & Factory Guide",
+  description: "A complete technical guide to industrial automation systems, PLC architecture, deterministic controls, and modern factory efficiency.",
   alternates: {
     canonical: "https://maskcontrols.com/blog/industrial-automation-systems-plc-solutions/"
   },
   openGraph: {
-    title: "Industrial Automation Systems: A Complete Guide to Efficiency, PLC Solutions & Modern Manufacturing | MASK Control Systems Ltd",
-    description: "A complete technical guide to industrial automation systems, PLC architecture, deterministic controls, SCADA telemetry, and legacy plant modernization.",
+    title: "Industrial Automation Systems: PLC & Factory Guide",
+    description: "A complete technical guide to industrial automation systems, PLC architecture, deterministic controls, and modern factory efficiency.",
     url: "https://maskcontrols.com/blog/industrial-automation-systems-plc-solutions/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

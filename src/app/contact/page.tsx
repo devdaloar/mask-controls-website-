@@ -43,14 +43,14 @@ import {
 import ContactForm from "@/components/contact/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact MASK Control Systems Ltd | UK Industrial Automation Engineers",
-  description: "Get in touch with MASK Control Systems Ltd. Call +44 7412 999343 or submit technical specifications for control panel builds, PLC systems, and turnkey automation worldwide.",
+  title: "Contact Automation Engineers | Free Technical Review",
+  description: "Speak with UK automation engineers. Call +44 7412 999343 or submit technical drawings for custom control panels and PLC engineering quotes.",
   alternates: {
     canonical: "https://maskcontrols.com/contact/"
   },
   openGraph: {
-    title: "Contact MASK Control Systems Ltd | UK Industrial Automation Engineers",
-    description: "Get in touch with MASK Control Systems Ltd. Call +44 7412 999343 or submit technical specifications for control panel builds, PLC systems, and turnkey automation worldwide.",
+    title: "Contact Automation Engineers | Free Technical Review",
+    description: "Speak with UK automation engineers. Call +44 7412 999343 or submit technical drawings for custom control panels and PLC engineering quotes.",
     url: "https://maskcontrols.com/contact/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

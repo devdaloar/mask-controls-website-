@@ -47,14 +47,14 @@ import {
 import ProjectsInteractiveGrid, { ProjectItem } from "@/components/projects/ProjectsInteractiveGrid";
 
 export const metadata: Metadata = {
-  title: "Industrial Automation Projects & Engineering Case Studies | MASK Control Systems Ltd",
-  description: "Explore real-world industrial automation projects including custom control panels, PLC systems, telemetry test rigs, and bespoke machinery engineered across the UK and worldwide.",
+  title: "Industrial Automation Case Studies & Engineering Work",
+  description: "Explore proven automation projects, custom control panel builds, telemetry test rigs, and PLC integrations engineered across the UK.",
   alternates: {
     canonical: "https://maskcontrols.com/projects/"
   },
   openGraph: {
-    title: "Industrial Automation Projects & Engineering Case Studies | MASK Control Systems Ltd",
-    description: "Explore real-world industrial automation projects including custom control panels, PLC systems, telemetry test rigs, and bespoke machinery engineered across the UK and worldwide.",
+    title: "Industrial Automation Case Studies & Engineering Work",
+    description: "Explore proven automation projects, custom control panel builds, telemetry test rigs, and PLC integrations engineered across the UK.",
     url: "https://maskcontrols.com/projects/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

@@ -53,14 +53,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Marine Automation Systems & Offshore Vessel Control | MASK Control Systems Ltd",
-  description: "UK-engineered marine automation solutions and offshore vessel control systems. DNV-aligned, IP68/IP69K corrosion-resistant PLC panels, propulsion integration, and bridge telemetry worldwide.",
+  title: "Marine Automation Systems & Offshore Vessel Controls",
+  description: "Class-compliant marine automation, offshore vessel control panels, engine telemetry, and winch monitoring engineered for harsh environments.",
   alternates: {
     canonical: "https://maskcontrols.com/industries/marine-automation-systems/"
   },
   openGraph: {
-    title: "Marine Automation Systems & Offshore Vessel Control | MASK Control Systems Ltd",
-    description: "UK-engineered marine automation solutions and offshore vessel control systems. DNV-aligned, IP68/IP69K corrosion-resistant PLC panels, propulsion integration, and bridge telemetry worldwide.",
+    title: "Marine Automation Systems & Offshore Vessel Controls",
+    description: "Class-compliant marine automation, offshore vessel control panels, engine telemetry, and winch monitoring engineered for harsh environments.",
     url: "https://maskcontrols.com/industries/marine-automation-systems/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

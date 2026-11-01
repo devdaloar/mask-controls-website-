@@ -38,14 +38,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Siemens PLC Programming & Automation Solutions | MASK Control Systems Ltd",
-  description: "Expert Siemens PLC programming, control system design, TIA Portal development, and migration solutions engineered in the UK and delivered worldwide.",
+  title: "Siemens PLC Programming & TIA Portal Automation UK",
+  description: "Expert Siemens S7-1200, S7-1500, and TIA Portal programming. Control system migration, diagnostics, and legacy upgrades across the UK.",
   alternates: {
     canonical: "https://maskcontrols.com/siemens-plc/"
   },
   openGraph: {
-    title: "Siemens PLC Programming & Automation Solutions | MASK Control Systems Ltd",
-    description: "Expert Siemens PLC programming, control system design, and automation solutions engineered in the UK and delivered worldwide for reliable, high-performance industrial systems.",
+    title: "Siemens PLC Programming & TIA Portal Automation UK",
+    description: "Expert Siemens S7-1200, S7-1500, and TIA Portal programming. Control system migration, diagnostics, and legacy upgrades across the UK.",
     url: "https://maskcontrols.com/siemens-plc/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

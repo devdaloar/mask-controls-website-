@@ -38,14 +38,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Mitsubishi PLC Programming & Automation Solutions | MASK Control Systems Ltd",
-  description: "Specialist Mitsubishi PLC programming, MELSEC control system design, GX Works development, and automation solutions engineered in the UK and delivered worldwide.",
+  title: "Mitsubishi PLC Programming & MELSEC Automation UK",
+  description: "Specialist Mitsubishi PLC programming, GX Works engineering, and MELSEC control system integration for reliable factory automation.",
   alternates: {
     canonical: "https://maskcontrols.com/mitsubishi-plc/"
   },
   openGraph: {
-    title: "Mitsubishi PLC Programming & Automation Solutions | MASK Control Systems Ltd",
-    description: "Specialist Mitsubishi PLC programming, control system design, and automation solutions engineered in the UK and delivered worldwide for reliable, high-performance industrial systems.",
+    title: "Mitsubishi PLC Programming & MELSEC Automation UK",
+    description: "Specialist Mitsubishi PLC programming, GX Works engineering, and MELSEC control system integration for reliable factory automation.",
     url: "https://maskcontrols.com/mitsubishi-plc/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",

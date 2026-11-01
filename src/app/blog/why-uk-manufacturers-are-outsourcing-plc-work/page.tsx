@@ -25,14 +25,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Why UK Manufacturers Are Outsourcing PLC Work in 2026 | MASK Control Systems Ltd",
-  description: "An in-depth analysis of the UK engineering skills gap, 61,000 manufacturing vacancies, and why plants are outsourcing PLC programming and control panel design.",
+  title: "Why UK Manufacturers Outsource PLC Engineering in 2026",
+  description: "Analysis of the UK engineering skills gap, 61,000 vacancies, and why manufacturing plants are outsourcing PLC programming and panel builds.",
   alternates: {
     canonical: "https://maskcontrols.com/blog/why-uk-manufacturers-are-outsourcing-plc-work/"
   },
   openGraph: {
-    title: "Why UK Manufacturers Are Outsourcing PLC Work in 2026 | MASK Control Systems Ltd",
-    description: "An in-depth analysis of the UK engineering skills gap, 61,000 manufacturing vacancies, and why plants are outsourcing PLC programming and control panel design.",
+    title: "Why UK Manufacturers Outsource PLC Engineering in 2026",
+    description: "Analysis of the UK engineering skills gap, 61,000 vacancies, and why manufacturing plants are outsourcing PLC programming and panel builds.",
     url: "https://maskcontrols.com/blog/why-uk-manufacturers-are-outsourcing-plc-work/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",
