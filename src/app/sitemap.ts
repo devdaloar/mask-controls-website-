@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/remote-monitoring/',
     '/service-and-breakdown/',
     '/siemens-plc/',
+    '/schneider-electric-plc/',
     '/mitsubishi-plc/',
     '/unitronics-plc/',
     '/industries/',

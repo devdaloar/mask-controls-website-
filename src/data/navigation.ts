@@ -55,6 +55,11 @@ export const plcBrands: NavItem[] = [
     description: "TIA Portal, S7-1200, S7-1500, WinCC, Profinet architecture."
   },
   {
+    title: "Schneider Electric PLC Systems",
+    href: "/schneider-electric-plc/",
+    description: "Modicon M221, M241, M251, M262, M580, EcoStruxure machine automation."
+  },
+  {
     title: "Mitsubishi PLC Systems",
     href: "/mitsubishi-plc/",
     description: "iQ-R, iQ-F, FX Series, GX Works, GOT HMI solutions."
