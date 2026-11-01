@@ -113,22 +113,7 @@ export default function ElectricalControlPanelDesignPage() {
           <div className="absolute -top-24 -left-24 w-[500px] h-[500px] bg-[#6DA7BF]/15 blur-[120px] rounded-full pointer-events-none" />
           <div className="absolute -bottom-24 -right-24 w-[500px] h-[500px] bg-[#6DA7BF]/10 blur-[140px] rounded-full pointer-events-none" />
 
-          {/* Breadcrumb Navigation */}
-          <nav aria-label="Breadcrumb" className="relative mb-6">
-            <ol className="flex items-center gap-2 text-xs text-slate-400">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">Home</Link>
-              </li>
-              <li><ChevronRight className="w-3.5 h-3.5 text-slate-500" /></li>
-              <li>
-                <Link href="/services/" className="hover:text-white transition-colors">Services</Link>
-              </li>
-              <li><ChevronRight className="w-3.5 h-3.5 text-slate-500" /></li>
-              <li className="text-[#6DA7BF] font-medium" aria-current="page">Electrical Control Panels</li>
-            </ol>
-          </nav>
-
-          <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div className="relative grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
             {/* Left Content Column */}
             <div className="lg:col-span-7 space-y-6">

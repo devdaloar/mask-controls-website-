@@ -164,18 +164,7 @@ export default function WhyOutsourcePlcBlogPage() {
           {/* Radial Ambient Glow */}
           <div className="absolute -top-24 -left-24 w-[500px] h-[500px] bg-[#6DA7BF]/12 blur-[120px] rounded-full pointer-events-none" />
 
-          {/* Breadcrumbs */}
-          <nav aria-label="Breadcrumb" className="relative z-10 flex items-center space-x-2 text-xs text-slate-400 mb-6">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <Link href="/blog/" className="hover:text-white transition-colors">Technical Blog</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <span className="text-[#6DA7BF] font-medium truncate max-w-[200px] sm:max-w-none">
-              Why UK Manufacturers Are Outsourcing PLC Work
-            </span>
-          </nav>
-
-          <div className="relative z-10 max-w-4xl space-y-5">
+<div className="relative z-10 max-w-4xl space-y-5">
             {/* Category & Metadata Pill */}
             <div className="flex flex-wrap items-center gap-3">
               <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#6DA7BF]/10 border border-[#6DA7BF]/20 text-[#6DA7BF] text-xs font-bold uppercase tracking-wider">

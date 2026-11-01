@@ -111,14 +111,7 @@ export default function PrivacyPolicyPage() {
           {/* Radial Ambient Glow */}
           <div className="absolute -top-24 -left-24 w-[500px] h-[500px] bg-[#6DA7BF]/12 blur-[120px] rounded-full pointer-events-none" />
 
-          {/* Breadcrumbs */}
-          <nav aria-label="Breadcrumb" className="relative z-10 flex items-center space-x-2 text-xs text-slate-400 mb-6">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <span className="text-[#6DA7BF] font-medium">Privacy Policy</span>
-          </nav>
-
-          <div className="relative z-10 max-w-3xl space-y-5">
+<div className="relative z-10 max-w-3xl space-y-5">
             {/* Status Pill */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-[#6DA7BF] backdrop-blur-md">
               <ShieldCheck className="w-4 h-4 text-[#6DA7BF]" />
