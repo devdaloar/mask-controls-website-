@@ -537,7 +537,7 @@ export default function IndustrialAutomationGuidePage() {
             </div>
 
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Automation is never just about purchasing machines in isolation — it requires connecting disparate subsystems into one harmonious, synchronized plant architecture. Without seamless <Link href="/systems-integration/" className="text-[#6DA7BF] underline">systems integration</Link>, islands of automation emerge that cause communication bottlenecks, inconsistent data, and operational blind spots.
+              Automation is never just about purchasing machines in isolation; it requires connecting disparate subsystems into one harmonious, synchronized plant architecture. Without seamless <Link href="/systems-integration/" className="text-[#6DA7BF] underline">systems integration</Link>, islands of automation emerge that cause communication bottlenecks, inconsistent data, and operational blind spots.
             </p>
 
             <div className="p-6 rounded-2xl bg-gradient-to-r from-[#0C121C] to-[#121E2E] border border-white/10 space-y-4">
@@ -654,7 +654,7 @@ export default function IndustrialAutomationGuidePage() {
             </h2>
 
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Industrial automation is no longer an optional upgrade reserved for mega-corporations — it has become an indispensable requirement for survival and growth across modern UK manufacturing. By implementing robust PLC architectures, integrating connected fieldbuses, and embracing real-time monitoring, businesses safeguard uptime, cut operational costs, and build a resilient foundation for the next decade of production.
+              Industrial automation is no longer an optional upgrade reserved for mega-corporations; it has become an indispensable requirement for survival and growth across modern UK manufacturing. By implementing robust PLC architectures, integrating connected fieldbuses, and embracing real-time monitoring, businesses safeguard uptime, cut operational costs, and build a resilient foundation for the next decade of production.
             </p>
 
             <div className="rounded-2xl bg-[#0C121C] border border-white/10 p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">

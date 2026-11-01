@@ -254,7 +254,7 @@ export default function ElectricalControlPanelDesignPage() {
                 What We Do
               </h3>
               <p className="text-slate-300 text-xs sm:text-sm leading-relaxed font-light">
-                We deliver complete control panel solutions—from design and engineering through to build, testing, and integration.
+                We deliver complete control panel solutions, from design and engineering through to build, testing, and integration.
               </p>
               <p className="text-slate-400 text-xs sm:text-sm leading-relaxed font-light">
                 Our panels are designed to meet your exact technical requirements, ensuring optimal performance, long-term durability, and full compatibility with your wider automation systems.
@@ -639,7 +639,7 @@ export default function ElectricalControlPanelDesignPage() {
               Our Bespoke Engineering Approach
             </h2>
             <p className="text-slate-300 text-sm sm:text-base font-light leading-relaxed">
-              Every control panel we build is fully customised—designed from the ground up around your exact application, not adapted from a generic template.
+              Every control panel we build is fully customised, designed from the ground up around your exact application, not adapted from a generic template.
             </p>
           </div>
 
@@ -882,7 +882,7 @@ export default function ElectricalControlPanelDesignPage() {
               </div>
               <h3 className="text-sm font-bold text-white mb-1.5">Fully Custom Electrical Panels</h3>
               <p className="text-xs text-slate-400 font-light leading-relaxed">
-                Engineered specifically for your machine envelope, environment, and throughput targets—zero generic templates.
+                Engineered specifically for your machine envelope, environment, and throughput targets with zero generic templates.
               </p>
             </div>
 

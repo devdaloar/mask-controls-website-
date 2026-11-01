@@ -531,7 +531,7 @@ export default function PharmaceuticalMedicalAutomationPage() {
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Preserving the Validated State</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Once a facility is validated, every system change—whether a software update or a hardware modification—must preserve that validated state under strict change control.
+                Once a facility is validated, every system change (whether a software update or a hardware modification) must preserve that validated state under strict change control.
               </p>
             </div>
 
@@ -789,7 +789,7 @@ export default function PharmaceuticalMedicalAutomationPage() {
               </p>
 
               <p className="text-sm text-slate-300 leading-relaxed">
-                We also design around GMP requirements, ensuring that any change made to a system—whether during initial commissioning or years later during an upgrade—preserves the facility&apos;s validated state rather than putting it at risk.
+                We also design around GMP requirements, ensuring that any change made to a system, whether during initial commissioning or years later during an upgrade, preserves the facility&apos;s validated state rather than putting it at risk.
               </p>
 
               <p className="text-sm text-slate-300 leading-relaxed">

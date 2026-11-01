@@ -239,7 +239,7 @@ export default function ServiceAndBreakdownPage() {
     },
     {
       title: "Accurate Diagnosis",
-      desc: "We focus on pinpointing the true root cause with calibrated diagnostic tools—never applying temporary band-aid fixes.",
+      desc: "We focus on pinpointing the true root cause with calibrated diagnostic tools, never applying temporary band-aid fixes.",
       icon: Search
     },
     {
@@ -336,7 +336,7 @@ export default function ServiceAndBreakdownPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 font-light leading-relaxed mb-8 max-w-2xl">
-                Fast, reliable automation support from a UK-based engineering team—minimising downtime and keeping your production running worldwide.
+                Fast, reliable automation support from a UK-based engineering team, minimising downtime and keeping your production running worldwide.
               </p>
 
               {/* CTAs */}
@@ -438,7 +438,7 @@ export default function ServiceAndBreakdownPage() {
               </p>
 
               <p className="text-slate-400 text-sm leading-relaxed">
-                As a UK-based automation engineering company with global reach, we support clients both on-site and remotely—ensuring reliable performance wherever your equipment is located.
+                As a UK-based automation engineering company with global reach, we support clients both on-site and remotely, ensuring reliable performance wherever your equipment is located.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
@@ -773,7 +773,7 @@ export default function ServiceAndBreakdownPage() {
               Service &amp; Maintenance Options
             </h2>
             <p className="text-slate-400 text-sm mt-2 font-light">
-              Tailored service engagement models—from one-off emergency interventions to comprehensive multi-site SLAs.
+              Tailored service engagement models, from one-off emergency interventions to comprehensive multi-site SLAs.
             </p>
           </div>
 

@@ -855,7 +855,7 @@ export default function HomePage() {
                   Remote Monitoring & Smart Systems
                 </h2>
                 <p className="text-slate-300 text-sm font-light leading-relaxed">
-                  Our advanced monitoring solutions give you full control over your operations. Stay connected to your production—anytime, anywhere.
+                  Our advanced monitoring solutions give you full control over your operations. Stay connected to your production, anytime, anywhere.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-200 pt-2">
@@ -923,7 +923,7 @@ export default function HomePage() {
               Why Choose MASK Control Systems
             </h2>
             <p className="text-slate-400 text-sm mt-2 font-light">
-              We focus on long-term reliability, performance, and partnership—not just project delivery.
+              We focus on long-term reliability, performance, and partnership, not just project delivery.
             </p>
           </div>
 

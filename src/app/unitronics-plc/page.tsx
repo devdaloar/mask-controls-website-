@@ -470,7 +470,7 @@ export default function UnitronicsPlcPage() {
               </p>
 
               <p className="text-slate-400 text-sm leading-relaxed">
-                Unitronics PLC systems combine control and HMI functionality into a single, powerful platform—offering a cost-effective and efficient solution for many automation applications.
+                Unitronics PLC systems combine control and HMI functionality into a single, powerful platform, offering a cost-effective and efficient solution for many automation applications.
               </p>
 
               <p className="text-slate-400 text-sm leading-relaxed">

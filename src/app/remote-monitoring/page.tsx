@@ -439,7 +439,7 @@ export default function RemoteMonitoringPage() {
               </p>
 
               <p className="text-slate-400 text-sm leading-relaxed">
-                Modern manufacturing requires more than just automation—it requires insight. Our remote monitoring systems allow you to track performance, detect faults early, and respond quickly to issues, reducing downtime and improving operational efficiency.
+                Modern manufacturing requires more than just automation; it requires insight. Our remote monitoring systems allow you to track performance, detect faults early, and respond quickly to issues, reducing downtime and improving operational efficiency.
               </p>
 
               <p className="text-slate-400 text-sm leading-relaxed">

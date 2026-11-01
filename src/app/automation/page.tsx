@@ -724,7 +724,7 @@ export default function AutomationPage() {
               Benefits of Industrial Automation
             </h3>
             <p className="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">
-              Automation is not just about replacing labour—it builds scalable operational resilience:
+              Automation is not just about replacing labour; it builds scalable operational resilience:
             </p>
 
             <div className="space-y-4">

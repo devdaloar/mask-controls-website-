@@ -564,7 +564,7 @@ export default function AerospaceDefenceAutomationPage() {
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Discretion &amp; Strict Information Security</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Many aerospace and defence projects involve classified or sensitive IP. Manufacturers require an engineering partner who treats confidentiality as foundational—from data encryption to vetted on-site personnel.
+                Many aerospace and defence projects involve classified or sensitive IP. Manufacturers require an engineering partner who treats confidentiality as foundational, from data encryption to vetted on-site personnel.
               </p>
             </div>
           </div>
@@ -619,7 +619,7 @@ export default function AerospaceDefenceAutomationPage() {
               </p>
 
               <p className="text-sm text-slate-300 leading-relaxed">
-                The South West of England, where MASK is headquartered in Cullompton, Devon, is a particularly dense engineering region for this sector—home to a large concentration of aerospace engineers and a long-standing supply chain built around major defence and aviation programs.
+                The South West of England, where MASK is headquartered in Cullompton, Devon, is a particularly dense engineering region for this sector, home to a large concentration of aerospace engineers and a long-standing supply chain built around major defence and aviation programs.
               </p>
 
               <div className="p-5 rounded-2xl bg-[#0C121C] border border-white/10 space-y-3">

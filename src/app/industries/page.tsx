@@ -223,7 +223,7 @@ export default function IndustriesHubPage() {
   const crossSectorChallenges = [
     {
       title: "Regulatory Compliance & Auditability",
-      desc: "Every sector has strict regulatory requirements—from FDA and BRCGS in food to GAMP 5 in pharma and Lloyd's in marine. We engineer full traceability and formal documentation into every system."
+      desc: "Every sector has strict regulatory requirements, from FDA and BRCGS in food to GAMP 5 in pharma and Lloyd's in marine. We engineer full traceability and formal documentation into every system."
     },
     {
       title: "Obsolescence Management & Modernization",

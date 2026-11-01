@@ -436,7 +436,7 @@ export default function MitsubishiPlcPage() {
               </p>
 
               <p className="text-slate-400 text-sm leading-relaxed">
-                Mitsubishi PLC systems are known for their reliability, speed, and precision—making them ideal for demanding automation environments. Our engineers design, program, and integrate Mitsubishi-based control systems tailored to your production requirements.
+                Mitsubishi PLC systems are known for their reliability, speed, and precision, making them ideal for demanding automation environments. Our engineers design, program, and integrate Mitsubishi-based control systems tailored to your production requirements.
               </p>
 
               <p className="text-slate-400 text-sm leading-relaxed">

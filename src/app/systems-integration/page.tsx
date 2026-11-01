@@ -277,7 +277,7 @@ export default function SystemsIntegrationPage() {
       problem: "Fragmented Data Silos & Manual Entry",
       problemDetail: "Production numbers, quality metrics, and maintenance logs reside in separate, uncoordinated systems.",
       benefit: "Automated Data Flow & ERP Bridges",
-      benefitDetail: "Real-time automated logging into databases, MES, and reporting tools—guaranteeing 100% data integrity and zero manual paperwork."
+      benefitDetail: "Real-time automated logging into databases, MES, and reporting tools, guaranteeing 100% data integrity and zero manual paperwork."
     }
   ];
 
@@ -533,7 +533,7 @@ export default function SystemsIntegrationPage() {
               Complete End-to-End Systems Integration
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-3 font-light leading-relaxed">
-              We integrate new and existing systems into a unified automation environment—ensuring seamless communication, reliable data flow, and efficient operation across your entire production process.
+              We integrate new and existing systems into a unified automation environment, ensuring seamless communication, reliable data flow, and efficient operation across your entire production process.
             </p>
             <p className="text-slate-400 text-xs sm:text-sm mt-2">
               Our integration services cover PLC systems, control panels, bespoke machinery, and industrial communication networks.

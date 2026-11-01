@@ -290,7 +290,7 @@ export default function LogisticsWarehousingAutomationPage() {
       title: "Robotic Palletizing & End-of-Line Cells",
       subtitle: "High-Speed Multi-Line Articulated Robot Palletizing",
       image: "/images/Robotic Palletizing & End-of-Line Automation.jpg",
-      desc: "Bespoke robotic palletizing cells engineered to handle varied packaging formats—cartons, crates, shrink-wrapped bundles, and pails. Integrated with automatic pallet dispensers, slip-sheet applicators, stretch wrappers, and barcode label verification.",
+      desc: "Bespoke robotic palletizing cells engineered to handle varied packaging formats including cartons, crates, shrink-wrapped bundles, and pails. Integrated with automatic pallet dispensers, slip-sheet applicators, stretch wrappers, and barcode label verification.",
       tags: ["Multi-Axis Robots", "Vacuum / Mechanical Grippers", "Automatic Stretch Wrapping", "Safety Fencing & Light Curtains"]
     },
     {
@@ -552,7 +552,7 @@ export default function LogisticsWarehousingAutomationPage() {
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Disconnected Systems Strain</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                When conveyors, AGVs, and WMS software run in isolation, fragmentation slows response time and caps throughput—especially during holiday order surges.
+                When conveyors, AGVs, and WMS software run in isolation, fragmentation slows response time and caps throughput, especially during holiday order surges.
               </p>
             </div>
 

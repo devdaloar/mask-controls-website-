@@ -327,7 +327,7 @@ export default function PrivacyPolicyPage() {
               <strong className="text-white font-semibold">We do not sell, rent, trade, or monetize your personal or industrial data under any circumstances.</strong>
             </p>
             <p className="text-xs sm:text-sm text-slate-400">
-              We only share relevant information with vetted operational partners where essential for project fulfillment — such as specialist freight carriers delivering control cabinets, secure cloud infrastructure providers (Cloudflare), or independent UK quality registrars auditing our ISO 9001/17025 accreditations under binding non-disclosure agreements.
+              We only share relevant information with vetted operational partners where essential for project fulfillment, such as specialist freight carriers delivering control cabinets, secure cloud infrastructure providers (Cloudflare), or independent UK quality registrars auditing our ISO 9001/17025 accreditations under binding non-disclosure agreements.
             </p>
           </div>
 

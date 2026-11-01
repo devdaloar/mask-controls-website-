@@ -245,7 +245,7 @@ export default function WaterUtilitiesAutomationPage() {
       id: "remote-monitoring",
       title: "Remote Monitoring & Condition Diagnostics",
       tagline: "Proactive Fault Detection & Automated Compliance Warnings",
-      description: "Our comprehensive remote monitoring solutions deliver real-time system diagnostics and automated alerts specifically designed for the needs of reservoirs, pumping stations, and water treatment works. By implementing continuous condition-based monitoring, we enable your maintenance team to identify and resolve emerging issues—such as pump inefficiency or sensor drift—well before they escalate into significant compliance incidents or operational failures. This proactive approach helps protect your infrastructure while reducing the frequency of emergency site visits.",
+      description: "Our comprehensive remote monitoring solutions deliver real-time system diagnostics and automated alerts specifically designed for the needs of reservoirs, pumping stations, and water treatment works. By implementing continuous condition-based monitoring, we enable your maintenance team to identify and resolve emerging issues (such as pump inefficiency or sensor drift) well before they escalate into significant compliance incidents or operational failures. This proactive approach helps protect your infrastructure while reducing the frequency of emergency site visits.",
       image: "/images/Remote Technical Support.jpg",
       points: [
         "Continuous monitoring of motor winding temperatures, pump vibration, and power draw",

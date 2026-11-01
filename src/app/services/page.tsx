@@ -242,7 +242,7 @@ export default function ServicesPage() {
               At <strong className="text-white font-semibold">MASK Control Systems Ltd</strong>, we provide complete industrial automation services designed to improve production efficiency, reduce downtime, and support long-term operational performance.
             </p>
             <p className="text-slate-400 text-xs sm:text-sm leading-relaxed font-light">
-              As a UK-based engineering company with global deployment capability, we deliver end-to-end automation solutions—from initial concept and design through to installation, commissioning, and ongoing technical support. Whether you need a fully bespoke machine, PLC system integration, or rapid breakdown support, our team delivers reliable, scalable solutions tailored to your production environment.
+              As a UK-based engineering company with global deployment capability, we deliver end-to-end automation solutions, from initial concept and design through to installation, commissioning, and ongoing technical support. Whether you need a fully bespoke machine, PLC system integration, or rapid breakdown support, our team delivers reliable, scalable solutions tailored to your production environment.
             </p>
           </div>
         </div>

@@ -124,7 +124,7 @@ export default function AboutPage() {
             "name": "What sets MASK Control Systems apart from traditional panel builders?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We are a full multidisciplinary engineering company, not just a panel shop or reseller. Every project is handled end-to-end by our in-house team of electrical, software, and mechanical engineers—eliminating contractor friction and third-party handoffs."
+              "text": "We are a full multidisciplinary engineering company, not just a panel shop or reseller. Every project is handled end-to-end by our in-house team of electrical, software, and mechanical engineers, eliminating contractor friction and third-party handoffs."
             }
           },
           {
@@ -339,7 +339,7 @@ export default function AboutPage() {
   const faqs = [
     {
       q: "What sets MASK Control Systems apart from traditional panel builders?",
-      a: "We are not a reseller or basic assembly shop; we are a full multidisciplinary engineering company. Every project is handled end-to-end by our in-house team of electrical, software, and mechanical engineers—providing a single accountable engineering partner without sub-contractor handoffs."
+      a: "We are not a reseller or basic assembly shop; we are a full multidisciplinary engineering company. Every project is handled end-to-end by our in-house team of electrical, software, and mechanical engineers, providing a single accountable engineering partner without sub-contractor handoffs."
     },
     {
       q: "Can MASK support projects outside of the South West and Midlands?",

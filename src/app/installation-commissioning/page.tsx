@@ -223,7 +223,7 @@ export default function InstallationCommissioningPage() {
     },
     {
       problem: "Sub-Optimal Production Performance",
-      solution: "We don't just power on the system—we optimize motor curves, tune PID loops, and streamline sequence timing for maximum line yield."
+      solution: "We don't just power on the system; we optimize motor curves, tune PID loops, and streamline sequence timing for maximum line yield."
     },
     {
       problem: "Lack of Internal Operator Knowledge",
@@ -401,7 +401,7 @@ export default function InstallationCommissioningPage() {
               </p>
 
               <p className="text-slate-400 text-sm leading-relaxed">
-                As a UK-based engineering company with global deployment capability, we deliver on-site services across the UK and internationally—minimising disruption and ensuring smooth project execution.
+                As a UK-based engineering company with global deployment capability, we deliver on-site services across the UK and internationally, minimising disruption and ensuring smooth project execution.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
@@ -811,7 +811,7 @@ export default function InstallationCommissioningPage() {
                   Our engineering team is equipped to deliver installation and commissioning services across the UK and internationally.
                 </p>
                 <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">
-                  With experience working in multiple demanding industries and hazardous environments—from offshore shelters to cleanroom pharmaceutical packaging—we provide reliable on-site support wherever your project is located. Our site engineers travel equipped with calibrated testing gear, multi-platform software suites, and international compliance documentation.
+                  With experience working in multiple demanding industries and hazardous environments, from offshore shelters to cleanroom pharmaceutical packaging, we provide reliable on-site support wherever your project is located. Our site engineers travel equipped with calibrated testing gear, multi-platform software suites, and international compliance documentation.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-6 pt-4">

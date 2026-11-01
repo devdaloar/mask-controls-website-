@@ -476,7 +476,7 @@ export default function FoodFmcgAutomationPage() {
                 The UK Food &amp; Drink Manufacturing Landscape
               </h2>
               <p className="text-slate-300 text-sm sm:text-base font-light leading-relaxed">
-                Food and drink manufacturing is the largest manufacturing sector in the UK, with a combined turnover of more than £148 billion and a Gross Value Added (GVA) of £37 billion to the economy. The sector includes over 12,000 manufacturers, and the vast majority—around 97 percent—are small and medium-sized businesses rather than large multinational operations.
+                Food and drink manufacturing is the largest manufacturing sector in the UK, with a combined turnover of more than £148 billion and a Gross Value Added (GVA) of £37 billion to the economy. The sector includes over 12,000 manufacturers, and the vast majority (around 97 percent) are small and medium-sized businesses rather than large multinational operations.
               </p>
               <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">
                 This scale comes with real pressure. Labor shortages in food and drink manufacturing have consistently run higher than the wider UK manufacturing average, and industry research has pointed to billions of pounds in lost output as a direct result.
