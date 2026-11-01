@@ -1,5 +1,5 @@
 /**
- * MASK Control Systems Ltd — Master Schema (JSON-LD) Utility
+ * MASK Control Systems Ltd: Master Schema (JSON-LD) Utility
  * Validated according to schema.org & Google Search Central Rich Snippets Guidelines
  */
 
