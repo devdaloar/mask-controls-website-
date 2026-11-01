@@ -79,7 +79,14 @@ export default function DesignBuildServicesPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "End-to-end turnkey bespoke machinery design, 2D/3D CAD modelling, electrical control system engineering, prototyping, and full system assembly in the UK.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]

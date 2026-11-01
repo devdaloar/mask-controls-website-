@@ -35,10 +35,25 @@ import { servicesList, industriesList } from "@/data/navigation";
 import TestimonialMarquee from "@/components/TestimonialMarquee";
 import PlcPlatformsCarousel from "@/components/PlcPlatformsCarousel";
 import TrustedClientsCarousel from "@/components/TrustedClientsCarousel";
+import { ORGANIZATION_SCHEMA, LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA } from "@/lib/schema";
 
 export default function HomePage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      ORGANIZATION_SCHEMA,
+      LOCAL_BUSINESS_SCHEMA,
+      WEBSITE_SCHEMA
+    ]
+  };
+
   return (
     <div className="flex flex-col min-h-screen bg-[#070D16] text-white">
+      {/* Schema.org Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       
       {/* =========================================
           1. HERO SECTION (Living Island Card)

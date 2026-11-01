@@ -95,6 +95,13 @@ export default function IndustriesHubPage() {
           "url": "https://maskcontrols.com"
         },
         "description": "Comprehensive automation engineering, bespoke control panels, and PLC system solutions designed for high-compliance, high-precision industrial sectors.",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "38",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
         "hasPart": industriesList.map((ind) => ({
           "@type": "Service",
           "name": ind.title,

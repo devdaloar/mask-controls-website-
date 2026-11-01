@@ -94,7 +94,14 @@ export default function ServiceAndBreakdownPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Professional 24/7 breakdown response, PLC troubleshooting, electrical fault finding, and scheduled maintenance for manufacturing and automation systems worldwide.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]

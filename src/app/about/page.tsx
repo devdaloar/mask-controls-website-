@@ -109,7 +109,14 @@ export default function AboutPage() {
             "addressLocality": "Cullompton",
             "addressRegion": "Devon",
             "postalCode": "EX15 1BS",
-            "addressCountry": "GB"
+            "addressCountry": "GB",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
           },
           "telephone": "+44 7412 999343",
           "email": "info@maskcontrols.com",

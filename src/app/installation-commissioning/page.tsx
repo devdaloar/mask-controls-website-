@@ -92,7 +92,14 @@ export default function InstallationCommissioningPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Expert on-site installation, electrical containment, control panel integration, PLC commissioning, and SAT validation for manufacturing plants worldwide.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]

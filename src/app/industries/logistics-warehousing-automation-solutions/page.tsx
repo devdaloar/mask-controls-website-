@@ -111,7 +111,14 @@ export default function LogisticsWarehousingAutomationPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Bespoke warehouse automation, conveyor control systems, automated guided vehicle (AGV) integration, WMS connectivity, and robotic palletizing for e-commerce and distribution hubs.",
         "areaServed": ["United Kingdom", "Europe", "North America", "Worldwide"]

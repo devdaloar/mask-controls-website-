@@ -100,7 +100,14 @@ export default function SiemensPlcPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Specialist Siemens SIMATIC S7-1200, S7-1500, TIA Portal programming, WinCC SCADA integration, and legacy S5/S7-300 migrations.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]

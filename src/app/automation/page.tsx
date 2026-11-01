@@ -77,7 +77,14 @@ export default function AutomationPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Advanced industrial automation engineering, custom PLC programming, HMI development, and control systems integration designed to improve efficiency and reduce downtime.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]

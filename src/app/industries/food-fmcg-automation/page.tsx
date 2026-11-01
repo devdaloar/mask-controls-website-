@@ -97,7 +97,14 @@ export default function FoodFmcgAutomationPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Bespoke automation engineering, hygienic washdown control panels, robotic palletizing, and PLC systems for food and beverage operations.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]

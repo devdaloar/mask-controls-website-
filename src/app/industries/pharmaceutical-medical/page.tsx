@@ -108,7 +108,14 @@ export default function PharmaceuticalMedicalAutomationPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Bespoke clean-room automation, GMP/GAMP-compliant control panels, FDA 21 CFR Part 11 electronic records, and environmental monitoring for pharmaceutical and medical device manufacturing.",
         "areaServed": ["United Kingdom", "Europe", "North America", "Worldwide"]

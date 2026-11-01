@@ -94,7 +94,14 @@ export default function SystemsIntegrationPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Specialist systems integration services connecting machinery, PLC architectures, SCADA networks, and cloud telemetry across the UK and worldwide.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]

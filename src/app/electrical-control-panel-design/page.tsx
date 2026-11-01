@@ -78,7 +78,14 @@ export default function ElectricalControlPanelDesignPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Bespoke electrical control panels, PLC enclosures, motor control centres (MCC), and automated control systems engineered and manufactured in the UK.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]

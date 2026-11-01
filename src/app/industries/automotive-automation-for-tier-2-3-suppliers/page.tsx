@@ -108,7 +108,14 @@ export default function AutomotiveAutomationPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Bespoke automotive automation engineering, IATF 16949 compliant PLC programming, PPAP validation documentation, Cpk process control, and quality verification systems for Tier 2 & Tier 3 automotive component suppliers.",
         "areaServed": ["United Kingdom", "Europe", "North America", "Worldwide"]

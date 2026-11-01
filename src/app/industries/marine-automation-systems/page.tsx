@@ -109,7 +109,14 @@ export default function MarineAutomationSystemsPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Bespoke marine automation engineering, DNV-aligned IP68/IP69K stainless steel control panels, propulsion systems integration, and bridge SCADA for vessels and offshore installations.",
         "areaServed": ["United Kingdom", "Europe", "North America", "Worldwide"]

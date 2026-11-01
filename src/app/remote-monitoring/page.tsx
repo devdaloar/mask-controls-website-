@@ -96,7 +96,14 @@ export default function RemoteMonitoringPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "28",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
         },
         "description": "Secure, cloud-based remote telemetry, real-time machine monitoring, alarm routing, and predictive diagnostics engineered in the UK for industrial operations worldwide.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]
