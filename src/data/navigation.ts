@@ -65,6 +65,11 @@ export const plcBrands: NavItem[] = [
     description: "Modicon M221, M241, M251, M262, M580, EcoStruxure machine automation."
   },
   {
+    title: "ABB PLC Systems",
+    href: "/abb-plc/",
+    description: "AC500, AC500-XC extreme conditions, Automation Builder and telecontrol."
+  },
+  {
     title: "Omron PLC Systems",
     href: "/omron-plc/",
     description: "Sysmac NJ, NX, CJ2, EtherCAT motion control and machine vision."

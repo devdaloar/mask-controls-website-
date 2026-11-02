@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/siemens-plc/',
     '/allen-bradley-plc/',
     '/schneider-electric-plc/',
+    '/abb-plc/',
     '/omron-plc/',
     '/mitsubishi-plc/',
     '/unitronics-plc/',

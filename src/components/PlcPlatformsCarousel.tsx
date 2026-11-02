@@ -15,7 +15,7 @@ export const plcPlatformsList: PlcPlatform[] = [
   { name: "MITSUBISHI", sub: "MELSEC • iQ-R, iQ-F & FX Series", href: "/mitsubishi-plc/" },
   { name: "UNITRONICS", sub: "UniStream & Vision All-in-One", href: "/unitronics-plc/" },
   { name: "SCHNEIDER ELECTRIC", sub: "Modicon • EcoStruxure Machine", href: "/schneider-electric-plc/" },
-  { name: "ABB", sub: "AC500 PLC & Automation Builder", href: "/contact/" },
+  { name: "ABB", sub: "AC500 PLC & Automation Builder", href: "/abb-plc/" },
   { name: "ALLEN-BRADLEY", sub: "Rockwell ControlLogix & CompactLogix", href: "/allen-bradley-plc/" },
   { name: "DELTA AUTOMATION", sub: "DVP Series & AS High-Performance", href: "/contact/" },
   { name: "PHOENIX CONTACT", sub: "PLCnext Technology & Axioline", href: "/contact/" },
