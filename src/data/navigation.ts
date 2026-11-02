@@ -75,6 +75,11 @@ export const plcBrands: NavItem[] = [
     description: "Sysmac NJ, NX, CJ2, EtherCAT motion control and machine vision."
   },
   {
+    title: "Delta PLC Systems",
+    href: "/delta-automation-plc/",
+    description: "DVP series, AS modular PLCs, DOP HMI, and industrial servo motion."
+  },
+  {
     title: "Mitsubishi PLC Systems",
     href: "/mitsubishi-plc/",
     description: "iQ-R, iQ-F, FX Series, GX Works, GOT HMI solutions."

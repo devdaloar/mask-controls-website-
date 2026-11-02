@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/schneider-electric-plc/',
     '/abb-plc/',
     '/omron-plc/',
+    '/delta-automation-plc/',
     '/mitsubishi-plc/',
     '/unitronics-plc/',
     '/industries/',
