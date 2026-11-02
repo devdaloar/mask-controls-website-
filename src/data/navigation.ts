@@ -55,6 +55,11 @@ export const plcBrands: NavItem[] = [
     description: "TIA Portal, S7-1200, S7-1500, WinCC, Profinet architecture."
   },
   {
+    title: "Allen-Bradley PLC Systems",
+    href: "/allen-bradley-plc/",
+    description: "ControlLogix, CompactLogix, Studio 5000, EtherNet/IP architecture."
+  },
+  {
     title: "Schneider Electric PLC Systems",
     href: "/schneider-electric-plc/",
     description: "Modicon M221, M241, M251, M262, M580, EcoStruxure machine automation."
