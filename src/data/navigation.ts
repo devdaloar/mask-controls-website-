@@ -65,6 +65,11 @@ export const plcBrands: NavItem[] = [
     description: "Modicon M221, M241, M251, M262, M580, EcoStruxure machine automation."
   },
   {
+    title: "Omron PLC Systems",
+    href: "/omron-plc/",
+    description: "Sysmac NJ, NX, CJ2, EtherCAT motion control and machine vision."
+  },
+  {
     title: "Mitsubishi PLC Systems",
     href: "/mitsubishi-plc/",
     description: "iQ-R, iQ-F, FX Series, GX Works, GOT HMI solutions."
