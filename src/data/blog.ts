@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "industrial-control-panel-standards-bs-7671-en-60204-1-guide",
+    slug: "industrial-control-panel-standards-bs-7671-en-60204-1-guide",
+    title: "Industrial Control Panel Standards in the UK: BS 7671 & EN 60204-1 Compliance Guide",
+    subtitle: "A practical engineering guide for machine builders and plant engineers on fault current ratings, thermal calculations, EMC isolation, and UKCA compliance.",
+    category: "Industrial Automation",
+    date: "November 3, 2026",
+    isoDate: "2026-11-03",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Lead Electrical Design Engineers"
+    },
+    readTime: "13 min read",
+    image: "/images/industrial-control-panel-standards-guide.jpg",
+    excerpt: "Building or retrofitting an industrial control panel in the UK demands strict adherence to BS 7671 18th Edition and BS EN 60204-1. Explore how our engineering team calculates short-circuit withstand ratings, designs thermal dissipation, isolates EMC noise, and compiles UKCA Technical Construction Files.",
+    featured: true,
+    tags: ["Control Panel Design", "BS 7671", "EN 60204-1", "UKCA Compliance", "Functional Safety", "UK Manufacturing"]
+  },
+  {
     id: "legacy-plc-migration-strategy-guide",
     slug: "legacy-plc-migration-strategy-guide",
     title: "Legacy PLC Migration Strategy: How to Upgrade Obsolete Control Systems Without Unplanned Downtime",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "12 min read",
     image: "/images/legacy-plc-migration-guide.jpg",
     excerpt: "Operating obsolete PLCs exposes manufacturing facilities to catastrophic line stoppages and exorbitant grey-market spare costs. Discover how our engineering team executes seamless, phased PLC migrations across Siemens, Allen-Bradley, and Omron systems without shutting down plant operations.",
-    featured: true,
+    featured: false,
     tags: ["PLC Migration", "Legacy Upgrades", "Siemens S7-1500", "Allen-Bradley", "Obsolescence Management", "UK Manufacturing"]
   },
   {
