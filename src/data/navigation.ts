@@ -75,6 +75,11 @@ export const plcBrands: NavItem[] = [
     description: "Sysmac NJ, NX, CJ2, EtherCAT motion control and machine vision."
   },
   {
+    title: "Beckhoff PLC Systems",
+    href: "/beckhoff-plc/",
+    description: "TwinCAT 3, CX series Embedded PCs, EtherCAT, and PC-based automation."
+  },
+  {
     title: "Mitsubishi PLC Systems",
     href: "/mitsubishi-plc/",
     description: "iQ-R, iQ-F, FX Series, GX Works, GOT HMI solutions."
