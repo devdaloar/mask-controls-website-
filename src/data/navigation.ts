@@ -80,6 +80,11 @@ export const plcBrands: NavItem[] = [
     description: "DVP series, AS modular PLCs, DOP HMI, and industrial servo motion."
   },
   {
+    title: "Phoenix Contact PLC Systems",
+    href: "/phoenix-contact-plc/",
+    description: "PLCnext Technology, Axioline I/O, SafetyBridge, and open edge computing."
+  },
+  {
     title: "Mitsubishi PLC Systems",
     href: "/mitsubishi-plc/",
     description: "iQ-R, iQ-F, FX Series, GX Works, GOT HMI solutions."

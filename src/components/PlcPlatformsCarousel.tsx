@@ -18,7 +18,7 @@ export const plcPlatformsList: PlcPlatform[] = [
   { name: "ABB", sub: "AC500 PLC & Automation Builder", href: "/abb-plc/" },
   { name: "ALLEN-BRADLEY", sub: "Rockwell ControlLogix & CompactLogix", href: "/allen-bradley-plc/" },
   { name: "DELTA AUTOMATION", sub: "DVP Series & AS High-Performance", href: "/delta-automation-plc/" },
-  { name: "PHOENIX CONTACT", sub: "PLCnext Technology & Axioline", href: "/contact/" },
+  { name: "PHOENIX CONTACT", sub: "PLCnext Technology & Axioline", href: "/phoenix-contact-plc/" },
   { name: "OMRON", sub: "Sysmac Studio • NJ & NX Series", href: "/omron-plc/" }
 ];
 

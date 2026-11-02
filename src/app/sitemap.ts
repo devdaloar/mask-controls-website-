@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/abb-plc/',
     '/omron-plc/',
     '/delta-automation-plc/',
+    '/phoenix-contact-plc/',
     '/mitsubishi-plc/',
     '/unitronics-plc/',
     '/industries/',
