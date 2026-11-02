@@ -17,7 +17,8 @@ import { blogPosts, BlogPost } from "@/data/blog";
 
 const categories = [
   "All Articles",
-  "Industrial Automation"
+  "Industrial Automation",
+  "PLC Programming"
 ];
 
 export default function BlogInteractiveArchive() {

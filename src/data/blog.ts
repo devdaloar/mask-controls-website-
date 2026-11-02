@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "legacy-plc-migration-strategy-guide",
+    slug: "legacy-plc-migration-strategy-guide",
+    title: "Legacy PLC Migration Strategy: How to Upgrade Obsolete Control Systems Without Unplanned Downtime",
+    subtitle: "A practical engineering roadmap for migrating aging Siemens S5/S7-300, Allen-Bradley SLC 500, and Omron legacy racks to modern deterministic architectures.",
+    category: "PLC Programming",
+    date: "November 3, 2026",
+    isoDate: "2026-11-03",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Lead Automation Consultants"
+    },
+    readTime: "12 min read",
+    image: "/images/legacy-plc-migration-guide.jpg",
+    excerpt: "Operating obsolete PLCs exposes manufacturing facilities to catastrophic line stoppages and exorbitant grey-market spare costs. Discover how our engineering team executes seamless, phased PLC migrations across Siemens, Allen-Bradley, and Omron systems without shutting down plant operations.",
+    featured: true,
+    tags: ["PLC Migration", "Legacy Upgrades", "Siemens S7-1500", "Allen-Bradley", "Obsolescence Management", "UK Manufacturing"]
+  },
+  {
     id: "why-uk-manufacturers-are-outsourcing-plc-work",
     slug: "why-uk-manufacturers-are-outsourcing-plc-work",
     title: "Why UK Manufacturers Are Outsourcing PLC Work in 2026",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "7 min read",
     image: "/images/why-uk-manufacturers-outsourcing-plc.jpg",
     excerpt: "If your operations team has spent the past six months trying to recruit a PLC programmer, you already know the story. With 61,000 unfilled vacancies, UK manufacturers are turning to outsourced engineering partnerships to eliminate recruitment risk and secure multi-platform coverage.",
-    featured: true,
+    featured: false,
     tags: ["PLC Programming", "Skills Shortage", "Engineering Outsourcing", "Industry 4.0", "UK Manufacturing"]
   },
   {

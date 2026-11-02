@@ -39,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/logistics-warehousing-automation-solutions/',
     '/industries/water-utilities-automation-solutions/',
     '/blog/',
+    '/blog/legacy-plc-migration-strategy-guide/',
     '/blog/why-uk-manufacturers-are-outsourcing-plc-work/',
     '/blog/industrial-automation-systems-plc-solutions/',
     '/privacy-policy/'
