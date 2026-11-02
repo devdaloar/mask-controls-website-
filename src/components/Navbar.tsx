@@ -13,7 +13,9 @@ import {
   PhoneCall,
   ArrowRight,
   Layers,
-  Sparkles
+  Sparkles,
+  Activity,
+  ChevronRight
 } from "lucide-react";
 import { servicesList, plcBrands, industriesList } from "@/data/navigation";
 
@@ -91,15 +93,16 @@ export default function Navbar() {
 
             {/* Services Floating Mega Menu */}
             {servicesOpen && (
-              <div className="absolute top-full -left-20 pt-3 w-[600px] animate-in fade-in slide-in-from-top-2 duration-200">
-                <div className="bg-[#0B1017] rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.8)] border border-white/10 p-6 grid grid-cols-2 gap-6 backdrop-blur-3xl">
+              <div className="absolute top-full -left-44 pt-3 w-[840px] animate-in fade-in slide-in-from-top-2 duration-200">
+                <div className="bg-[#0B1017] rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.8)] border border-white/10 p-6 grid grid-cols-3 gap-6 backdrop-blur-3xl">
+                  {/* Column 1: Core Engineering */}
                   <div>
                     <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-3 flex items-center gap-1.5">
                       <Cpu className="w-3.5 h-3.5 text-[#6DA7BF]" />
                       Core Engineering
                     </p>
                     <div className="space-y-1">
-                      {servicesList.slice(0, 5).map((s) => (
+                      {servicesList.slice(0, 4).map((s) => (
                         <Link 
                           key={s.href} 
                           href={s.href}
@@ -116,13 +119,14 @@ export default function Navbar() {
                     </div>
                   </div>
 
+                  {/* Column 2: Integration & Support */}
                   <div className="border-l border-white/10 pl-6">
                     <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-3 flex items-center gap-1.5">
                       <Layers className="w-3.5 h-3.5 text-[#6DA7BF]" />
-                      Integration & Support
+                      Integration &amp; Support
                     </p>
                     <div className="space-y-1">
-                      {servicesList.slice(5).map((s) => (
+                      {servicesList.slice(4).map((s) => (
                         <Link 
                           key={s.href} 
                           href={s.href}
@@ -137,22 +141,38 @@ export default function Navbar() {
                         </Link>
                       ))}
                     </div>
+                  </div>
 
-                    <div className="mt-4 pt-3 border-t border-white/10">
-                      <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-2">
-                        Tier-1 PLC Platforms
+                  {/* Column 3: Supported PLC Platforms */}
+                  <div className="border-l border-white/10 pl-6">
+                    <div className="flex items-center justify-between mb-3">
+                      <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
+                        <Activity className="w-3.5 h-3.5 text-[#6DA7BF]" />
+                        Supported PLC Platforms
                       </p>
-                      <div className="flex flex-wrap gap-1.5">
-                        {plcBrands.map((b) => (
-                          <Link 
-                            key={b.href}
-                            href={b.href}
-                            className="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-300 hover:border-[#6DA7BF] hover:text-[#6DA7BF] transition-colors"
-                          >
-                            {b.title.replace(" PLC Systems", "").replace(" PLC Integration", "")}
-                          </Link>
-                        ))}
-                      </div>
+                      <Link 
+                        href="/plc-programming/" 
+                        className="text-[10px] font-bold text-[#6DA7BF] hover:underline"
+                      >
+                        Hub &rarr;
+                      </Link>
+                    </div>
+                    <div className="space-y-0.5 max-h-[300px] overflow-y-auto pr-1">
+                      {plcBrands.map((b) => (
+                        <Link 
+                          key={b.href}
+                          href={b.href}
+                          className="block px-2.5 py-1.5 rounded-lg hover:bg-white/5 transition-colors group/item"
+                        >
+                          <div className="text-xs font-semibold text-slate-200 group-hover/item:text-[#6DA7BF] transition-colors flex items-center justify-between">
+                            <span>{b.title.replace(" PLC Systems", "").replace(" PLC Integration", "").replace(" PLC", "")}</span>
+                            <ChevronRight className="w-3 h-3 text-slate-500 group-hover/item:text-[#6DA7BF] opacity-0 group-hover/item:opacity-100 transition-opacity" />
+                          </div>
+                          <p className="text-[10px] text-slate-400 truncate font-light mt-0.5">
+                            {b.description?.split(",")[0] || b.description}
+                          </p>
+                        </Link>
+                      ))}
                     </div>
                   </div>
                 </div>
@@ -268,16 +288,36 @@ export default function Navbar() {
             >
               Services
             </Link>
-            <div className="pl-3 py-2 space-y-1.5 border-l border-white/10 mt-1">
+            <div className="pl-3 py-2 space-y-2 border-l border-white/10 mt-1">
               {servicesList.map((s) => (
-                <Link 
-                  key={s.href}
-                  href={s.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block text-xs text-slate-400 hover:text-[#6DA7BF]"
-                >
-                  {s.title}
-                </Link>
+                <div key={s.href} className="space-y-1">
+                  <Link 
+                    href={s.href}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block text-xs text-slate-300 hover:text-[#6DA7BF] font-medium"
+                  >
+                    {s.title}
+                  </Link>
+                  {s.href === "/plc-programming/" && (
+                    <div className="pl-2.5 py-1.5 my-1 space-y-1 border-l border-[#6DA7BF]/40 bg-white/[0.03] rounded-r-lg">
+                      <span className="text-[10px] font-bold text-[#6DA7BF] uppercase tracking-wider block px-1">
+                        Supported PLC Platforms:
+                      </span>
+                      <div className="grid grid-cols-2 gap-1 px-1">
+                        {plcBrands.map((b) => (
+                          <Link
+                            key={b.href}
+                            href={b.href}
+                            onClick={() => setMobileMenuOpen(false)}
+                            className="text-[11px] text-slate-400 hover:text-white py-0.5 truncate"
+                          >
+                            &bull; {b.title.replace(" PLC Systems", "").replace(" PLC Integration", "").replace(" PLC", "")}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
               ))}
             </div>
           </div>

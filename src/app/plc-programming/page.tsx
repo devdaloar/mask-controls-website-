@@ -31,14 +31,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Custom PLC Programming Services | Siemens & Mitsubishi",
-  description: "Specialist PLC programming and automation software engineering in the UK. Expert logic development for Siemens, Mitsubishi, and Unitronics.",
+  title: "Custom PLC Programming & Automation Software Services UK",
+  description: "Expert PLC programming and software engineering across Siemens, Allen-Bradley, Schneider, ABB, Omron, Delta and multi-vendor systems worldwide.",
   alternates: {
     canonical: "https://maskcontrols.com/plc-programming/"
   },
   openGraph: {
-    title: "Custom PLC Programming Services | Siemens & Mitsubishi",
-    description: "Specialist PLC programming and automation software engineering in the UK. Expert logic development for Siemens, Mitsubishi, and Unitronics.",
+    title: "Custom PLC Programming & Automation Software Services UK",
+    description: "Expert PLC programming and software engineering across Siemens, Allen-Bradley, Schneider, ABB, Omron, Delta and multi-vendor systems worldwide.",
     url: "https://maskcontrols.com/plc-programming/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",
@@ -93,6 +93,91 @@ export default function PlcProgrammingPage() {
       }
     ]
   };
+
+
+  const supportedPlatforms = [
+    {
+      title: "Siemens PLC Systems",
+      sub: "TIA Portal • S7-1500 & S7-1200",
+      desc: "Certified engineering across Siemens TIA Portal, Step 7, S7-1200, S7-1500, WinCC Unified, and Profinet industrial networks.",
+      href: "/siemens-plc/",
+      image: "/images/Siemens PLC Programming & Automation Solutions.jpg",
+      alt: "Siemens PLC Programming TIA Portal S7-1500 - MASK Control Systems Ltd",
+      tag: "Profinet & TIA Portal"
+    },
+    {
+      title: "Allen-Bradley PLC Systems",
+      sub: "ControlLogix & CompactLogix",
+      desc: "Rockwell Automation engineering in Studio 5000, RSLogix 5000, GuardLogix safety, FactoryTalk View, and EtherNet/IP architectures.",
+      href: "/allen-bradley-plc/",
+      image: "/images/allen-bradley-plc-systems.jpg",
+      alt: "Allen-Bradley ControlLogix and CompactLogix PLC Systems - MASK Control Systems Ltd",
+      tag: "Studio 5000 & CIP"
+    },
+    {
+      title: "Schneider Electric PLC Systems",
+      sub: "Modicon M221, M241, M251 & M580",
+      desc: "EcoStruxure Machine Expert programming, distributed Ethernet, high-availability PACs, and Magelis/Harmony HMI operator interfaces.",
+      href: "/schneider-electric-plc/",
+      image: "/images/schneider-electric-plc-systems.jpg",
+      alt: "Schneider Electric Modicon PLC Systems - MASK Control Systems Ltd",
+      tag: "EcoStruxure & Ethernet"
+    },
+    {
+      title: "ABB PLC Systems",
+      sub: "AC500, AC500-eCo & AC500-XC",
+      desc: "Extreme environment automation (-40C to +70C), Automation Builder (Codesys v3), AC500-S functional safety, and telecontrol protocols.",
+      href: "/abb-plc/",
+      image: "/images/abb-plc-systems.jpg",
+      alt: "ABB AC500 PLC Systems and Extreme Condition Automation - MASK Control Systems Ltd",
+      tag: "Automation Builder & XC"
+    },
+    {
+      title: "Omron PLC Systems",
+      sub: "Sysmac Studio • NJ & NX Series",
+      desc: "Sysmac Studio integrated platform, CJ2 legacy upgrades, sub-millisecond EtherCAT motion synchronization, and direct SQL database connectivity.",
+      href: "/omron-plc/",
+      image: "/images/omron-plc-systems.jpg",
+      alt: "Omron Sysmac NJ and NX Series PLC Systems - MASK Control Systems Ltd",
+      tag: "Sysmac & EtherCAT"
+    },
+    {
+      title: "Delta Automation PLC",
+      sub: "DVP Series & AS Modular PLCs",
+      desc: "High-value compact automation in ISPSoft, 32-bit SoC CPUs, DOP-100 touchscreens, MS300 inverters, and ASDA precision servo motion.",
+      href: "/delta-automation-plc/",
+      image: "/images/delta-automation-plc-systems.jpg",
+      alt: "Delta Automation DVP and AS Series PLC Systems - MASK Control Systems Ltd",
+      tag: "ISPSoft & High Value"
+    },
+    {
+      title: "Phoenix Contact PLC",
+      sub: "PLCnext Technology & Axioline I/O",
+      desc: "Open Linux-based industrial computing combining IEC 61131-3 with C++, Python, Docker, SafetyBridge SIL3/PLe, and OPC UA edge telemetry.",
+      href: "/phoenix-contact-plc/",
+      image: "/images/phoenix-contact-plc-systems.jpg",
+      alt: "Phoenix Contact PLCnext Automation and Axioline Control Panels - MASK Control Systems Ltd",
+      tag: "PLCnext & Linux Edge"
+    },
+    {
+      title: "Mitsubishi PLC Systems",
+      sub: "MELSEC • iQ-R, iQ-F & FX Series",
+      desc: "High-speed logic sequencing in GX Works3, CC-Link IE fieldbus networks, GOT HMI operator touchscreens, and legacy FX series migrations.",
+      href: "/mitsubishi-plc/",
+      image: "/images/What are Mitsubishi PLC Systems.jpg",
+      alt: "Mitsubishi MELSEC iQ-R iQ-F PLC Systems - MASK Control Systems Ltd",
+      tag: "GX Works & CC-Link"
+    },
+    {
+      title: "Unitronics PLC & HMI",
+      sub: "UniStream & Vision All-in-One",
+      desc: "Cost-effective, compact automation using UniStream and Vision All-in-One PLC + HMI platforms for rapid commissioning and OEM machinery.",
+      href: "/unitronics-plc/",
+      image: "/images/Unitronics PLC Programming & Automation Solutions.jpg",
+      alt: "Unitronics PLC Programming UniStream Vision - MASK Control Systems Ltd",
+      tag: "All-in-One PLC + HMI"
+    }
+  ];
 
   return (
     <div className="flex flex-col min-h-screen bg-[#070D16] text-white">
@@ -500,121 +585,65 @@ export default function PlcProgrammingPage() {
       {/* =========================================
           4. PLC PLATFORMS WE SUPPORT (Hub Section)
       ========================================= */}
-      <section className="py-16 bg-[#0A101A] border-y border-white/5 px-3 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl mx-auto text-center space-y-3 mb-12">
+      <section className="py-20 bg-[#0A101A] border-y border-white/5 px-3 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto space-y-12">
+          <div className="max-w-3xl mx-auto text-center space-y-3">
             <span className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] bg-white/5 border border-white/10 px-3.5 py-1 rounded-full">
-              Multi-Vendor Competence
+              Multi-Vendor Sub-Services &amp; Brand Competence
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
-              PLC Platforms We Support
+            <h2 className="text-2xl sm:text-4xl font-extrabold text-white">
+              Specialist PLC Platforms We Programme &amp; Support
             </h2>
-            <p className="text-slate-400 text-xs sm:text-sm font-light">
-              We work with leading PLC manufacturers to deliver reliable, scalable automation systems tailored to your site specifications:
+            <p className="text-slate-400 text-xs sm:text-base font-light max-w-2xl mx-auto leading-relaxed">
+              We engineer bespoke software and control systems across all leading global industrial controller platforms. Explore our dedicated sub-services below:
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            
-            {/* Siemens */}
-            <div className="bg-[#0C121C] border border-white/10 rounded-2xl overflow-hidden hover:border-[#6DA7BF]/60 transition-all group flex flex-col justify-between shadow-xl">
-              <div>
-                <div className="relative h-44 w-full border-b border-white/10">
-                  <Image
-                    src="/images/Siemens PLC Programming & Automation Solutions.jpg"
-                    alt="Siemens PLC Programming TIA Portal S7-1500 - MASK Control Systems Ltd"
-                    fill
-                    sizes="(max-width: 768px) 100vw, 380px"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-80" />
+            {supportedPlatforms.map((plat, idx) => (
+              <div 
+                key={idx}
+                className="bg-[#0C121C] border border-white/10 rounded-2xl overflow-hidden hover:border-[#6DA7BF] transition-all group flex flex-col justify-between shadow-xl"
+              >
+                <div>
+                  <div className="relative h-48 w-full border-b border-white/10 overflow-hidden">
+                    <Image
+                      src={plat.image}
+                      alt={plat.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 380px"
+                      className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-80" />
+                    <div className="absolute top-3 right-3">
+                      <span className="px-2.5 py-1 rounded-md bg-[#070D16]/90 border border-white/10 text-[10px] font-mono text-[#6DA7BF] uppercase tracking-wider">
+                        {plat.tag}
+                      </span>
+                    </div>
+                  </div>
+                  <div className="p-6 space-y-2">
+                    <div className="text-[11px] font-mono text-[#6DA7BF] uppercase tracking-wider font-semibold">
+                      {plat.sub}
+                    </div>
+                    <h3 className="text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors">
+                      {plat.title}
+                    </h3>
+                    <p className="text-xs text-slate-300 font-light leading-relaxed">
+                      {plat.desc}
+                    </p>
+                  </div>
                 </div>
-                <div className="p-6 space-y-2">
-                  <h3 className="text-base font-bold text-white group-hover:text-[#6DA7BF] transition-colors">
-                    Siemens PLC Systems
-                  </h3>
-                  <p className="text-xs text-slate-400 font-light leading-relaxed">
-                    Certified engineering across Siemens TIA Portal, Step 7, S7-1200, S7-1500, WinCC, and Profinet industrial networks.
-                  </p>
-                </div>
-              </div>
-              <div className="p-6 pt-0">
-                <Link
-                  href="/siemens-plc/"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#6DA7BF] group-hover:text-white transition-colors"
-                >
-                  <span>Explore Siemens Solutions</span>
-                  <ChevronRight className="w-4 h-4" />
-                </Link>
-              </div>
-            </div>
-
-            {/* Unitronics */}
-            <div className="bg-[#0C121C] border border-white/10 rounded-2xl overflow-hidden hover:border-[#6DA7BF]/60 transition-all group flex flex-col justify-between shadow-xl">
-              <div>
-                <div className="relative h-44 w-full border-b border-white/10">
-                  <Image
-                    src="/images/Unitronics PLC Programming & Automation Solutions.jpg"
-                    alt="Unitronics PLC Programming UniStream Vision - MASK Control Systems Ltd"
-                    fill
-                    sizes="(max-width: 768px) 100vw, 380px"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-80" />
-                </div>
-                <div className="p-6 space-y-2">
-                  <h3 className="text-base font-bold text-white group-hover:text-[#6DA7BF] transition-colors">
-                    Unitronics PLC & HMI
-                  </h3>
-                  <p className="text-xs text-slate-400 font-light leading-relaxed">
-                    Cost-effective, compact automation using UniStream and Vision All-in-One PLC + HMI platforms for rapid commissioning.
-                  </p>
+                <div className="p-6 pt-0">
+                  <Link
+                    href={plat.href}
+                    className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#6DA7BF] group-hover:text-white transition-colors"
+                  >
+                    <span>Explore {plat.title.replace(" PLC Systems", "").replace(" PLC Integration", "").replace(" PLC", "")} Solutions</span>
+                    <ChevronRight className="w-4 h-4" />
+                  </Link>
                 </div>
               </div>
-              <div className="p-6 pt-0">
-                <Link
-                  href="/unitronics-plc/"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#6DA7BF] group-hover:text-white transition-colors"
-                >
-                  <span>Explore Unitronics Solutions</span>
-                  <ChevronRight className="w-4 h-4" />
-                </Link>
-              </div>
-            </div>
-
-            {/* Mitsubishi & Custom Multi-Vendor */}
-            <div className="bg-[#0C121C] border border-white/10 rounded-2xl overflow-hidden hover:border-[#6DA7BF]/60 transition-all group flex flex-col justify-between shadow-xl">
-              <div>
-                <div className="relative h-44 w-full border-b border-white/10">
-                  <Image
-                    src="/images/What are Mitsubishi PLC Systems.jpg"
-                    alt="Mitsubishi MELSEC iQ-R iQ-F PLC Systems - MASK Control Systems Ltd"
-                    fill
-                    sizes="(max-width: 768px) 100vw, 380px"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-80" />
-                </div>
-                <div className="p-6 space-y-2">
-                  <h3 className="text-base font-bold text-white group-hover:text-[#6DA7BF] transition-colors">
-                    Mitsubishi & Custom PLCs
-                  </h3>
-                  <p className="text-xs text-slate-400 font-light leading-relaxed">
-                    Extensive experience with Mitsubishi MELSEC (iQ-R, FX series), Allen-Bradley (Rockwell), Schneider Modicon, and Omron.
-                  </p>
-                </div>
-              </div>
-              <div className="p-6 pt-0">
-                <Link
-                  href="/mitsubishi-plc/"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#6DA7BF] group-hover:text-white transition-colors"
-                >
-                  <span>Explore Mitsubishi Solutions</span>
-                  <ChevronRight className="w-4 h-4" />
-                </Link>
-              </div>
-            </div>
-
+            ))}
           </div>
         </div>
       </section>
