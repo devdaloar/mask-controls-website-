@@ -43,13 +43,13 @@ import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
   title: "ABB PLC Programming & AC500 Automation UK",
-  description: "Expert ABB AC500, AC500-eCo & AC500-XC PLC programming, Automation Builder software, functional safety and 24/7 UK emergency support.",
+  description: "Expert ABB AC500, AC500-eCo & AC500-XC PLC programming, Automation Builder software, functional safety and 24/7 support across the UK and worldwide.",
   alternates: {
     canonical: "https://maskcontrols.com/abb-plc/"
   },
   openGraph: {
     title: "ABB PLC Programming & AC500 Automation UK",
-    description: "Expert ABB AC500, AC500-eCo & AC500-XC PLC programming, Automation Builder software, functional safety and 24/7 UK emergency support.",
+    description: "Expert ABB AC500, AC500-eCo & AC500-XC PLC programming, Automation Builder software, functional safety and 24/7 support across the UK and worldwide.",
     url: "https://maskcontrols.com/abb-plc/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",
@@ -113,7 +113,7 @@ export default function AbbPlcPage() {
             "worstRating": "1"
           }
         },
-        "description": "Specialist ABB AC500, AC500-eCo, and AC500-XC extreme condition PLC programming, Automation Builder engineering, AC500-S functional safety integration, CP600 HMI design, and legacy control migrations across the UK.",
+        "description": "Specialist ABB AC500, AC500-eCo, and AC500-XC extreme condition PLC programming, Automation Builder engineering, AC500-S functional safety integration, CP600 HMI design, and legacy control migrations across the UK and worldwide.",
         "areaServed": [
           { "@type": "Country", "name": "United Kingdom" },
           { "@type": "AdministrativeArea", "name": "Worldwide" }
@@ -167,7 +167,7 @@ export default function AbbPlcPage() {
             "name": "Where do you provide on-site engineering and emergency breakdown support?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our engineering headquarters and BS EN 61439 control panel manufacturing workshop are based in Cullompton, Devon. We provide rapid on-site emergency troubleshooting across the South West and nationwide UK, as well as secure remote VPN diagnostics."
+              "text": "Our engineering headquarters and BS EN 61439 control panel manufacturing workshop are based in Cullompton, Devon. We provide rapid on-site emergency troubleshooting across the UK as well as international remote support and commissioning worldwide."
             }
           }
         ]
@@ -238,14 +238,14 @@ export default function AbbPlcPage() {
     },
     {
       title: "Diagnostics, Fault Finding & Breakdown Support",
-      desc: "Rapid emergency on-site troubleshooting, communications analysis, and ongoing maintenance support for ABB automation platforms across the UK.",
+      desc: "Rapid emergency on-site troubleshooting, communications analysis, and ongoing maintenance support for ABB automation platforms across the UK and worldwide.",
       image: "/images/FAULT FINDING & DIAGNOSTICS.jpg",
       alt: "ABB PLC Fault Finding and Emergency Breakdown Support",
       points: [
         "Controller diagnostic logger interrogation to pinpoint intermittent hardware, communication, and field trips",
         "Profinet and Modbus network traffic tracing and physical cable integrity certification",
         "Secure remote VPN dial-in for immediate diagnostic triage without travel delays",
-        "Emergency on-site engineering dispatch from our Devon workshop with nationwide UK coverage"
+        "Emergency engineering dispatch from our Devon workshop with UK nationwide and worldwide deployment"
       ]
     }
   ];
@@ -393,7 +393,7 @@ export default function AbbPlcPage() {
     },
     {
       q: "Where do you provide on-site engineering and emergency breakdown support?",
-      a: "Our engineering headquarters and BS EN 61439 control panel manufacturing workshop are based in Cullompton, Devon. We provide rapid on-site emergency troubleshooting across the South West and nationwide UK, as well as secure remote VPN diagnostics."
+      a: "Our engineering headquarters and BS EN 61439 control panel manufacturing workshop are based in Cullompton, Devon. We provide rapid on-site emergency troubleshooting across the UK as well as international remote support and commissioning worldwide."
     }
   ];
 
@@ -444,7 +444,7 @@ export default function AbbPlcPage() {
 
               {/* Subheading */}
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-2xl">
-                Expert ABB AC500, AC500-eCo, and AC500-XC extreme condition PLC programming, Automation Builder software engineering, AC500-S functional safety integration, and CP600 HMI design delivered across the UK.
+                Expert ABB AC500, AC500-eCo, and AC500-XC extreme condition PLC programming, Automation Builder software engineering, AC500-S functional safety integration, and CP600 HMI design delivered across the UK and worldwide.
               </p>
 
               {/* Bullet Features */}
@@ -455,7 +455,7 @@ export default function AbbPlcPage() {
                   "AC500-S Functional Safety (SIL3 / PL e)",
                   "Profinet, Modbus TCP & IEC 60870-5-104",
                   "Automation Builder & CODESYS v3 Code",
-                  "24/7 UK Emergency Breakdown Support"
+                  "24/7 UK & Worldwide Engineering Support"
                 ].map((feat, i) => (
                   <div key={i} className="flex items-center gap-2 text-xs sm:text-sm text-slate-300">
                     <div className="w-4 h-4 rounded-full bg-[#6DA7BF]/20 flex items-center justify-center shrink-0">
@@ -552,7 +552,7 @@ export default function AbbPlcPage() {
                 </div>
                 <div className="bg-[#0C121C] border border-white/10 rounded-xl p-4">
                   <div className="text-2xl font-extrabold text-[#6DA7BF]">24/7</div>
-                  <div className="text-xs text-slate-400 mt-1">UK Emergency Support</div>
+                  <div className="text-xs text-slate-400 mt-1">UK &amp; Worldwide Support</div>
                 </div>
               </div>
             </div>
@@ -667,7 +667,7 @@ export default function AbbPlcPage() {
               Real-World Problems We Solve for ABB Automation Users
             </h2>
             <p className="text-slate-400 text-xs sm:text-sm font-light">
-              Plant engineers and infrastructure operators across the UK trust MASK Control Systems to resolve persistent fieldbus faults, withstand harsh environments, and modernize legacy controllers.
+              Plant engineers and infrastructure operators across the UK and worldwide trust MASK Control Systems to resolve persistent fieldbus faults, withstand harsh environments, and modernize legacy controllers.
             </p>
           </div>
 
@@ -903,7 +903,7 @@ export default function AbbPlcPage() {
           <div className="pt-6 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400 border-t border-white/10 max-w-lg mx-auto">
             <div className="flex items-center gap-1.5">
               <Check className="w-3.5 h-3.5 text-[#6DA7BF]" />
-              <span>Devon Workshop &amp; UK Wide</span>
+              <span>Devon Workshop &bull; UK &amp; Worldwide</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Check className="w-3.5 h-3.5 text-[#6DA7BF]" />

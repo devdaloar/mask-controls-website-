@@ -41,13 +41,13 @@ import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
   title: "Omron PLC Programming & Sysmac Automation UK",
-  description: "Expert Omron Sysmac NJ, NX & CJ2 PLC programming, EtherCAT motion control, legacy CQM1/C200H migrations and 24/7 UK support.",
+  description: "Expert Omron Sysmac NJ, NX & CJ2 PLC programming, EtherCAT motion control, legacy CQM1/C200H migrations and 24/7 support across the UK and worldwide.",
   alternates: {
     canonical: "https://maskcontrols.com/omron-plc/"
   },
   openGraph: {
     title: "Omron PLC Programming & Sysmac Automation UK",
-    description: "Expert Omron Sysmac NJ, NX & CJ2 PLC programming, EtherCAT motion control, legacy CQM1/C200H migrations and 24/7 UK support.",
+    description: "Expert Omron Sysmac NJ, NX & CJ2 PLC programming, EtherCAT motion control, legacy CQM1/C200H migrations and 24/7 support across the UK and worldwide.",
     url: "https://maskcontrols.com/omron-plc/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",
@@ -165,7 +165,7 @@ export default function OmronPlcPage() {
             "name": "Where do you provide emergency breakdown support for Omron systems?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our engineering headquarters and panel manufacturing facility are based in Cullompton, Devon. We provide rapid on-site emergency troubleshooting across the South West and nationwide UK, alongside secure remote VPN dial-in for immediate software triage."
+              "text": "Our engineering headquarters and panel manufacturing facility are based in Cullompton, Devon. We provide rapid on-site emergency troubleshooting across the UK as well as international remote support and commissioning worldwide."
             }
           }
         ]
@@ -243,7 +243,7 @@ export default function OmronPlcPage() {
         "Online error log and event history interrogation to diagnose intermittent hardware and bus trips",
         "EtherCAT packet tracing and physical layer cable certification using industrial diagnostic tools",
         "Secure remote VPN dial-in for immediate software triage without travel delays",
-        "Emergency on-site engineering dispatch across the South West and nationwide UK coverage"
+        "Emergency engineering dispatch from our Devon workshop with UK nationwide and worldwide deployment"
       ]
     }
   ];
@@ -391,7 +391,7 @@ export default function OmronPlcPage() {
     },
     {
       q: "Where do you provide emergency breakdown support for Omron systems?",
-      a: "Our engineering headquarters and panel manufacturing facility are based in Cullompton, Devon. We provide rapid on-site emergency troubleshooting across the South West and nationwide UK, alongside secure remote VPN dial-in for immediate software triage."
+      a: "Our engineering headquarters and panel manufacturing facility are based in Cullompton, Devon. We provide rapid on-site emergency troubleshooting across the UK as well as international remote support and commissioning worldwide."
     }
   ];
 
@@ -537,7 +537,7 @@ export default function OmronPlcPage() {
                 High-Speed Omron Automation Built for Demanding Production Environments
               </h2>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed font-light">
-                Omron Sysmac programmable automation controllers combine machine logic, multi-axis motion, functional safety, and optical inspection into a single unified architecture. Driven by the deterministic EtherCAT fieldbus, Omron controllers excel at high-speed packaging, automated assembly, and precision motion applications across the UK.
+                Omron Sysmac programmable automation controllers combine machine logic, multi-axis motion, functional safety, and optical inspection into a single unified architecture. Driven by the deterministic EtherCAT fieldbus, Omron controllers excel at high-speed packaging, automated assembly, and precision motion applications across the UK and worldwide.
               </p>
               <p className="text-slate-400 text-xs sm:text-sm leading-relaxed font-light">
                 At MASK Control Systems, our control engineers provide end-to-end expertise across the entire Omron product lifecycle. From writing clean, structured code in Sysmac Studio and tuning 1S EtherCAT servos to connecting NX controllers directly to SQL production databases and modernizing legacy C200H panels, we build robust systems engineered for continuous uptime.
@@ -550,7 +550,7 @@ export default function OmronPlcPage() {
                 </div>
                 <div className="bg-[#0C121C] border border-white/10 rounded-xl p-4">
                   <div className="text-2xl font-extrabold text-[#6DA7BF]">24/7</div>
-                  <div className="text-xs text-slate-400 mt-1">UK Emergency Support</div>
+                  <div className="text-xs text-slate-400 mt-1">UK &amp; Worldwide Support</div>
                 </div>
               </div>
             </div>
@@ -665,7 +665,7 @@ export default function OmronPlcPage() {
               Real-World Problems We Solve for Omron Automation Systems
             </h2>
             <p className="text-slate-400 text-xs sm:text-sm font-light">
-              Manufacturers across the UK trust MASK Control Systems to resolve persistent EtherCAT communication issues, modernize obsolete hardware, and unlock higher machine speed.
+              Manufacturers across the UK and worldwide trust MASK Control Systems to resolve persistent EtherCAT communication issues, modernize obsolete hardware, and unlock higher machine speed.
             </p>
           </div>
 
@@ -901,7 +901,7 @@ export default function OmronPlcPage() {
           <div className="pt-6 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400 border-t border-white/10 max-w-lg mx-auto">
             <div className="flex items-center gap-1.5">
               <Check className="w-3.5 h-3.5 text-[#6DA7BF]" />
-              <span>Devon Workshop &amp; UK Wide</span>
+              <span>Devon Workshop &bull; UK &amp; Worldwide</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Check className="w-3.5 h-3.5 text-[#6DA7BF]" />
