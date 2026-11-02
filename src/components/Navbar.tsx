@@ -12,7 +12,6 @@ import {
   Factory, 
   PhoneCall,
   ArrowRight,
-  Layers,
   Activity,
   ChevronRight
 } from "lucide-react";
@@ -87,7 +86,7 @@ export default function Navbar() {
             Home
           </Link>
 
-          {/* 2. Services Dropdown (Clean 2-Column Mega Menu) */}
+          {/* 2. Services Dropdown (Single Sleek Column) */}
           <div 
             className="relative"
             onMouseEnter={() => setServicesOpen(true)}
@@ -105,63 +104,41 @@ export default function Navbar() {
               <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${servicesOpen ? "rotate-180 text-[#6DA7BF]" : "text-slate-400"}`} />
             </Link>
 
-            {/* Services Floating Mega Menu */}
+            {/* Services Floating Dropdown */}
             {servicesOpen && (
-              <div className="absolute top-full -left-20 pt-3 w-[560px] animate-in fade-in slide-in-from-top-2 duration-200">
-                <div className="bg-[#0B1017] rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.8)] border border-white/10 p-5 grid grid-cols-2 gap-5 backdrop-blur-3xl">
-                  {/* Column 1: Core Engineering */}
-                  <div>
-                    <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
-                      <Cpu className="w-3.5 h-3.5 text-[#6DA7BF]" />
-                      Core Engineering
-                    </p>
-                    <div className="space-y-1">
-                      {servicesList.slice(0, 4).map((s) => (
-                        <Link 
-                          key={s.href} 
-                          href={s.href}
-                          className="block p-2 rounded-xl hover:bg-white/5 transition-colors group/item"
-                        >
-                          <div className="text-xs font-semibold text-slate-200 group-hover/item:text-[#6DA7BF] transition-colors">
-                            {s.title}
-                          </div>
-                          <p className="text-[11px] text-slate-400 line-clamp-1 mt-0.5 font-light">
-                            {s.description}
-                          </p>
-                        </Link>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Column 2: Integration & Support */}
-                  <div className="border-l border-white/10 pl-5">
-                    <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2.5 flex items-center gap-1.5">
-                      <Layers className="w-3.5 h-3.5 text-[#6DA7BF]" />
-                      Integration &amp; Support
-                    </p>
-                    <div className="space-y-1">
-                      {servicesList.slice(4).map((s) => (
-                        <Link 
-                          key={s.href} 
-                          href={s.href}
-                          className="block p-2 rounded-xl hover:bg-white/5 transition-colors group/item"
-                        >
-                          <div className="text-xs font-semibold text-slate-200 group-hover/item:text-[#6DA7BF] transition-colors">
-                            {s.title}
-                          </div>
-                          <p className="text-[11px] text-slate-400 line-clamp-1 mt-0.5 font-light">
-                            {s.description}
-                          </p>
-                        </Link>
-                      ))}
-                    </div>
+              <div className="absolute top-full -left-6 pt-3 w-[330px] animate-in fade-in slide-in-from-top-2 duration-200">
+                <div className="bg-[#0B1017] rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.8)] border border-white/10 p-3 space-y-1 backdrop-blur-3xl">
+                  <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider px-3 py-1.5 flex items-center gap-2 border-b border-white/10 mb-1">
+                    <Cpu className="w-3.5 h-3.5 text-[#6DA7BF]" />
+                    Our Engineering Services
+                  </p>
+                  {servicesList.map((s) => (
+                    <Link 
+                      key={s.href} 
+                      href={s.href}
+                      className="flex items-center justify-between px-3 py-2 rounded-xl hover:bg-white/5 transition-colors group/item"
+                    >
+                      <div className="text-xs font-semibold text-slate-200 group-hover/item:text-[#6DA7BF] transition-colors">
+                        {s.title}
+                      </div>
+                      <ChevronRight className="w-3.5 h-3.5 text-slate-500 opacity-0 group-hover/item:opacity-100 group-hover/item:text-[#6DA7BF] group-hover/item:translate-x-0.5 transition-all shrink-0" />
+                    </Link>
+                  ))}
+                  <div className="pt-2 mt-1 border-t border-white/10 px-3">
+                    <Link 
+                      href="/services/" 
+                      className="text-[11px] font-semibold text-[#6DA7BF] hover:underline flex items-center justify-between"
+                    >
+                      <span>Explore All Services</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
                   </div>
                 </div>
               </div>
             )}
           </div>
 
-          {/* 3. PLC Platforms Dropdown (Dedicated Top-Level Item) */}
+          {/* 3. PLC Platforms Dropdown (Single Sleek Column) */}
           <div 
             className="relative"
             onMouseEnter={() => setPlcOpen(true)}
@@ -181,54 +158,54 @@ export default function Navbar() {
 
             {/* PLC Platforms Floating Dropdown */}
             {plcOpen && (
-              <div className="absolute top-full -left-28 pt-3 w-[560px] animate-in fade-in slide-in-from-top-2 duration-200">
-                <div className="bg-[#0B1017] rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.8)] border border-white/10 p-5 backdrop-blur-3xl">
+              <div className="absolute top-full -left-8 pt-3 w-[300px] animate-in fade-in slide-in-from-top-2 duration-200">
+                <div className="bg-[#0B1017] rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.8)] border border-white/10 p-3 space-y-1 backdrop-blur-3xl">
                   {/* Header */}
-                  <div className="flex items-center justify-between pb-3 mb-2.5 border-b border-white/10">
-                    <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
+                  <div className="flex items-center justify-between px-3 py-1.5 border-b border-white/10 mb-1">
+                    <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider flex items-center gap-2">
                       <Activity className="w-3.5 h-3.5 text-[#6DA7BF]" />
-                      Supported PLC Platforms
+                      Supported PLCs
                     </p>
                     <Link 
                       href="/plc-programming/" 
-                      className="text-[11px] font-bold text-[#6DA7BF] hover:text-white flex items-center gap-1 transition-colors group/hub"
+                      className="text-[10px] font-bold text-[#6DA7BF] hover:underline"
                     >
-                      <span>Architecture Hub</span>
-                      <ChevronRight className="w-3 h-3 group-hover/hub:translate-x-0.5 transition-transform" />
+                      Hub &rarr;
                     </Link>
                   </div>
 
-                  {/* 2-Column Grid of 9 PLC Brands */}
-                  <div className="grid grid-cols-2 gap-1.5">
-                    {plcBrands.map((b) => (
+                  {/* 9 PLC Brands List */}
+                  {plcBrands.map((b) => {
+                    const brandName = b.title
+                      .replace(" PLC Systems", "")
+                      .replace(" PLC Integration", "")
+                      .replace(" PLC", "");
+                    const displayName = 
+                      brandName === "Delta" 
+                        ? "Delta Automation" 
+                        : (brandName === "Mitsubishi" ? "Mitsubishi Electric" : brandName);
+                    
+                    return (
                       <Link 
                         key={b.href}
                         href={b.href}
-                        className="p-2.5 rounded-xl hover:bg-white/5 transition-colors group/item flex items-center justify-between"
+                        className="flex items-center justify-between px-3 py-2 rounded-xl hover:bg-white/5 transition-colors group/plc"
                       >
-                        <div className="min-w-0 pr-2">
-                          <div className="text-xs font-semibold text-slate-200 group-hover/item:text-[#6DA7BF] transition-colors truncate">
-                            {b.title.replace(" PLC Systems", "").replace(" PLC Integration", "").replace(" PLC", "")}
-                          </div>
-                          <p className="text-[10.5px] text-slate-400 truncate font-light mt-0.5">
-                            {b.description?.split(",")[0] || b.description}
-                          </p>
+                        <div className="text-xs font-semibold text-slate-200 group-hover/plc:text-[#6DA7BF] transition-colors">
+                          {displayName}
                         </div>
-                        <ChevronRight className="w-3.5 h-3.5 text-slate-500 group-hover/item:text-[#6DA7BF] opacity-0 group-hover/item:opacity-100 transition-opacity shrink-0" />
+                        <ChevronRight className="w-3.5 h-3.5 text-slate-500 opacity-0 group-hover/plc:opacity-100 group-hover/plc:text-[#6DA7BF] group-hover/plc:translate-x-0.5 transition-all shrink-0" />
                       </Link>
-                    ))}
-                  </div>
+                    );
+                  })}
 
-                  {/* Bottom Banner */}
-                  <div className="mt-3 pt-3 border-t border-white/10 flex items-center justify-between px-1">
-                    <span className="text-[11px] text-slate-400 font-light">
-                      Cross-platform migration &amp; multi-vendor logic
-                    </span>
-                    <Link
-                      href="/plc-programming/"
-                      className="text-[11px] font-semibold text-[#6DA7BF] hover:underline flex items-center gap-1"
+                  {/* Bottom Link */}
+                  <div className="pt-2 mt-1 border-t border-white/10 px-3">
+                    <Link 
+                      href="/plc-programming/" 
+                      className="text-[11px] font-semibold text-[#6DA7BF] hover:underline flex items-center justify-between"
                     >
-                      <span>View All PLCs</span>
+                      <span>Explore PLC Hub</span>
                       <ArrowRight className="w-3 h-3" />
                     </Link>
                   </div>
@@ -237,7 +214,7 @@ export default function Navbar() {
             )}
           </div>
 
-          {/* 4. Industries Dropdown */}
+          {/* 4. Industries Dropdown (Single Sleek Column) */}
           <div 
             className="relative"
             onMouseEnter={() => setIndustriesOpen(true)}
@@ -267,13 +244,23 @@ export default function Navbar() {
                     <Link 
                       key={ind.href}
                       href={ind.href}
-                      className="block px-3 py-2 rounded-xl hover:bg-white/5 transition-colors group/ind"
+                      className="flex items-center justify-between px-3 py-2 rounded-xl hover:bg-white/5 transition-colors group/ind"
                     >
                       <div className="text-xs font-semibold text-slate-200 group-hover/ind:text-[#6DA7BF] transition-colors">
                         {ind.title}
                       </div>
+                      <ChevronRight className="w-3.5 h-3.5 text-slate-500 opacity-0 group-hover/ind:opacity-100 group-hover/ind:text-[#6DA7BF] group-hover/ind:translate-x-0.5 transition-all shrink-0" />
                     </Link>
                   ))}
+                  <div className="pt-2 mt-1 border-t border-white/10 px-3">
+                    <Link 
+                      href="/industries/" 
+                      className="text-[11px] font-semibold text-[#6DA7BF] hover:underline flex items-center justify-between"
+                    >
+                      <span>All Industries</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  </div>
                 </div>
               </div>
             )}
@@ -346,7 +333,7 @@ export default function Navbar() {
             >
               Services
             </Link>
-            <div className="pl-3 py-2 space-y-2 border-l border-white/10 mt-1">
+            <div className="pl-3 py-2 space-y-1.5 border-l border-white/10 mt-1">
               {servicesList.map((s) => (
                 <Link 
                   key={s.href}
@@ -381,16 +368,26 @@ export default function Navbar() {
             </div>
             <div className="pl-3 py-2 border-l border-white/10 mt-1">
               <div className="grid grid-cols-2 gap-1.5">
-                {plcBrands.map((b) => (
-                  <Link
-                    key={b.href}
-                    href={b.href}
-                    onClick={() => setMobileMenuOpen(false)}
-                    className="text-xs text-slate-400 hover:text-white py-1 truncate"
-                  >
-                    &bull; {b.title.replace(" PLC Systems", "").replace(" PLC Integration", "").replace(" PLC", "")}
-                  </Link>
-                ))}
+                {plcBrands.map((b) => {
+                  const brandName = b.title
+                    .replace(" PLC Systems", "")
+                    .replace(" PLC Integration", "")
+                    .replace(" PLC", "");
+                  const displayName = 
+                    brandName === "Delta" 
+                      ? "Delta Automation" 
+                      : (brandName === "Mitsubishi" ? "Mitsubishi Electric" : brandName);
+                  return (
+                    <Link
+                      key={b.href}
+                      href={b.href}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className="text-xs text-slate-400 hover:text-white py-1 truncate"
+                    >
+                      &bull; {displayName}
+                    </Link>
+                  );
+                })}
               </div>
             </div>
           </div>
