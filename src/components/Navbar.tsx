@@ -19,6 +19,10 @@ import { servicesList, plcBrands, industriesList } from "@/data/navigation";
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const [mobilePlcOpen, setMobilePlcOpen] = useState(false);
+  const [mobileIndustriesOpen, setMobileIndustriesOpen] = useState(false);
+
   const [servicesOpen, setServicesOpen] = useState(false);
   const [plcOpen, setPlcOpen] = useState(false);
   const [industriesOpen, setIndustriesOpen] = useState(false);
@@ -32,6 +36,13 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const closeMobileMenu = () => {
+    setMobileMenuOpen(false);
+    setMobileServicesOpen(false);
+    setMobilePlcOpen(false);
+    setMobileIndustriesOpen(false);
+  };
 
   const isServicesActive = 
     pathname.startsWith("/services") || 
@@ -315,126 +326,168 @@ export default function Navbar() {
 
       {/* Mobile Drawer (Styled to match the floating aesthetic) */}
       {mobileMenuOpen && (
-        <div className="lg:hidden mt-2 max-w-7xl mx-auto rounded-2xl bg-[#0B1017]/98 border border-white/10 p-5 space-y-4 backdrop-blur-2xl shadow-2xl animate-in fade-in duration-200 max-h-[calc(100vh-110px)] overflow-y-auto">
+        <div className="lg:hidden mt-2 max-w-7xl mx-auto rounded-2xl bg-[#0B1017]/98 border border-white/10 p-5 space-y-3 backdrop-blur-2xl shadow-2xl animate-in fade-in duration-200 max-h-[calc(100vh-110px)] overflow-y-auto">
+          {/* Home Link */}
           <Link 
             href="/" 
-            onClick={() => setMobileMenuOpen(false)}
-            className="block py-2 text-sm font-semibold text-white border-b border-white/10"
+            onClick={closeMobileMenu}
+            className="block py-2.5 text-sm font-semibold text-white border-b border-white/10"
           >
             Home
           </Link>
 
-          {/* Mobile Services */}
-          <div>
-            <Link 
-              href="/services/" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-1 text-sm font-semibold text-white"
+          {/* Mobile Services Accordion */}
+          <div className="border-b border-white/10 pb-2">
+            <button
+              type="button"
+              onClick={() => setMobileServicesOpen(!mobileServicesOpen)}
+              className="w-full flex items-center justify-between py-2 text-sm font-semibold text-white hover:text-[#6DA7BF] transition-colors"
             >
-              Services
-            </Link>
-            <div className="pl-3 py-2 space-y-1.5 border-l border-white/10 mt-1">
-              {servicesList.map((s) => (
-                <Link 
-                  key={s.href}
-                  href={s.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block text-xs text-slate-300 hover:text-[#6DA7BF] font-medium"
-                >
-                  {s.title}
-                </Link>
-              ))}
-            </div>
-          </div>
-
-          {/* Mobile PLC Platforms */}
-          <div>
-            <div className="flex items-center justify-between py-1">
-              <Link 
-                href="/plc-programming/" 
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-sm font-semibold text-white hover:text-[#6DA7BF] flex items-center gap-1.5"
-              >
-                <Activity className="w-3.5 h-3.5 text-[#6DA7BF]" />
-                PLC Platforms
-              </Link>
-              <Link 
-                href="/plc-programming/" 
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-[10px] font-bold text-[#6DA7BF] uppercase tracking-wider"
-              >
-                Hub &rarr;
-              </Link>
-            </div>
-            <div className="pl-3 py-2 border-l border-white/10 mt-1">
-              <div className="grid grid-cols-2 gap-1.5">
-                {plcBrands.map((b) => {
-                  const brandName = b.title
-                    .replace(" PLC Systems", "")
-                    .replace(" PLC Integration", "")
-                    .replace(" PLC", "");
-                  const displayName = 
-                    brandName === "Delta" 
-                      ? "Delta Automation" 
-                      : (brandName === "Mitsubishi" ? "Mitsubishi Electric" : brandName);
-                  return (
-                    <Link
-                      key={b.href}
-                      href={b.href}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="text-xs text-slate-400 hover:text-white py-1 truncate"
-                    >
-                      &bull; {displayName}
-                    </Link>
-                  );
-                })}
+              <span className="flex items-center gap-2">
+                <Cpu className="w-4 h-4 text-[#6DA7BF]" />
+                Services
+              </span>
+              <ChevronDown className={`w-4 h-4 transition-transform duration-200 text-slate-400 ${mobileServicesOpen ? "rotate-180 text-[#6DA7BF]" : ""}`} />
+            </button>
+            {mobileServicesOpen && (
+              <div className="pl-3 py-2 space-y-1 border-l border-[#6DA7BF]/40 ml-2 mt-1 animate-in fade-in duration-200">
+                {servicesList.map((s) => (
+                  <Link 
+                    key={s.href}
+                    href={s.href}
+                    onClick={closeMobileMenu}
+                    className="block text-xs text-slate-300 hover:text-[#6DA7BF] py-1.5 transition-colors"
+                  >
+                    {s.title}
+                  </Link>
+                ))}
+                <div className="pt-1.5">
+                  <Link 
+                    href="/services/" 
+                    onClick={closeMobileMenu}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#6DA7BF] hover:underline"
+                  >
+                    <span>All Services Overview</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
+                </div>
               </div>
-            </div>
+            )}
           </div>
 
-          {/* Mobile Industries */}
-          <div>
-            <Link 
-              href="/industries/" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-1 text-sm font-semibold text-white"
+          {/* Mobile PLC Platforms Accordion */}
+          <div className="border-b border-white/10 pb-2">
+            <button
+              type="button"
+              onClick={() => setMobilePlcOpen(!mobilePlcOpen)}
+              className="w-full flex items-center justify-between py-2 text-sm font-semibold text-white hover:text-[#6DA7BF] transition-colors"
             >
-              Industries
-            </Link>
-            <div className="pl-3 py-2 space-y-1.5 border-l border-white/10 mt-1">
-              {industriesList.map((ind) => (
-                <Link 
-                  key={ind.href}
-                  href={ind.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block text-xs text-slate-400 hover:text-[#6DA7BF]"
-                >
-                  {ind.title}
-                </Link>
-              ))}
-            </div>
+              <span className="flex items-center gap-2">
+                <Activity className="w-4 h-4 text-[#6DA7BF]" />
+                PLC Platforms
+              </span>
+              <ChevronDown className={`w-4 h-4 transition-transform duration-200 text-slate-400 ${mobilePlcOpen ? "rotate-180 text-[#6DA7BF]" : ""}`} />
+            </button>
+            {mobilePlcOpen && (
+              <div className="pl-3 py-2 border-l border-[#6DA7BF]/40 ml-2 mt-1 animate-in fade-in duration-200">
+                <div className="grid grid-cols-2 gap-1.5">
+                  {plcBrands.map((b) => {
+                    const brandName = b.title
+                      .replace(" PLC Systems", "")
+                      .replace(" PLC Integration", "")
+                      .replace(" PLC", "");
+                    const displayName = 
+                      brandName === "Delta" 
+                        ? "Delta Automation" 
+                        : (brandName === "Mitsubishi" ? "Mitsubishi Electric" : brandName);
+                    return (
+                      <Link
+                        key={b.href}
+                        href={b.href}
+                        onClick={closeMobileMenu}
+                        className="text-xs text-slate-300 hover:text-[#6DA7BF] py-1.5 truncate"
+                      >
+                        &bull; {displayName}
+                      </Link>
+                    );
+                  })}
+                </div>
+                <div className="pt-2">
+                  <Link 
+                    href="/plc-programming/" 
+                    onClick={closeMobileMenu}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#6DA7BF] hover:underline"
+                  >
+                    <span>PLC Architecture Hub</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
+                </div>
+              </div>
+            )}
           </div>
 
+          {/* Mobile Industries Accordion */}
+          <div className="border-b border-white/10 pb-2">
+            <button
+              type="button"
+              onClick={() => setMobileIndustriesOpen(!mobileIndustriesOpen)}
+              className="w-full flex items-center justify-between py-2 text-sm font-semibold text-white hover:text-[#6DA7BF] transition-colors"
+            >
+              <span className="flex items-center gap-2">
+                <Factory className="w-4 h-4 text-[#6DA7BF]" />
+                Industries
+              </span>
+              <ChevronDown className={`w-4 h-4 transition-transform duration-200 text-slate-400 ${mobileIndustriesOpen ? "rotate-180 text-[#6DA7BF]" : ""}`} />
+            </button>
+            {mobileIndustriesOpen && (
+              <div className="pl-3 py-2 space-y-1 border-l border-[#6DA7BF]/40 ml-2 mt-1 animate-in fade-in duration-200">
+                {industriesList.map((ind) => (
+                  <Link 
+                    key={ind.href}
+                    href={ind.href}
+                    onClick={closeMobileMenu}
+                    className="block text-xs text-slate-300 hover:text-[#6DA7BF] py-1.5 transition-colors"
+                  >
+                    {ind.title}
+                  </Link>
+                ))}
+                <div className="pt-1.5">
+                  <Link 
+                    href="/industries/" 
+                    onClick={closeMobileMenu}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#6DA7BF] hover:underline"
+                  >
+                    <span>All Industries</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
+                </div>
+              </div>
+            )}
+          </div>
+
+          {/* Projects Link */}
           <Link 
             href="/projects/" 
-            onClick={() => setMobileMenuOpen(false)}
-            className="block py-2 text-sm font-semibold text-white border-b border-white/10"
+            onClick={closeMobileMenu}
+            className="block py-2.5 text-sm font-semibold text-white border-b border-white/10"
           >
             Projects
           </Link>
 
+          {/* About us Link */}
           <Link 
             href="/about/" 
-            onClick={() => setMobileMenuOpen(false)}
-            className="block py-2 text-sm font-semibold text-white border-b border-white/10"
+            onClick={closeMobileMenu}
+            className="block py-2.5 text-sm font-semibold text-white border-b border-white/10"
           >
             About us
           </Link>
 
+          {/* Mobile CTA */}
           <div className="pt-2">
             <Link 
               href="/contact/" 
-              onClick={() => setMobileMenuOpen(false)}
+              onClick={closeMobileMenu}
               className="w-full h-12 rounded-full bg-[#6DA7BF] text-[#070D16] font-bold text-xs uppercase tracking-wider text-center flex items-center justify-center gap-2 shadow-lg shadow-[#6DA7BF]/20"
             >
               <PhoneCall className="w-4 h-4" />
