@@ -19,8 +19,7 @@ export const plcPlatformsList: PlcPlatform[] = [
   { name: "ALLEN-BRADLEY", sub: "Rockwell ControlLogix & CompactLogix", href: "/allen-bradley-plc/" },
   { name: "DELTA AUTOMATION", sub: "DVP Series & AS High-Performance", href: "/contact/" },
   { name: "PHOENIX CONTACT", sub: "PLCnext Technology & Axioline", href: "/contact/" },
-  { name: "OMRON", sub: "Sysmac Studio • NJ & NX Series", href: "/omron-plc/" },
-  { name: "BECKHOFF", sub: "TwinCAT 3 PC-based Automation", href: "/beckhoff-plc/" }
+  { name: "OMRON", sub: "Sysmac Studio • NJ & NX Series", href: "/omron-plc/" }
 ];
 
 export default function PlcPlatformsCarousel() {
