@@ -103,14 +103,14 @@ export default function ContactPage() {
             "addressLocality": "Cullompton",
             "addressRegion": "Devon",
             "postalCode": "EX15 1BS",
-            "addressCountry": "GB",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "28",
-          "bestRating": "5",
-          "worstRating": "1"
-        }
+            "addressCountry": "GB"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "28",
+            "bestRating": "5",
+            "worstRating": "1"
           },
           "openingHours": "Mo-Fr 08:00-17:30"
         }

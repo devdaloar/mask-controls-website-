@@ -92,16 +92,16 @@ export default function IndustriesHubPage() {
         "provider": {
           "@type": "Organization",
           "name": "MASK Control Systems Limited",
-          "url": "https://maskcontrols.com"
+          "url": "https://maskcontrols.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "38",
+            "bestRating": "5",
+            "worstRating": "1"
+          }
         },
         "description": "Comprehensive automation engineering, bespoke control panels, and PLC system solutions designed for high-compliance, high-precision industrial sectors.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "38",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
         "hasPart": industriesList.map((ind) => ({
           "@type": "Service",
           "name": ind.title,

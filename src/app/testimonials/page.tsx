@@ -76,14 +76,14 @@ export default function TestimonialsPage() {
           "name": "Mask Control Systems Limited",
           "telephone": "+44 7412 999343",
           "email": "sales@maskcontrols.com",
-          "url": "https://maskcontrols.com"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "38",
-          "bestRating": "5",
-          "worstRating": "1"
+          "url": "https://maskcontrols.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "38",
+            "bestRating": "5",
+            "worstRating": "1"
+          }
         }
       }
     ]
