@@ -104,13 +104,15 @@ export function createServiceSchema(params: {
     "description": params.description,
     "url": params.url,
     "provider": {
-      "@id": "https://maskcontrols.com/#organization"
+      "@type": "Organization",
+      "name": "MASK Control Systems Limited",
+      "url": "https://maskcontrols.com",
+      "aggregateRating": AGGREGATE_RATING_SCHEMA
     },
     "areaServed": [
       { "@type": "Country", "name": "United Kingdom" },
       { "@type": "AdministrativeArea", "name": "Worldwide" }
     ],
-    "aggregateRating": AGGREGATE_RATING_SCHEMA,
     ...(params.image ? { "image": params.image } : {})
   };
 }

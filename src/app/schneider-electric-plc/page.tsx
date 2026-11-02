@@ -114,14 +114,7 @@ export default function SchneiderElectricPlcPage() {
         "areaServed": [
           { "@type": "Country", "name": "United Kingdom" },
           { "@type": "AdministrativeArea", "name": "Worldwide" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "38",
-          "bestRating": "5",
-          "worstRating": "1"
-        }
+        ]
       },
       {
         "@type": "FAQPage",
