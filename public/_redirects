@@ -1,6 +1,39 @@
 # Canonical domain redirect (www to non-www)
 https://www.maskcontrols.com/* https://maskcontrols.com/:splat 301
 
+# Legacy WordPress PLC-Platform slugs to modern URLs
+/plc-platforms/siemens/ /siemens-plc/ 301
+/plc-platforms/siemens /siemens-plc/ 301
+/plc-platforms/mitsubishi/ /mitsubishi-plc/ 301
+/plc-platforms/mitsubishi /mitsubishi-plc/ 301
+/plc-platforms/unitronics/ /unitronics-plc/ 301
+/plc-platforms/unitronics /unitronics-plc/ 301
+/plc-platforms/allen-bradley/ /allen-bradley-plc/ 301
+/plc-platforms/allen-bradley /allen-bradley-plc/ 301
+/plc-platforms/schneider-electric/ /schneider-electric-plc/ 301
+/plc-platforms/schneider-electric /schneider-electric-plc/ 301
+/plc-platforms/abb/ /abb-plc/ 301
+/plc-platforms/abb /abb-plc/ 301
+/plc-platforms/omron/ /omron-plc/ 301
+/plc-platforms/omron /omron-plc/ 301
+/plc-platforms/delta-automation/ /delta-automation-plc/ 301
+/plc-platforms/delta-automation /delta-automation-plc/ 301
+/plc-platforms/phoenix-contact/ /phoenix-contact-plc/ 301
+/plc-platforms/phoenix-contact /phoenix-contact-plc/ 301
+/plc-platforms/ /plc-programming/ 301
+/plc-platforms /plc-programming/ 301
+/plc-platforms/* /plc-programming/ 301
+
+# Legacy WordPress Blog slugs to modern URLs
+/blog/industrial-control-panel-standards/ /blog/industrial-control-panel-standards-bs-7671-en-60204-1-guide/ 301
+/blog/industrial-control-panel-standards /blog/industrial-control-panel-standards-bs-7671-en-60204-1-guide/ 301
+/blog/legacy-plc-replacement/ /blog/legacy-plc-migration-strategy-guide/ 301
+/blog/legacy-plc-replacement /blog/legacy-plc-migration-strategy-guide/ 301
+/blog/legacy-plc-migration/ /blog/legacy-plc-migration-strategy-guide/ 301
+/blog/legacy-plc-migration /blog/legacy-plc-migration-strategy-guide/ 301
+/blog/outsourcing-plc-work/ /blog/why-uk-manufacturers-are-outsourcing-plc-work/ 301
+/blog/outsourcing-plc-work /blog/why-uk-manufacturers-are-outsourcing-plc-work/ 301
+
 # Obsolete Beckhoff page redirect
 /beckhoff-plc/ /plc-programming/ 301
 /beckhoff-plc /plc-programming/ 301

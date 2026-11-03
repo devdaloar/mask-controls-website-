@@ -157,7 +157,7 @@ export default function TestimonialsPage() {
                 </div>
                 <div className="text-xs">
                   <span className="font-extrabold text-white text-sm">4.9 / 5.0</span>
-                  <span className="text-slate-400 ml-1.5">(38+ Client Reviews)</span>
+                  <span className="text-slate-400 ml-1.5">(Across 38+ Automation Projects)</span>
                 </div>
               </div>
 
@@ -348,7 +348,7 @@ export default function TestimonialsPage() {
           </div>
 
           <p className="text-[11px] sm:text-xs text-slate-500 pt-2">
-            Unit 11, Simmonds Place, Kingsmill Industrial Estate, Cullompton, EX15 1BS, UK &bull; sales@maskcontrols.com
+            Unit 11, Simmonds Place, Kingsmill Industrial Estate, Saunders Way, Cullompton, EX15 1BS, UK &bull; sales@maskcontrols.com
           </p>
         </div>
       </section>
