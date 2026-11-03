@@ -935,12 +935,12 @@ export default function SiemensPlcPage() {
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
             {[
-              { title: "Food & FMCG", href: "/industries/food-beverage/" },
-              { title: "Medical & Pharma", href: "/industries/pharmaceuticals/" },
-              { title: "Marine & Offshore", href: "/industries/marine-defence/" },
-              { title: "Automotive", href: "/industries/automotive/" },
-              { title: "Logistics & Warehousing", href: "/industries/materials-handling/" },
-              { title: "Aerospace & Defence", href: "/industries/aerospace/" }
+              { title: "Food & FMCG", href: "/industries/food-fmcg-automation/" },
+              { title: "Medical & Pharma", href: "/industries/pharmaceutical-medical/" },
+              { title: "Marine & Offshore", href: "/industries/marine-automation-systems/" },
+              { title: "Automotive", href: "/industries/automotive-automation-for-tier-2-3-suppliers/" },
+              { title: "Logistics & Warehousing", href: "/industries/logistics-warehousing-automation-solutions/" },
+              { title: "Aerospace & Defence", href: "/industries/aerospace-defence/" }
             ].map((ind, idx) => (
               <Link
                 key={idx}

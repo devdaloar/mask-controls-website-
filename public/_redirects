@@ -1,6 +1,22 @@
 # Canonical domain redirect (www to non-www)
 https://www.maskcontrols.com/* https://maskcontrols.com/:splat 301
 
+# Industry URL Aliases & Legacy Redirects
+/industries/food-beverage/ /industries/food-fmcg-automation/ 301
+/industries/food-beverage /industries/food-fmcg-automation/ 301
+/industries/automotive/ /industries/automotive-automation-for-tier-2-3-suppliers/ 301
+/industries/automotive /industries/automotive-automation-for-tier-2-3-suppliers/ 301
+/industries/materials-handling/ /industries/logistics-warehousing-automation-solutions/ 301
+/industries/materials-handling /industries/logistics-warehousing-automation-solutions/ 301
+/industries/marine-defence/ /industries/marine-automation-systems/ 301
+/industries/marine-defence /industries/marine-automation-systems/ 301
+/industries/aerospace/ /industries/aerospace-defence/ 301
+/industries/aerospace /industries/aerospace-defence/ 301
+/industries/pharmaceuticals/ /industries/pharmaceutical-medical/ 301
+/industries/pharmaceuticals /industries/pharmaceutical-medical/ 301
+/industries/manufacturing/ /industries/ 301
+/industries/manufacturing /industries/ 301
+
 # Legacy WordPress PLC-Platform slugs to modern URLs
 /plc-platforms/siemens/ /siemens-plc/ 301
 /plc-platforms/siemens /siemens-plc/ 301

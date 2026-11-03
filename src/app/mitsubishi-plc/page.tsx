@@ -922,12 +922,12 @@ export default function MitsubishiPlcPage() {
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
             {[
-              { title: "Food & FMCG", href: "/industries/food-beverage/" },
-              { title: "Automotive", href: "/industries/automotive/" },
-              { title: "Manufacturing", href: "/industries/manufacturing/" },
-              { title: "Logistics & Warehousing", href: "/industries/materials-handling/" },
-              { title: "Marine", href: "/industries/marine-defence/" },
-              { title: "Aerospace & Defence", href: "/industries/aerospace/" }
+              { title: "Food & FMCG", href: "/industries/food-fmcg-automation/" },
+              { title: "Automotive", href: "/industries/automotive-automation-for-tier-2-3-suppliers/" },
+              { title: "Water & Utilities", href: "/industries/water-utilities-automation-solutions/" },
+              { title: "Logistics & Warehousing", href: "/industries/logistics-warehousing-automation-solutions/" },
+              { title: "Marine & Offshore", href: "/industries/marine-automation-systems/" },
+              { title: "Aerospace & Defence", href: "/industries/aerospace-defence/" }
             ].map((ind, idx) => (
               <Link
                 key={idx}
