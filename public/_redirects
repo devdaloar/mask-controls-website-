@@ -1,2 +1,6 @@
+# Canonical domain redirect (www to non-www)
+https://www.maskcontrols.com/* https://maskcontrols.com/:splat 301
+
+# Obsolete Beckhoff page redirect
 /beckhoff-plc/ /plc-programming/ 301
 /beckhoff-plc /plc-programming/ 301

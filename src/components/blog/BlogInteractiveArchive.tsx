@@ -25,7 +25,13 @@ export default function BlogInteractiveArchive() {
   const [selectedCategory, setSelectedCategory] = useState<string>("All Articles");
   const [searchQuery, setSearchQuery] = useState<string>("");
 
+  const featuredPost = blogPosts.find(p => p.featured) || blogPosts[0];
+
   const filteredPosts = blogPosts.filter((post) => {
+    // If viewing All Articles without search, omit the featured post from the grid below
+    if (selectedCategory === "All Articles" && !searchQuery && featuredPost && post.id === featuredPost.id) {
+      return false;
+    }
     const matchesCategory = 
       selectedCategory === "All Articles" || post.category === selectedCategory;
     const matchesSearch = 
@@ -34,8 +40,6 @@ export default function BlogInteractiveArchive() {
       post.tags.some(t => t.toLowerCase().includes(searchQuery.toLowerCase()));
     return matchesCategory && matchesSearch;
   });
-
-  const featuredPost = blogPosts.find(p => p.featured) || blogPosts[0];
 
   return (
     <div className="space-y-12">

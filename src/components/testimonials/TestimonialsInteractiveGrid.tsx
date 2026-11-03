@@ -186,7 +186,8 @@ export default function TestimonialsInteractiveGrid() {
   const [activeCategory, setActiveCategory] = useState<string>("all");
 
   const filteredTestimonials = testimonialsData.filter((item) => {
-    if (activeCategory === "all") return true;
+    // When on "all", featured endorsements are already displayed in the hero banner above
+    if (activeCategory === "all") return !item.featured;
     return item.category === activeCategory;
   });
 
