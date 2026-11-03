@@ -953,7 +953,7 @@ export default function RemoteMonitoringPage() {
               <Globe2 className="w-7 h-7 text-[#6DA7BF] mb-4" />
               <h3 className="text-base font-bold text-white mb-2">UK-Based Engineering with Global Reach</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Engineers located in Birmingham, UK, providing expert technical analysis and rapid dispatch when physical intervention is needed.
+                Engineers based at our Cullompton, Devon facility, providing expert technical analysis and rapid dispatch when physical intervention is needed.
               </p>
             </div>
 

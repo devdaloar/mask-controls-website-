@@ -1001,7 +1001,7 @@ export default function MitsubishiPlcPage() {
               <Globe2 className="w-7 h-7 text-[#6DA7BF] mb-4" />
               <h3 className="text-base font-bold text-white mb-2">UK-Based with Global Deployment</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Engineered in Birmingham, UK, with on-site commissioning and support dispatched to facilities worldwide.
+                Engineered in Cullompton, Devon, UK, with on-site commissioning and support dispatched to facilities worldwide.
               </p>
             </div>
 

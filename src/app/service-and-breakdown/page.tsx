@@ -234,7 +234,7 @@ export default function ServiceAndBreakdownPage() {
       problem: "Distant or Unmanned Facilities",
       detail: "Pumping stations, remote test rigs, or international plants are costly and time-consuming to service in person.",
       solution: "Global Remote Dial-In Support",
-      solutionDetail: "Secure cloud telemetry and remote PLC access allow our Birmingham team to diagnose and repair issues worldwide without delay."
+      solutionDetail: "Secure cloud telemetry and remote PLC access allow our UK engineering team to diagnose and repair issues worldwide without delay."
     }
   ];
 
@@ -895,7 +895,7 @@ export default function ServiceAndBreakdownPage() {
               <Globe2 className="w-7 h-7 text-[#6DA7BF] mb-4" />
               <h3 className="text-base font-bold text-white mb-2">UK-Based Team with Global Coverage</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Centrally located in Birmingham with engineers supporting clients in Europe, the Middle East, and worldwide.
+                Headquartered in Cullompton, Devon, with field engineers supporting clients across the UK, Europe, the Middle East, and worldwide.
               </p>
             </div>
 

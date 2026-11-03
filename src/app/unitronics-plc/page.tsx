@@ -1012,7 +1012,7 @@ export default function UnitronicsPlcPage() {
               <Globe2 className="w-7 h-7 text-[#6DA7BF] mb-4" />
               <h3 className="text-base font-bold text-white mb-2">UK-Based with Global Reach</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Centrally headquartered in Birmingham, UK, with on-site commissioning and support deployed worldwide.
+                Engineered from our Cullompton, Devon facilities, with on-site commissioning and support deployed nationwide and worldwide.
               </p>
             </div>
 

@@ -1162,7 +1162,7 @@ export default function AutomotiveAutomationPage() {
                     <Check className="w-3.5 h-3.5 text-[#6DA7BF]" /> Head Office: Cullompton, Devon, UK
                   </span>
                   <span className="flex items-center gap-1.5">
-                    <Check className="w-3.5 h-3.5 text-[#6DA7BF]" /> Midlands Hub: Birmingham, UK (Automotive Heartland)
+                    <Check className="w-3.5 h-3.5 text-[#6DA7BF]" /> Dedicated Midlands Automotive Dispatch
                   </span>
                   <span className="flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-[#6DA7BF]" /> Global Program Deployment Capability

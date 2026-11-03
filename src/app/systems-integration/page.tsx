@@ -1051,7 +1051,7 @@ export default function SystemsIntegrationPage() {
               <Globe2 className="w-7 h-7 text-[#6DA7BF] mb-4" />
               <h3 className="text-base font-bold text-white mb-2">UK-Based Engineering with Global Delivery</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Central UK headquarters in Birmingham with field engineers deployed to client sites across the globe.
+                UK engineering headquarters in Cullompton, Devon, with field engineers deployed to client sites across the UK and globally.
               </p>
             </div>
 

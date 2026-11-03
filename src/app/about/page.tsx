@@ -139,7 +139,7 @@ export default function AboutPage() {
             "name": "Can MASK support projects outside of the South West and Midlands?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. While our primary fabrication workshop is located in Mid Devon and our engineering hub operates in Birmingham, we regularly commission and support industrial automation systems across the entire UK, Europe, the Middle East, and worldwide."
+              "text": "Yes. While our primary fabrication workshop and engineering headquarters are located in Cullompton, Devon, we regularly commission and support industrial automation systems across the entire UK, Europe, the Middle East, and worldwide."
             }
           },
           {
@@ -350,7 +350,7 @@ export default function AboutPage() {
     },
     {
       q: "Can MASK support projects outside of the South West and Midlands?",
-      a: "Yes. While our primary fabrication workshop is located in Mid Devon and our engineering hub operates in Birmingham, we regularly commission and support industrial automation systems across the entire UK, Europe, the Middle East, and worldwide."
+      a: "Yes. While our primary fabrication workshop and engineering headquarters are located in Cullompton, Devon, we regularly commission and support industrial automation systems across the entire UK, Europe, the Middle East, and worldwide."
     },
     {
       q: "Are your engineering practices aligned with regulated industry standards?",
@@ -930,9 +930,9 @@ export default function AboutPage() {
                 <div className="w-10 h-10 rounded-xl bg-[#6DA7BF]/15 flex items-center justify-center text-[#6DA7BF]">
                   <Factory className="w-5 h-5" />
                 </div>
-                <h3 className="text-base font-bold text-white">Midlands Engineering Hub</h3>
+                <h3 className="text-base font-bold text-white">Midlands &amp; Industrial Corridors</h3>
                 <p className="text-xs text-slate-400 leading-relaxed font-light">
-                  Dedicated regional support for automotive Tier 2/3 suppliers and heavy manufacturing throughout Birmingham and the West Midlands.
+                  Rapid field engineering deployment supporting automotive Tier 2/3 suppliers and heavy manufacturing throughout the Midlands and industrial regions.
                 </p>
               </div>
 

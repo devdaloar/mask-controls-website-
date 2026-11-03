@@ -1168,7 +1168,7 @@ export default function WaterUtilitiesAutomationPage() {
                     <Check className="w-3.5 h-3.5 text-[#6DA7BF]" /> Head Office: Cullompton, Devon, UK
                   </span>
                   <span className="flex items-center gap-1.5">
-                    <Check className="w-3.5 h-3.5 text-[#6DA7BF]" /> Midlands Hub: Birmingham, UK
+                    <Check className="w-3.5 h-3.5 text-[#6DA7BF]" /> Regional Utility &amp; UK Dispatch
                   </span>
                   <span className="flex items-center gap-1.5">
                     <Check className="w-3.5 h-3.5 text-[#6DA7BF]" /> Global Utilities Deployment Capability

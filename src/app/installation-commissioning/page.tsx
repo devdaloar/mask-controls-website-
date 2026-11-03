@@ -913,7 +913,7 @@ export default function InstallationCommissioningPage() {
               <Globe2 className="w-7 h-7 text-[#6DA7BF] mb-4" />
               <h3 className="text-base font-bold text-white mb-2">UK-Based Team with Global Reach</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Headquartered in Birmingham, UK, with engineering teams dispatched to client facilities internationally.
+                Headquartered in Cullompton, Devon, UK, with engineering teams dispatched to client facilities nationwide and internationally.
               </p>
             </div>
 
