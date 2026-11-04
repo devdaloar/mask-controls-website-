@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "ip66-vs-ip69k-hygienic-control-panel-design-guide",
+    slug: "ip66-vs-ip69k-hygienic-control-panel-design-guide",
+    title: "IP66 vs IP69K Hygienic Control Panel Design: Meeting EHEDG & Food Safety Standards in UK Plants",
+    subtitle: "A definitive engineering guide for food, dairy, and beverage manufacturers on washdown ratings, 316L stainless fabrication, sloped-roof geometry, and blue silicone sealing.",
+    category: "Industrial Automation",
+    date: "November 5, 2026",
+    isoDate: "2026-11-05",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Lead Hygienic Systems Specialists"
+    },
+    readTime: "14 min read",
+    image: "/images/hygienic-ip69k-control-panel-design.jpg",
+    excerpt: "Operating electrical enclosures in high-care food and beverage environments requires strict compliance with EHEDG and BS EN 1672-2. Explore the technical differences between IP66 and IP69K ratings, sloped-roof 30-degree geometries, blue silicone food-contact gaskets, hygienic cable entry, and closed-loop thermal calculation.",
+    featured: true,
+    tags: ["Hygienic Design", "IP69K Washdown", "Food & Beverage", "EHEDG Standards", "Control Panel Design", "UK Manufacturing"]
+  },
+  {
     id: "industrial-control-panel-standards-bs-7671-en-60204-1-guide",
     slug: "industrial-control-panel-standards-bs-7671-en-60204-1-guide",
     title: "Industrial Control Panel Standards in the UK: BS 7671 & EN 60204-1 Compliance Guide",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "13 min read",
     image: "/images/industrial-control-panel-standards-guide.jpg",
     excerpt: "Building or retrofitting an industrial control panel in the UK demands strict adherence to BS 7671 18th Edition and BS EN 60204-1. Explore how our engineering team calculates short-circuit withstand ratings, designs thermal dissipation, isolates EMC noise, and compiles UKCA Technical Construction Files.",
-    featured: true,
+    featured: false,
     tags: ["Control Panel Design", "BS 7671", "EN 60204-1", "UKCA Compliance", "Functional Safety", "UK Manufacturing"]
   },
   {
