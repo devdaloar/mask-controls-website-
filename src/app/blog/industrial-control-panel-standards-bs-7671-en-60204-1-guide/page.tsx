@@ -515,59 +515,65 @@ export default function ControlPanelStandardsBlogPage() {
               </div>
 
               <div className="space-y-4">
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    What is the primary difference between BS 7671 and BS EN 60204-1 for control panels?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">What is the primary difference between BS 7671 and BS EN 60204-1 for control panels?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     BS 7671 (the IET Wiring Regulations) governs fixed electrical installations within buildings up to the incoming supply terminals of the machine. BS EN 60204-1 specifically governs the electrical equipment and control systems of industrial machinery starting from the main incoming isolator switch, addressing machine-specific hazards, emergency stops, actuator interlocks, and operator safety.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    Why is Short-Circuit Current Rating (SCCR) critical in industrial panel design?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">Why is Short-Circuit Current Rating (SCCR) critical in industrial panel design?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     SCCR defines the maximum prospective fault current (in kA) an electrical panel can safely withstand without exploding, igniting an arc flash, or vaporizing internal busbars. If a panel with a 10kA rating is connected to a factory substation capable of delivering 35kA fault current, an internal short-circuit will destroy the enclosure and create lethal conditions for nearby personnel.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    How is thermal dissipation calculated when sizing enclosure cooling?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">How is thermal dissipation calculated when sizing enclosure cooling?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     Thermal dissipation calculates the total internal wattage heat loss from active components (VFDs, transformers, DC power supplies, PLC racks, and contactor coils) against the enclosure effective surface area and ambient plant temperature. If natural radiation cannot dissipate internal heat below 35 degrees Celsius, forced air filtration fans, vortex coolers, or closed-loop air conditioners must be installed.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    What wire color code is required for 24V DC and interlocking circuits in the UK?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">What wire color code is required for 24V DC and interlocking circuits in the UK?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     Under BS EN 60204-1, 24V DC positive (+) power and control conductors are designated dark blue, while 0V DC (-) conductors are dark blue or grey. Critically, any interlocking circuit or remote telemetry wire that remains energized when the main cabinet isolator is switched off must be identified in bright orange to warn service technicians.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    What documentation is required to achieve legal UKCA and CE marking on a control panel?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">What documentation is required to achieve legal UKCA and CE marking on a control panel?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     A complete Technical Construction File (TCF) is required, containing full EPLAN or AutoCAD Electrical schematics, bill of materials with component certs, risk assessments to EN ISO 12100, short-circuit withstand calculations, heat dissipation reports, routine dielectric test records (megger 500V DC and earth bond testing), and a formally signed UK Declaration of Conformity.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    Can uncertified or self-built control panels be insured in the UK?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">Can uncertified or self-built control panels be insured in the UK?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     Underwriters and industrial property insurers in the UK routinely reject claims arising from electrical fires if the switchgear or machinery control panel lacks verified compliance with BS EN 60204-1 and BS 7671. Uncertified panels violate the Electricity at Work Regulations 1989 and expose company directors to statutory prosecution by the Health and Safety Executive (HSE).
-                  </p>
-                </div>
+                  </div>
+                </details>
               </div>
             </div>
 

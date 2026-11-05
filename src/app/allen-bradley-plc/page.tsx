@@ -769,15 +769,21 @@ export default function AllenBradleyPlcPage() {
 
           <div className="space-y-4">
             {faqs.map((faq, idx) => (
-              <div key={idx} className="bg-[#0C121C] border border-white/10 rounded-2xl p-5 sm:p-6 space-y-2">
-                <h3 className="text-sm sm:text-base font-bold text-white flex items-start gap-2.5">
-                  <span className="text-[#6DA7BF] shrink-0 font-extrabold">Q:</span>
-                  <span>{faq.q}</span>
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed pl-6">
+              <details
+                key={idx}
+                className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden"
+              >
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                  <span className="flex items-start gap-3 pr-4">
+                    <span className="text-[#6DA7BF] font-mono text-xs mt-1 shrink-0">Q:</span>
+                    <span>{faq.q}</span>
+                  </span>
+                  <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4 pl-6">
                   {faq.a}
-                </p>
-              </div>
+                </div>
+              </details>
             ))}
           </div>
 

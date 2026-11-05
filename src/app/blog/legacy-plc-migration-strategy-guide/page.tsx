@@ -556,59 +556,65 @@ export default function LegacyPlcMigrationBlogPage() {
               </div>
 
               <div className="space-y-4">
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    How can a plant migrate an obsolete PLC without halting active production lines?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">How can a plant migrate an obsolete PLC without halting active production lines?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     Through phased migration techniques including pre-wired swing-arm I/O conversion harnesses, parallel gateway testing, and digital twin simulation. By pre-testing all converted logic against simulated I/O and retaining existing field sensor wiring, physical cutover can be executed within a scheduled weekend shutdown.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    What happens if a legacy PLC processor loses its memory during an outage?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">What happens if a legacy PLC processor loses its memory during an outage?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     Legacy controllers such as Siemens S5 or Allen-Bradley SLC 500 rely on internal lithium backup batteries to maintain volatile RAM memory. If the battery dies during an unpowered weekend or holiday shutdown, the entire machine program and configuration parameters are wiped, resulting in catastrophic multi-day downtime unless an identical up-to-date EPROM or memory card is on site.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    Can existing field wiring and sensors be preserved during a PLC upgrade?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">Can existing field wiring and sensors be preserved during a PLC upgrade?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     Yes. Modern migration hardware utilizes pre-engineered conversion brackets and terminal wiring adapters that plug directly into existing 1771, 1746, or S7-300 terminal blocks. This eliminates the need to pull new cables through conduit, reducing mechanical installation time by up to 75 percent.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    How do automated code conversion utilities compare to manual logic refactoring?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">How do automated code conversion utilities compare to manual logic refactoring?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     Automated conversion utilities translate code line-by-line, which often duplicates obsolete timer loops, direct memory addresses, and unstructured spaghetti logic. Professional systems integrators manually refactor legacy code into IEC 61131-3 structured text and modular function blocks, ensuring high execution speed, easy diagnostics, and future-proof maintainability.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    Does a PLC migration require safety circuit re-certification under UK and European law?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">Does a PLC migration require safety circuit re-certification under UK and European law?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     Yes. Modifying or replacing a machine control architecture triggers compliance reviews under BS EN ISO 13849-1 and EN 62061. Upgrading to a modern platform allows plant operators to replace obsolete hardwired safety relays with integrated failsafe safety PLCs (such as PROFIsafe or CIP Safety), elevating system safety integrity to PLd or PLe standards.
-                  </p>
-                </div>
+                  </div>
+                </details>
 
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10">
-                  <h3 className="text-base font-bold text-slate-100 mb-2">
-                    What is the typical return on investment (ROI) timeframe for a legacy PLC upgrade?
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 font-light leading-relaxed">
+                <details className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden">
+                  <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                    <span className="pr-4">What is the typical return on investment (ROI) timeframe for a legacy PLC upgrade?</span>
+                    <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                  </summary>
+                  <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4">
                     Most industrial manufacturing facilities recover their entire migration investment within 6 to 14 months through eliminated emergency repair callouts, accessible off-the-shelf spare parts, cycle time optimization, and the complete elimination of unplanned obsolescence-induced outages.
-                  </p>
-                </div>
+                  </div>
+                </details>
               </div>
             </div>
 

@@ -855,20 +855,21 @@ export default function DeltaPlcPage() {
 
           <div className="space-y-4">
             {deltaFaqs.map((faq, idx) => (
-              <div
+              <details
                 key={idx}
-                className="rounded-2xl bg-[#0C121C] border border-white/10 p-6 space-y-3"
+                className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden"
               >
-                <div className="flex items-start gap-3">
-                  <HelpCircle className="w-5 h-5 text-[#6DA7BF] shrink-0 mt-0.5" />
-                  <h4 className="text-base font-bold text-white">
-                    {faq.q}
-                  </h4>
-                </div>
-                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pl-8">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                  <span className="flex items-start gap-3 pr-4">
+                    <HelpCircle className="w-5 h-5 text-[#6DA7BF] shrink-0 mt-0.5" />
+                    <span>{faq.q}</span>
+                  </span>
+                  <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4 pl-8">
                   {faq.a}
-                </p>
-              </div>
+                </div>
+              </details>
             ))}
           </div>
 

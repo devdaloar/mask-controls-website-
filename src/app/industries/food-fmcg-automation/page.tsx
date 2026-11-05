@@ -850,18 +850,21 @@ export default function FoodFmcgAutomationPage() {
 
           <div className="max-w-4xl mx-auto space-y-4">
             {faqs.map((faq, idx) => (
-              <div 
+              <details
                 key={idx}
-                className="p-6 sm:p-8 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200"
+                className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden"
               >
-                <h3 className="text-base sm:text-lg font-bold text-white mb-2 flex items-start gap-3">
-                  <HelpCircle className="w-5 h-5 text-[#6DA7BF] shrink-0 mt-0.5" />
-                  <span>{faq.q}</span>
-                </h3>
-                <p className="text-slate-300 text-xs sm:text-sm leading-relaxed font-light pl-8">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                  <span className="flex items-start gap-3 pr-4">
+                    <HelpCircle className="w-5 h-5 text-[#6DA7BF] shrink-0 mt-0.5" />
+                    <span>{faq.q}</span>
+                  </span>
+                  <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4 pl-8">
                   {faq.a}
-                </p>
-              </div>
+                </div>
+              </details>
             ))}
           </div>
 

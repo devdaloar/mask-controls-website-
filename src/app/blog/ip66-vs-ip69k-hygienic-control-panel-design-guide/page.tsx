@@ -578,15 +578,21 @@ export default function HygienicControlPanelBlogPage() {
 
               <div className="space-y-4">
                 {faqItems.map((item, idx) => (
-                  <div key={idx} className="p-5 rounded-2xl bg-[#0C121C] border border-white/10 space-y-2">
-                    <h3 className="text-sm sm:text-base font-bold text-white flex items-start gap-2.5">
-                      <span className="text-[#6DA7BF] font-mono text-xs mt-0.5">Q{idx + 1}:</span>
-                      {item.question}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-light pl-6">
+                  <details
+                    key={idx}
+                    className="group p-6 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-white/20 transition-all duration-200 [&_summary::-webkit-details-marker]:hidden"
+                  >
+                    <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors select-none">
+                      <span className="flex items-start gap-3 pr-4">
+                        <span className="text-[#6DA7BF] font-mono text-xs mt-1 shrink-0">Q{idx + 1}:</span>
+                        <span>{item.question}</span>
+                      </span>
+                      <ChevronRight className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-90 text-[#6DA7BF] shrink-0" />
+                    </summary>
+                    <div className="mt-4 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/10 pt-4 pl-7">
                       {item.answer}
-                    </p>
-                  </div>
+                    </div>
+                  </details>
                 ))}
               </div>
             </div>
