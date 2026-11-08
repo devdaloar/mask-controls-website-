@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "multi-vendor-plc-integration-profinet-ethernet-ip-guide",
+    slug: "multi-vendor-plc-integration-profinet-ethernet-ip-guide",
+    title: "Multi-Vendor PLC Integration: Bridging Siemens, Allen-Bradley & Omron Networks (PROFINET & EtherNet/IP)",
+    subtitle: "A comprehensive engineering guide on connecting heterogeneous automation platforms, solving the byte-endianness mismatch, configuring protocol gateways, and deploying NAT routers.",
+    category: "PLC Programming",
+    date: "November 8, 2026",
+    isoDate: "2026-11-08",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Senior Systems Integration Engineers"
+    },
+    readTime: "15 min read",
+    image: "/images/multi-vendor-plc-integration-profinet-ethernet-ip-guide.jpg",
+    excerpt: "Modern factories rarely run on a single PLC brand. Learn how our systems integration engineers connect Siemens S7, Allen-Bradley Logix, and Omron Sysmac across PROFINET, EtherNet/IP, and EtherCAT. Covers deterministic hardware gateways, endianness byte-swapping, and NAT subnet isolation.",
+    featured: true,
+    tags: ["Systems Integration", "PLC Programming", "PROFINET", "EtherNet/IP", "Siemens S7", "Allen-Bradley", "Protocol Gateways", "UK Manufacturing"]
+  },
+  {
     id: "control-panel-thermal-management-cooling-guide",
     slug: "control-panel-thermal-management-cooling-guide",
     title: "Industrial Control Panel Thermal Management: Heat Dissipation Calculations & Enclosure Cooling Sizing",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "15 min read",
     image: "/images/control-panel-thermal-management-cooling-guide.jpg",
     excerpt: "Thermal buildup is the primary cause of premature VFD failure and erratic PLC faults. Learn how to calculate internal heat dissipation wattage, determine enclosure effective surface area under BS EN 61439-1, select between filter fans and closed-loop AC, and eliminate condensation traps.",
-    featured: true,
+    featured: false,
     tags: ["Thermal Management", "Control Panel Design", "Enclosure Cooling", "VFD Heat Loss", "BS EN 61439-1", "UK Manufacturing"]
   },
   {
