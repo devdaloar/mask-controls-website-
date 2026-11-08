@@ -184,7 +184,7 @@ export default function SafetyPlcVsSafetyRelayPage() {
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-[#6DA7BF]" />
-                <span>15 min read (2,750+ words)</span>
+                <span>15 min read</span>
               </div>
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-[#6DA7BF]" />
@@ -220,11 +220,8 @@ export default function SafetyPlcVsSafetyRelayPage() {
             <div className="absolute top-0 right-0 w-32 h-32 bg-[#6DA7BF]/10 rounded-full blur-2xl pointer-events-none" />
             
             <div className="flex items-center gap-3 mb-4">
-              <span className="px-3 py-1 rounded-md bg-[#6DA7BF] text-slate-950 font-black text-xs uppercase tracking-wider">
-                BLUF
-              </span>
               <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
-                Bottom Line Up Front: The Executive Decision Framework
+                Executive Summary: The Safety Architecture Decision Framework
               </h2>
             </div>
 
@@ -748,11 +745,11 @@ export default function SafetyPlcVsSafetyRelayPage() {
                     Consult a Safety Engineer
                   </Link>
                   <a
-                    href="tel:01884798088"
+                    href="tel:+447412999343"
                     className="px-6 py-3.5 rounded-xl bg-white/5 border border-white/10 text-white font-bold text-xs uppercase tracking-wider hover:bg-white/10 transition-all text-center flex items-center justify-center gap-2"
                   >
                     <Phone className="w-4 h-4 text-[#6DA7BF]" />
-                    <span>01884 798 088</span>
+                    <span>+44 7412 999343</span>
                   </a>
                 </div>
               </div>
