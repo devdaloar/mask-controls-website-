@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "control-panel-thermal-management-cooling-guide",
+    slug: "control-panel-thermal-management-cooling-guide",
+    title: "Industrial Control Panel Thermal Management: Heat Dissipation Calculations & Enclosure Cooling Sizing",
+    subtitle: "An authoritative engineering guide on heat loss calculations, natural convection, filter fan sizing, closed-loop air conditioning, and condensation prevention in UK manufacturing plants.",
+    category: "Industrial Automation",
+    date: "November 8, 2026",
+    isoDate: "2026-11-08",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Senior Thermal & Electrical Design Engineers"
+    },
+    readTime: "15 min read",
+    image: "/images/control-panel-thermal-management-cooling-guide.jpg",
+    excerpt: "Thermal buildup is the primary cause of premature VFD failure and erratic PLC faults. Learn how to calculate internal heat dissipation wattage, determine enclosure effective surface area under BS EN 61439-1, select between filter fans and closed-loop AC, and eliminate condensation traps.",
+    featured: true,
+    tags: ["Thermal Management", "Control Panel Design", "Enclosure Cooling", "VFD Heat Loss", "BS EN 61439-1", "UK Manufacturing"]
+  },
+  {
     id: "safety-plc-vs-safety-relay-iso-13849-guide",
     slug: "safety-plc-vs-safety-relay-iso-13849-guide",
     title: "Safety PLC vs Safety Relay: Meeting BS EN ISO 13849-1 (PLd/PLe) & IEC 62061 in UK Machinery",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "15 min read",
     image: "/images/safety-plc-vs-safety-relay-guide.jpg",
     excerpt: "Designing machinery to BS EN ISO 13849-1 and IEC 62061 requires balancing safety integrity, cabinet real estate, and engineering costs. Discover the mathematical and financial crossover points between hardwired safety relays and failsafe PLCs, covering SISTEMA validation, MTTFd metrics, Black Channel fieldbuses, and UK PUWER compliance.",
-    featured: true,
+    featured: false,
     tags: ["Functional Safety", "Safety PLC", "ISO 13849-1", "IEC 62061", "Safety Relays", "SISTEMA", "UK Manufacturing"]
   },
   {

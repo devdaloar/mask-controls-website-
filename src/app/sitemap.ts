@@ -39,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/logistics-warehousing-automation-solutions/',
     '/industries/water-utilities-automation-solutions/',
     '/blog/',
+    '/blog/control-panel-thermal-management-cooling-guide/',
     '/blog/safety-plc-vs-safety-relay-iso-13849-guide/',
     '/blog/ip66-vs-ip69k-hygienic-control-panel-design-guide/',
     '/blog/industrial-control-panel-standards-bs-7671-en-60204-1-guide/',
