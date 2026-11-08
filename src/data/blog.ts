@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "safety-plc-vs-safety-relay-iso-13849-guide",
+    slug: "safety-plc-vs-safety-relay-iso-13849-guide",
+    title: "Safety PLC vs Safety Relay: Meeting BS EN ISO 13849-1 (PLd/PLe) & IEC 62061 in UK Machinery",
+    subtitle: "A definitive engineering guide on functional safety architecture, SISTEMA calculations, safe network protocols, and the financial crossover point between hardwired relays and failsafe PLCs.",
+    category: "PLC Programming",
+    date: "November 8, 2026",
+    isoDate: "2026-11-08",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Functional Safety & Controls Specialists"
+    },
+    readTime: "15 min read",
+    image: "/images/safety-plc-vs-safety-relay-guide.jpg",
+    excerpt: "Designing machinery to BS EN ISO 13849-1 and IEC 62061 requires balancing safety integrity, cabinet real estate, and engineering costs. Discover the mathematical and financial crossover points between hardwired safety relays and failsafe PLCs, covering SISTEMA validation, MTTFd metrics, Black Channel fieldbuses, and UK PUWER compliance.",
+    featured: true,
+    tags: ["Functional Safety", "Safety PLC", "ISO 13849-1", "IEC 62061", "Safety Relays", "SISTEMA", "UK Manufacturing"]
+  },
+  {
     id: "ip66-vs-ip69k-hygienic-control-panel-design-guide",
     slug: "ip66-vs-ip69k-hygienic-control-panel-design-guide",
     title: "IP66 vs IP69K Hygienic Control Panel Design: Meeting EHEDG & Food Safety Standards in UK Plants",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "14 min read",
     image: "/images/hygienic-ip69k-control-panel-design.jpg",
     excerpt: "Operating electrical enclosures in high-care food and beverage environments requires strict compliance with EHEDG and BS EN 1672-2. Explore the technical differences between IP66 and IP69K ratings, sloped-roof 30-degree geometries, blue silicone food-contact gaskets, hygienic cable entry, and closed-loop thermal calculation.",
-    featured: true,
+    featured: false,
     tags: ["Hygienic Design", "IP69K Washdown", "Food & Beverage", "EHEDG Standards", "Control Panel Design", "UK Manufacturing"]
   },
   {
