@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "atex-dsear-hazardous-area-control-panel-design-guide",
+    slug: "atex-dsear-hazardous-area-control-panel-design-guide",
+    title: "ATEX & DSEAR Hazardous Area Control Panel Design: Zone 1 & Zone 2 Engineering Standards in the UK",
+    subtitle: "A comprehensive UK engineering guide on explosion protection methodologies, comparing Ex d flameproof, Ex p purged pressurisation, Ex e increased safety, and Ex i intrinsic safety circuits under BS EN 60079.",
+    category: "Industrial Automation",
+    date: "November 8, 2026",
+    isoDate: "2026-11-08",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "CompEx Aligned EC&I Design Specialists"
+    },
+    readTime: "16 min read",
+    image: "/images/atex-dsear-hazardous-area-control-panel-guide.jpg",
+    excerpt: "Designing electrical control systems for explosive gas and dust atmospheres demands rigorous compliance with DSEAR 2002 and the ATEX Equipment Directive. Discover how our UK EC&I engineers select between Ex d flameproof castings and Ex p positive-pressure purged cabinets, calculate purge cycle volume rates, size barrier glands under BS EN 60079-14, and segregate intrinsically safe circuits.",
+    featured: true,
+    tags: ["ATEX", "DSEAR", "Hazardous Areas", "Control Panel Design", "Ex d Flameproof", "Ex p Purged", "CompEx", "UK Manufacturing"]
+  },
+  {
     id: "multi-vendor-plc-integration-profinet-ethernet-ip-guide",
     slug: "multi-vendor-plc-integration-profinet-ethernet-ip-guide",
     title: "Multi-Vendor PLC Integration: Bridging Siemens, Allen-Bradley & Omron Networks (PROFINET & EtherNet/IP)",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "15 min read",
     image: "/images/multi-vendor-plc-integration-profinet-ethernet-ip-guide.jpg",
     excerpt: "Modern factories rarely run on a single PLC brand. Learn how our systems integration engineers connect Siemens S7, Allen-Bradley Logix, and Omron Sysmac across PROFINET, EtherNet/IP, and EtherCAT. Covers deterministic hardware gateways, endianness byte-swapping, and NAT subnet isolation.",
-    featured: true,
+    featured: false,
     tags: ["Systems Integration", "PLC Programming", "PROFINET", "EtherNet/IP", "Siemens S7", "Allen-Bradley", "Protocol Gateways", "UK Manufacturing"]
   },
   {
