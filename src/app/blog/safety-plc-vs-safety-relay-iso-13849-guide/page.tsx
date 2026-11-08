@@ -32,14 +32,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Safety PLC vs Safety Relay: Meeting BS EN ISO 13849-1 (PLd/PLe) in UK Machinery",
-  description: "Engineering guide to Safety PLC vs Safety Relay selection for UK machinery. Covers BS EN ISO 13849-1:2023, SISTEMA calculations, CIP Safety, PROFIsafe, and the financial crossover point.",
+  title: "Safety PLC vs Safety Relay UK: ISO 13849-1 Guide",
+  description: "UK engineering guide to Safety PLC vs Safety Relay selection under BS EN ISO 13849-1:2023. Covers SISTEMA, safe fieldbuses, and the cost crossover point.",
   alternates: {
     canonical: "https://maskcontrols.com/blog/safety-plc-vs-safety-relay-iso-13849-guide/"
   },
   openGraph: {
-    title: "Safety PLC vs Safety Relay: Meeting BS EN ISO 13849-1 (PLd/PLe) in UK Machinery",
-    description: "Engineering guide to Safety PLC vs Safety Relay selection for UK machinery. Covers BS EN ISO 13849-1:2023, SISTEMA calculations, CIP Safety, PROFIsafe, and the financial crossover point.",
+    title: "Safety PLC vs Safety Relay UK: ISO 13849-1 Guide",
+    description: "UK engineering guide to Safety PLC vs Safety Relay selection under BS EN ISO 13849-1:2023. Covers SISTEMA, safe fieldbuses, and the cost crossover point.",
     url: "https://maskcontrols.com/blog/safety-plc-vs-safety-relay-iso-13849-guide/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",
@@ -114,7 +114,7 @@ export default function SafetyPlcVsSafetyRelayPage() {
       {
         "@type": "BlogPosting",
         "headline": "Safety PLC vs Safety Relay: Meeting BS EN ISO 13849-1 (PLd/PLe) in UK Machinery",
-        "description": "Comprehensive engineering guide to Safety PLC vs Safety Relay design, comparing BS EN ISO 13849-1:2023, SISTEMA modeling, Black Channel protocols, and the financial crossover point.",
+        "description": "UK engineering guide to Safety PLC vs Safety Relay selection under BS EN ISO 13849-1:2023. Covers SISTEMA, safe fieldbuses, and the cost crossover point.",
         "image": "https://maskcontrols.com/images/safety-plc-vs-safety-relay-guide.jpg",
         "datePublished": "2026-11-08T08:00:00.000Z",
         "dateModified": "2026-11-08T08:00:00.000Z",
