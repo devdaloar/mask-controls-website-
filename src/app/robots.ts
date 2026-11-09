@@ -7,7 +7,19 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/private/']
+      disallow: [
+        '/private/',
+        '/wp-admin/',
+        '/wp-content/',
+        '/wp-includes/',
+        '/cdn-cgi/',
+        '/_api/',
+        '*.woff2',
+        '*.woff',
+        '*.ttf',
+        '*/feed/',
+        '*/feed'
+      ]
     },
     sitemap: 'https://maskcontrols.com/sitemap.xml'
   };

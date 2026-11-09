@@ -1,6 +1,3 @@
-# Canonical domain redirect (www to non-www)
-https://www.maskcontrols.com/* https://maskcontrols.com/:splat 301
-
 # Industry URL Aliases & Legacy Redirects
 /industries/food-beverage/ /industries/food-fmcg-automation/ 301
 /industries/food-beverage /industries/food-fmcg-automation/ 301
@@ -16,6 +13,38 @@ https://www.maskcontrols.com/* https://maskcontrols.com/:splat 301
 /industries/pharmaceuticals /industries/pharmaceutical-medical/ 301
 /industries/manufacturing/ /industries/ 301
 /industries/manufacturing /industries/ 301
+
+# Legacy Website & Common URL Aliases
+/home/ / 301
+/home / 301
+/contact-us/ /contact/ 301
+/contact-us /contact/ 301
+/about-us/ /about/ 301
+/about-us /about/ 301
+/our-services/ /services/ 301
+/our-services /services/ 301
+/testimonial/ /testimonials/ 301
+/testimonial /testimonials/ 301
+
+# Legacy WordPress & Wix Service & Project URLs (Resolving GSC 404s)
+/design-and-build/ /design-build-services/ 301
+/design-and-build /design-build-services/ 301
+/manufacturing/ /services/ 301
+/manufacturing /services/ 301
+/siemens-plc-system-design/ /siemens-plc/ 301
+/siemens-plc-system-design /siemens-plc/ 301
+/installation-commisioning-services/ /installation-commissioning/ 301
+/installation-commisioning-services /installation-commissioning/ 301
+/s-projects-basic/ /projects/ 301
+/s-projects-basic /projects/ 301
+/plc-s/ /plc-programming/ 301
+/plc-s /plc-programming/ 301
+
+# Legacy Blog Slugs & Category Redirects (Resolving GSC 404s)
+/single-post/* /blog/ 301
+/blog/categories/* /blog/ 301
+/blog/category/* /blog/ 301
+/author/* /about/ 301
 
 # Legacy WordPress PLC-Platform slugs to modern URLs
 /plc-platforms/siemens/ /siemens-plc/ 301
