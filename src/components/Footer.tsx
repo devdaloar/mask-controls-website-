@@ -99,24 +99,12 @@ export default function Footer() {
             {/* Certifications Badge Group */}
             <div>
               <p className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">
-                Quality & Inspection Standards
+                Industry Excellence &amp; Enterprise Standards
               </p>
               <div className="flex flex-wrap items-center gap-3">
                 <div className="bg-slate-900 border border-slate-800 p-1.5 rounded flex items-center gap-2">
-                  <Image src="/images/iso-9001.jpg" alt="ISO 9001:2015 Quality Management Accredited Automation Engineering" width={38} height={38} className="rounded" />
-                  <span className="text-[11px] font-semibold text-slate-300 pr-1">ISO 9001</span>
-                </div>
-                <div className="bg-slate-900 border border-slate-800 p-1.5 rounded flex items-center gap-2">
-                  <Image src="/images/iso-17025.jpg" alt="ISO 17025 Testing and Calibration Standards Certified" width={38} height={38} className="rounded" />
-                  <span className="text-[11px] font-semibold text-slate-300 pr-1">ISO 17025</span>
-                </div>
-                <div className="bg-slate-900 border border-slate-800 p-1.5 rounded flex items-center gap-2">
-                  <Image src="/images/iso-17020.jpg" alt="ISO 17020 Inspection Directives Certified Engineering" width={38} height={38} className="rounded" />
-                  <span className="text-[11px] font-semibold text-slate-300 pr-1">ISO 17020</span>
-                </div>
-                <div className="bg-slate-900 border border-slate-800 p-1.5 rounded flex items-center gap-2">
                   <Image src="/images/sme-uk.jpg" alt="SME UK Enterprise Certified Industrial Automation Partner" width={38} height={38} className="rounded" />
-                  <span className="text-[11px] font-semibold text-slate-300 pr-1">SME UK</span>
+                  <span className="text-[11px] font-semibold text-slate-300 pr-1">SME UK Enterprise Partner</span>
                 </div>
               </div>
             </div>

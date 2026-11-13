@@ -331,9 +331,7 @@ export default function WaterUtilitiesAutomationPage() {
     { name: "Hydro International", src: "/images/Hydro-scaled.png" },
     { name: "Alstom Infrastructure Engineering", src: "/images/Alstom-scaled.png" },
     { name: "UK Ministry of Defence Infrastructure", src: "/images/UK-MOD-scaled.png" },
-    { name: "ISO 9001 Quality Certified", src: "/images/iso-9001.jpg" },
-    { name: "ISO 17020 Inspection Accredited", src: "/images/iso-17020.jpg" },
-    { name: "ISO 17025 Testing & Calibration", src: "/images/iso-17025.jpg" }
+    { name: "SME UK Enterprise Partner", src: "/images/sme-uk.jpg" }
   ];
 
   return (

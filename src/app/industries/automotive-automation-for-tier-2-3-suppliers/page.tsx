@@ -335,9 +335,7 @@ export default function AutomotiveAutomationPage() {
     { name: "Dunlop Aircraft & Automotive Tyres", src: "/images/Dunlop-scaled.png" },
     { name: "Alstom Transport Engineering", src: "/images/Alstom-scaled.png" },
     { name: "University of Warwick WMG Automotive", src: "/images/University-of-Warwick-scaled.png" },
-    { name: "ISO 9001 Quality Certified", src: "/images/iso-9001.jpg" },
-    { name: "ISO 17020 Inspection Accredited", src: "/images/iso-17020.jpg" },
-    { name: "ISO 17025 Testing & Calibration", src: "/images/iso-17025.jpg" }
+    { name: "SME UK Enterprise Partner", src: "/images/sme-uk.jpg" }
   ];
 
   return (

@@ -275,35 +275,27 @@ export default function TestimonialsPage() {
             </div>
 
             <div className="lg:col-span-5 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-              <div className="bg-[#070D16] border border-white/10 p-3 rounded-xl flex items-center gap-3">
-                <Image src="/images/iso-9001.jpg" alt="ISO 9001:2015 Quality Management Accredited" width={44} height={44} className="rounded" />
-                <div>
-                  <div className="text-xs font-bold text-white">ISO 9001:2015</div>
-                  <div className="text-[11px] text-slate-400">Quality Management</div>
-                </div>
-              </div>
-
-              <div className="bg-[#070D16] border border-white/10 p-3 rounded-xl flex items-center gap-3">
-                <Image src="/images/iso-17025.jpg" alt="ISO 17025 Testing and Calibration Standards Certified" width={44} height={44} className="rounded" />
-                <div>
-                  <div className="text-xs font-bold text-white">ISO 17025</div>
-                  <div className="text-[11px] text-slate-400">Testing &amp; Calibration</div>
-                </div>
-              </div>
-
-              <div className="bg-[#070D16] border border-white/10 p-3 rounded-xl flex items-center gap-3">
-                <Image src="/images/iso-17020.jpg" alt="ISO 17020 Inspection Directives Certified" width={44} height={44} className="rounded" />
-                <div>
-                  <div className="text-xs font-bold text-white">ISO 17020</div>
-                  <div className="text-[11px] text-slate-400">Inspection Directives</div>
-                </div>
-              </div>
-
-              <div className="bg-[#070D16] border border-white/10 p-3 rounded-xl flex items-center gap-3">
+              <div className="bg-[#070D16] border border-white/10 p-3.5 rounded-xl flex items-center gap-3">
                 <Image src="/images/sme-uk.jpg" alt="SME UK Enterprise Certified Industrial Automation Partner" width={44} height={44} className="rounded" />
                 <div>
                   <div className="text-xs font-bold text-white">SME UK Enterprise</div>
                   <div className="text-[11px] text-slate-400">Excellence Award</div>
+                </div>
+              </div>
+
+              <div className="bg-[#070D16] border border-white/10 p-3.5 rounded-xl flex items-center gap-3">
+                <ShieldCheck className="w-8 h-8 text-[#6DA7BF]" />
+                <div>
+                  <div className="text-xs font-bold text-white">BS EN 60204-1</div>
+                  <div className="text-[11px] text-slate-400">Machinery Safety Directive</div>
+                </div>
+              </div>
+
+              <div className="bg-[#070D16] border border-white/10 p-3.5 rounded-xl flex items-center gap-3">
+                <CheckCircle2 className="w-8 h-8 text-emerald-400" />
+                <div>
+                  <div className="text-xs font-bold text-white">BS 7671 (18th Edition)</div>
+                  <div className="text-[11px] text-slate-400">IET Wiring Regulations</div>
                 </div>
               </div>
             </div>

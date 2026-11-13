@@ -97,7 +97,7 @@ export default function AboutPage() {
       {
         "@type": "AboutPage",
         "name": "About MASK Control Systems Ltd",
-        "description": "UK-based industrial automation and control engineering company founded in 2013 in Cullompton, Devon. Tri-certified in ISO 9001, ISO 17020, and ISO 17025.",
+        "description": "UK-based industrial automation and control engineering company founded in 2013 in Cullompton, Devon. Aligned with British standards BS EN 60204-1 and BS 7671.",
         "url": "https://maskcontrols.com/about/",
         "mainEntity": {
           "@type": "Organization",
@@ -147,7 +147,7 @@ export default function AboutPage() {
             "name": "Are your engineering practices aligned with regulated industry standards?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. We hold ISO 9001 (Quality), ISO 17020 (Inspection), and ISO 17025 (Testing and Calibration) accreditations, and we align our control logic and panels with AS9100, DEFCON, and GAMP 5 validated standards."
+              "text": "Yes. We design and build to BS EN 60204-1 (Machinery Safety) and BS 7671 (Wiring Regulations), and we align our control logic and panels with AS9100, DEFCON, and GAMP 5 validated standards."
             }
           },
           {
@@ -245,22 +245,22 @@ export default function AboutPage() {
 
   const certifications = [
     {
-      title: "ISO 9001 - Quality Management",
-      badge: "Quality Assurance",
-      image: "/images/iso-9001.jpg",
-      desc: "Ensures consistent, high-quality processes across every stage of our engineering work, from initial schematic drafts through to final manufacturing, FAT validation, and on-site commissioning."
+      title: "BS EN 60204-1 - Machinery Safety",
+      badge: "Safety Standard",
+      image: "/images/sme-uk.jpg",
+      desc: "Ensures compliance with British and European machinery electrical directives, protective bonding, operator emergency stops, and failsafe control architecture."
     },
     {
-      title: "ISO 17020 - Inspection Standards",
-      badge: "Inspection Rigor",
-      image: "/images/iso-17020.jpg",
-      desc: "Demonstrates our capability to perform professional inspection and evaluation services with certified accuracy, technical impartiality, and complete documentation reliability."
+      title: "BS 7671 - IET Wiring Regulations",
+      badge: "Electrical Rigor",
+      image: "/images/sme-uk.jpg",
+      desc: "Demonstrates adherence to the 18th Edition wiring standards, verified insulation resistance, earth loop impedance, and overcurrent protective device coordination."
     },
     {
-      title: "ISO 17025 - Testing & Calibration",
-      badge: "Measurement Precision",
-      image: "/images/iso-17025.jpg",
-      desc: "Confirms our technical competence in electrical testing and calibration, ensuring sensor accuracy, instrument precision, and compliance with stringent laboratory and industrial requirements."
+      title: "UKCA & CE Compliance",
+      badge: "Technical Standards",
+      image: "/images/sme-uk.jpg",
+      desc: "Confirms technical construction file verification, statutory conformity declarations, EMC compatibility, and authorized marking for UK and European deployment."
     },
     {
       title: "SME UK Enterprise Award",
@@ -354,7 +354,7 @@ export default function AboutPage() {
     },
     {
       q: "Are your engineering practices aligned with regulated industry standards?",
-      a: "Yes. We hold ISO 9001 (Quality), ISO 17020 (Inspection), and ISO 17025 (Testing and Calibration) accreditations, and we align our control logic and panels with AS9100, DEFCON, and GAMP 5 validated standards."
+      a: "Yes. We design and build to BS EN 60204-1 (Machinery Safety) and BS 7671 (Wiring Regulations), and we align our control logic and panels with AS9100, DEFCON, and GAMP 5 validated standards."
     },
     {
       q: "Do you upgrade legacy PLC systems or only build new machines?",
@@ -1048,7 +1048,7 @@ export default function AboutPage() {
             </div>
             <div className="flex items-center gap-2">
               <Check className="w-4 h-4 text-[#6DA7BF]" />
-              <span>ISO 9001 • 17020 • 17025 Certified</span>
+              <span>BS EN 60204-1 &amp; BS 7671 Aligned</span>
             </div>
             <div className="flex items-center gap-2">
               <Check className="w-4 h-4 text-[#6DA7BF]" />

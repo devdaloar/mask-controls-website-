@@ -344,9 +344,7 @@ export default function PharmaceuticalMedicalAutomationPage() {
     { name: "University of Warwick", src: "/images/University-of-Warwick-scaled.png" },
     { name: "University of Southampton", src: "/images/University-of-Southampton-scaled.png" },
     { name: "University of Exeter", src: "/images/University-of-Exeter-scaled.png" },
-    { name: "ISO 9001 Quality Certified", src: "/images/iso-9001.jpg" },
-    { name: "ISO 17020 Inspection Accredited", src: "/images/iso-17020.jpg" },
-    { name: "ISO 17025 Testing & Calibration", src: "/images/iso-17025.jpg" }
+    { name: "SME UK Enterprise Partner", src: "/images/sme-uk.jpg" }
   ];
 
   return (

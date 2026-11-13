@@ -199,35 +199,27 @@ export default function HomePage() {
             </div>
 
             <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5">
-              <div className="flex items-center gap-3 bg-[#0F141C] border border-white/10 px-3.5 py-2 rounded-xl">
-                <Image src="/images/iso-9001.jpg" alt="ISO 9001:2015 Quality Management Certified - MASK Control Systems Ltd UK" width={30} height={30} className="rounded" />
-                <div>
-                  <div className="text-xs font-bold text-white">ISO 9001:2015</div>
-                  <div className="text-[10px] text-slate-400">Quality Management</div>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-3 bg-[#0F141C] border border-white/10 px-3.5 py-2 rounded-xl">
-                <Image src="/images/iso-17025.jpg" alt="ISO 17025 Testing & Calibration Accredited - MASK Control Systems Ltd" width={30} height={30} className="rounded" />
-                <div>
-                  <div className="text-xs font-bold text-white">ISO 17025</div>
-                  <div className="text-[10px] text-slate-400">Testing & Calibration</div>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-3 bg-[#0F141C] border border-white/10 px-3.5 py-2 rounded-xl">
-                <Image src="/images/iso-17020.jpg" alt="ISO 17020 Inspection Directives Standards Compliance - MASK Control Systems Ltd" width={30} height={30} className="rounded" />
-                <div>
-                  <div className="text-xs font-bold text-white">ISO 17020</div>
-                  <div className="text-[10px] text-slate-400">Inspection Directives</div>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-3 bg-[#0F141C] border border-white/10 px-3.5 py-2 rounded-xl">
-                <Image src="/images/sme-uk.jpg" alt="SME UK Enterprise Certified Partner - MASK Control Systems Ltd UK" width={30} height={30} className="rounded" />
+              <div className="flex items-center gap-3 bg-[#0F141C] border border-white/10 px-4 py-2.5 rounded-xl">
+                <Image src="/images/sme-uk.jpg" alt="SME UK Enterprise Certified Partner - MASK Control Systems Ltd UK" width={32} height={32} className="rounded" />
                 <div>
                   <div className="text-xs font-bold text-white">SME UK Partner</div>
                   <div className="text-[10px] text-slate-400">Enterprise Certified</div>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-3 bg-[#0F141C] border border-white/10 px-4 py-2.5 rounded-xl">
+                <ShieldCheck className="w-6 h-6 text-[#6DA7BF]" />
+                <div>
+                  <div className="text-xs font-bold text-white">BS EN 60204-1</div>
+                  <div className="text-[10px] text-slate-400">Machine Electrical Safety</div>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-3 bg-[#0F141C] border border-white/10 px-4 py-2.5 rounded-xl">
+                <CheckCircle2 className="w-6 h-6 text-emerald-400" />
+                <div>
+                  <div className="text-xs font-bold text-white">BS 7671 (IET 18th Ed)</div>
+                  <div className="text-[10px] text-slate-400">UK Wiring Regulations</div>
                 </div>
               </div>
             </div>
