@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "control-panel-forms-of-separation-bs-en-61439-guide",
+    slug: "control-panel-forms-of-separation-bs-en-61439-guide",
+    title: "Form 1 to Form 4 Enclosure Separation (BS EN 61439-2): Choosing Busbar & Functional Unit Segregation in UK Control Panels",
+    subtitle: "A comprehensive UK engineering guide on internal switchgear compartmentalization, comparing Form 1, Form 2b, Form 3b, and Form 4b, decoding BEAMA Types 1 through 7, and enabling safe live maintenance under the Electricity at Work Regulations.",
+    category: "Industrial Automation",
+    date: "November 14, 2026",
+    isoDate: "2026-11-14",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Senior Switchgear & Power Distribution Specialists"
+    },
+    readTime: "16 min read",
+    image: "/images/control-panel-forms-of-separation-bs-en-61439-guide.jpg",
+    excerpt: "Internal compartmentalization within industrial switchgear and Motor Control Centres (MCCs) is vital for operational continuity and electrical safety. Discover how our UK panel design engineers evaluate Form 1 through Form 4b separation under BS EN 61439-2, map British BEAMA Types 1 to 7, prevent arc flash migration, and balance cabinet capital expenditure against downtime risk.",
+    featured: true,
+    tags: ["Control Panel Design", "Forms of Separation", "BS EN 61439-2", "Form 4b", "Switchgear", "BEAMA Types", "UK Manufacturing"]
+  },
+  {
     id: "vfd-emc-noise-mitigation-grounding-shielding-guide",
     slug: "vfd-emc-noise-mitigation-grounding-shielding-guide",
     title: "EMC & Noise Mitigation in VFD Control Panels: 360° Shielding, Chokes, and Grounding Architecture (BS EN 61800-3)",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "16 min read",
     image: "/images/vfd-emc-noise-mitigation-grounding-shielding-guide.jpg",
     excerpt: "Variable Frequency Drives generate intense high-frequency electrical noise that disrupts sensitive PLCs, analog 4-20mA signals, and industrial fieldbuses. Learn how our UK systems engineers implement 360-degree brass EMC cable glanding, size line reactors and du/dt filters, eliminate common-mode ground currents, and guarantee compliance with BS EN 61800-3 Category C2 and C3.",
-    featured: true,
+    featured: false,
     tags: ["EMC Mitigation", "VFD Noise", "Control Panel Design", "BS EN 61800-3", "Cable Shielding", "Harmonics", "UK Manufacturing"]
   },
   {
