@@ -39,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/logistics-warehousing-automation-solutions/',
     '/industries/water-utilities-automation-solutions/',
     '/blog/',
+    '/blog/vfd-emc-noise-mitigation-grounding-shielding-guide/',
     '/blog/control-panel-sccr-fault-level-calculation-guide/',
     '/blog/atex-dsear-hazardous-area-control-panel-design-guide/',
     '/blog/multi-vendor-plc-integration-profinet-ethernet-ip-guide/',

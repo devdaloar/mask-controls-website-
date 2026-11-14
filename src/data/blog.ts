@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "vfd-emc-noise-mitigation-grounding-shielding-guide",
+    slug: "vfd-emc-noise-mitigation-grounding-shielding-guide",
+    title: "EMC & Noise Mitigation in VFD Control Panels: 360° Shielding, Chokes, and Grounding Architecture (BS EN 61800-3)",
+    subtitle: "An authoritative UK engineering guide on eliminating high-frequency PWM switching noise, sizing line and load reactors, avoiding the pigtail ground fallacy, and architecting low-impedance RF bonding.",
+    category: "Industrial Automation",
+    date: "November 14, 2026",
+    isoDate: "2026-11-14",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Senior Drives & EMC Systems Specialists"
+    },
+    readTime: "16 min read",
+    image: "/images/vfd-emc-noise-mitigation-grounding-shielding-guide.jpg",
+    excerpt: "Variable Frequency Drives generate intense high-frequency electrical noise that disrupts sensitive PLCs, analog 4-20mA signals, and industrial fieldbuses. Learn how our UK systems engineers implement 360-degree brass EMC cable glanding, size line reactors and du/dt filters, eliminate common-mode ground currents, and guarantee compliance with BS EN 61800-3 Category C2 and C3.",
+    featured: true,
+    tags: ["EMC Mitigation", "VFD Noise", "Control Panel Design", "BS EN 61800-3", "Cable Shielding", "Harmonics", "UK Manufacturing"]
+  },
+  {
     id: "control-panel-sccr-fault-level-calculation-guide",
     slug: "control-panel-sccr-fault-level-calculation-guide",
     title: "Short-Circuit Current Ratings (SCCR) & Fault Level Calculations in UK Industrial Control Panels (BS EN 61439-1)",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "16 min read",
     image: "/images/control-panel-sccr-fault-level-calculation-guide.jpg",
     excerpt: "Short-circuit fault currents present severe arc flash, thermal destruction, and magnetic repulsion risks in UK industrial plants. Discover how our control panel engineers calculate prospective fault currents (Icp), determine rated conditional short-circuit capacity (Icc), size busbar bracing to BS EN 61439-1, and deploy current-limiting protective devices.",
-    featured: true,
+    featured: false,
     tags: ["Control Panel Design", "SCCR", "BS EN 61439-1", "Fault Level Calculations", "Busbar Design", "Arc Flash Protection", "UK Manufacturing"]
   },
   {
