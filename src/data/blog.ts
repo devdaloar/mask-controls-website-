@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "control-panel-sccr-fault-level-calculation-guide",
+    slug: "control-panel-sccr-fault-level-calculation-guide",
+    title: "Short-Circuit Current Ratings (SCCR) & Fault Level Calculations in UK Industrial Control Panels (BS EN 61439-1)",
+    subtitle: "A definitive engineering guide on calculating prospective fault currents, determining Icw and Icc withstand ratings, sizing copper busbar bracing under electrodynamic forces, and eliminating component bottlenecks.",
+    category: "Industrial Automation",
+    date: "November 14, 2026",
+    isoDate: "2026-11-14",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Senior Electrical & Switchgear Design Specialists"
+    },
+    readTime: "16 min read",
+    image: "/images/control-panel-sccr-fault-level-calculation-guide.jpg",
+    excerpt: "Short-circuit fault currents present severe arc flash, thermal destruction, and magnetic repulsion risks in UK industrial plants. Discover how our control panel engineers calculate prospective fault currents (Icp), determine rated conditional short-circuit capacity (Icc), size busbar bracing to BS EN 61439-1, and deploy current-limiting protective devices.",
+    featured: true,
+    tags: ["Control Panel Design", "SCCR", "BS EN 61439-1", "Fault Level Calculations", "Busbar Design", "Arc Flash Protection", "UK Manufacturing"]
+  },
+  {
     id: "atex-dsear-hazardous-area-control-panel-design-guide",
     slug: "atex-dsear-hazardous-area-control-panel-design-guide",
     title: "ATEX & DSEAR Hazardous Area Control Panel Design: Zone 1 & Zone 2 Engineering Standards in the UK",
@@ -34,7 +52,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "16 min read",
     image: "/images/atex-dsear-hazardous-area-control-panel-guide.jpg",
     excerpt: "Designing electrical control systems for explosive gas and dust atmospheres demands rigorous compliance with DSEAR 2002 and the ATEX Equipment Directive. Discover how our UK EC&I engineers select between Ex d flameproof castings and Ex p positive-pressure purged cabinets, calculate purge cycle volume rates, size barrier glands under BS EN 60079-14, and segregate intrinsically safe circuits.",
-    featured: true,
+    featured: false,
     tags: ["ATEX", "DSEAR", "Hazardous Areas", "Control Panel Design", "Ex d Flameproof", "Ex p Purged", "CompEx", "UK Manufacturing"]
   },
   {
