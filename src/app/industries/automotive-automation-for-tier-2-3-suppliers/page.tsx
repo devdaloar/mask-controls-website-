@@ -1065,6 +1065,53 @@ export default function AutomotiveAutomationPage() {
       </section>
 
       {/* =========================================
+          SPECIALIZED AUTOMOTIVE VERTICALS (SUB-SECTORS)
+      ========================================= */}
+      <section className="py-20 bg-[#070D16] border-t border-white/10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+                Granular Automotive Solutions
+              </span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+                Specialized Automotive Verticals
+              </h2>
+              <p className="text-slate-400 text-sm mt-2 font-light max-w-xl">
+                Dedicated engineering architectures tailored for high-speed press lines, stamping cells, and robotic assembly:
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <Link
+              href="/industries/automotive-press-line-automation/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-[#6DA7BF]/30 hover:border-[#6DA7BF] transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/30">
+                    BS EN ISO 16092 / Cat 4 PLe
+                  </span>
+                  <span className="text-xs font-mono text-[#6DA7BF]">SUB-SECTOR 01</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2">
+                  Automotive Component Press Line Automation
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Dual-monitored clutch/brake valves, dynamic overrun monitoring at TDC, servo roll feeds, in-die protection, and stroke-by-stroke tonnage envelopes.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-[#6DA7BF] flex items-center justify-between">
+                <span>View Press Line Engineering Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================
           12. EXPLORE OTHER INDUSTRY SECTORS
       ========================================= */}
       <section className="py-20 bg-[#0A101A] border-t border-white/10">
