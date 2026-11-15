@@ -37,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/industrial-bakery-automation/',
     '/industries/commercial-packaging-cartoning/',
     '/industries/robotic-palletising-automation/',
+    '/industries/plastics-polymer-extrusion-lines/',
     '/industries/aerospace-defence/',
     '/industries/pharmaceutical-medical/',
     '/industries/specialty-chemicals-batch-reactions/',

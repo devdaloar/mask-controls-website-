@@ -1010,6 +1010,30 @@ export default function FoodFmcgAutomationPage() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
+
+            <Link
+              href="/industries/plastics-polymer-extrusion-lines/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-cyan-500/30 hover:border-cyan-400 transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+                    BS EN 1114-1 / multi-zone PID
+                  </span>
+                  <span className="text-xs font-mono text-cyan-400">SUB-SECTOR 06</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                  Plastics &amp; Polymer Extrusion Lines Automation
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Multi-zone barrel heating-cooling PID loops, gravimetric feeder batching, melt pressure burst interlocks, haul-off servo coordination, and dual-spindle turret winders.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-cyan-400 flex items-center justify-between">
+                <span>View Extrusion Engineering Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
           </div>
         </div>
       </section>
