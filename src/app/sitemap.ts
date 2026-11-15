@@ -42,6 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/marine-automation-systems/',
     '/industries/automotive-automation-for-tier-2-3-suppliers/',
     '/industries/automotive-press-line-automation/',
+    '/industries/ev-battery-pack-assembly/',
     '/industries/logistics-warehousing-automation-solutions/',
     '/industries/water-utilities-automation-solutions/',
     '/industries/bess-battery-storage-scada/',

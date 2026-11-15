@@ -1107,6 +1107,30 @@ export default function AutomotiveAutomationPage() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
+
+            <Link
+              href="/industries/ev-battery-pack-assembly/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-[#6DA7BF]/30 hover:border-[#6DA7BF] transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+                    800V DC / ISO 6469-3
+                  </span>
+                  <span className="text-xs font-mono text-[#6DA7BF]">SUB-SECTOR 02</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2">
+                  EV Battery Pack &amp; Module Assembly
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Automated cell grading, fiber laser busbar welding, 2K thermal interface paste dispensing, 5kV Hipot isolation test enclosures, and BMS flashing.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-[#6DA7BF] flex items-center justify-between">
+                <span>View Battery Assembly Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
           </div>
         </div>
       </section>
