@@ -1137,6 +1137,30 @@ export default function WaterUtilitiesAutomationPage() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
+
+            <Link
+              href="/industries/data-centre-chiller-plant-automation/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-[#6DA7BF]/30 hover:border-[#6DA7BF] transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-blue-500/20 text-blue-300 border border-blue-500/30">
+                    ASHRAE TC 9.9 / Tier III-IV
+                  </span>
+                  <span className="text-xs font-mono text-[#6DA7BF]">SUB-SECTOR 03</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2">
+                  Data Centre Chiller Plant Automation
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Dual-redundant hot-standby PLCs, variable primary chiller sequencing, water-side free cooling economizers, and CRAH aisle pressure synchronization.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-[#6DA7BF] flex items-center justify-between">
+                <span>View Chiller Plant Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
           </div>
         </div>
       </section>
