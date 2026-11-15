@@ -1129,6 +1129,30 @@ export default function PharmaceuticalMedicalAutomationPage() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
+
+            <Link
+              href="/industries/cleanroom-hvac-pressure-cascades/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-cyan-500/30 hover:border-cyan-400 transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+                    ISO 14644 / 21 CFR Part 11
+                  </span>
+                  <span className="text-xs font-mono text-cyan-400">SUB-SECTOR 02</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors mb-2">
+                  Cleanroom HVAC &amp; Pressure Cascades
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Automated differential pressure cascade loops (10-15 Pa), fast-acting VAV dampers, 21 CFR Part 11 EMS data logging, and airlock door interlocks.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-cyan-400 flex items-center justify-between">
+                <span>View Cleanroom HVAC Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
           </div>
         </div>
       </section>
