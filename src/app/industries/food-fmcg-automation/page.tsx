@@ -938,6 +938,30 @@ export default function FoodFmcgAutomationPage() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
+
+            <Link
+              href="/industries/industrial-bakery-automation/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-purple-500/30 hover:border-purple-400 transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-purple-500/20 text-purple-300 border border-purple-500/30">
+                    EN 1672-2 / ISO 13849
+                  </span>
+                  <span className="text-xs font-mono text-purple-400">SUB-SECTOR 03</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-purple-300 transition-colors mb-2">
+                  Industrial Bakery &amp; Confectionery Automation
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Bespoke bakery control panels, multi-zone continuous tunnel oven PID control, proofer humidity automation, and high-speed dough mixing systems.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-purple-400 flex items-center justify-between">
+                <span>View Bakery Engineering Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
           </div>
         </div>
       </section>

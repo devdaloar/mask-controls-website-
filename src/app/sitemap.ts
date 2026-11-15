@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/food-fmcg-automation/',
     '/industries/dairy-milk-processing-automation/',
     '/industries/brewing-distilling-automation/',
+    '/industries/industrial-bakery-automation/',
     '/industries/aerospace-defence/',
     '/industries/pharmaceutical-medical/',
     '/industries/marine-automation-systems/',
