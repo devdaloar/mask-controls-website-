@@ -32,6 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/unitronics-plc/',
     '/industries/',
     '/industries/food-fmcg-automation/',
+    '/industries/dairy-milk-processing-automation/',
     '/industries/aerospace-defence/',
     '/industries/pharmaceutical-medical/',
     '/industries/marine-automation-systems/',
