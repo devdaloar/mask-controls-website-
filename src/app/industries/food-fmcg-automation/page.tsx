@@ -986,6 +986,30 @@ export default function FoodFmcgAutomationPage() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
+
+            <Link
+              href="/industries/robotic-palletising-automation/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-emerald-500/30 hover:border-emerald-400 transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                    EN ISO 10218 / Cat 4
+                  </span>
+                  <span className="text-xs font-mono text-emerald-400">SUB-SECTOR 05</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-emerald-300 transition-colors mb-2">
+                  End-of-Line Robotic Palletising Automation
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Bespoke 6-axis robot palletising cells, multi-infeed case collation, automated stretch wrapper interlocks, empty pallet magazines, and optical light curtain muting.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-emerald-400 flex items-center justify-between">
+                <span>View Palletising Engineering Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
           </div>
         </div>
       </section>
