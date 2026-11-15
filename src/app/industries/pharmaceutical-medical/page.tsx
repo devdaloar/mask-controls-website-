@@ -1087,6 +1087,53 @@ export default function PharmaceuticalMedicalAutomationPage() {
       </section>
 
       {/* =========================================
+          SPECIALIZED LIFE SCIENCES & CHEMICAL VERTICALS
+      ========================================= */}
+      <section className="py-20 bg-[#070D16] border-t border-white/10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+                Granular Process Verticals
+              </span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+                Specialized Life Sciences &amp; Chemical Verticals
+              </h2>
+              <p className="text-slate-400 text-sm mt-2 font-light max-w-xl">
+                Dedicated engineering architectures tailored for hazardous chemical synthesis, API manufacturing, and batch reactors:
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <Link
+              href="/industries/specialty-chemicals-batch-reactions/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-[#6DA7BF]/30 hover:border-[#6DA7BF] transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-purple-500/20 text-purple-300 border border-purple-500/30">
+                    ISA-88 / ATEX Zone 1
+                  </span>
+                  <span className="text-xs font-mono text-[#6DA7BF]">SUB-SECTOR 01</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2">
+                  Specialty Chemicals &amp; Exd Batch Reactions
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Modular ISA-88 batch recipe control, ATEX Zone 1/21 Ex d/p panels, cascade reactor temperature loops, and SIL 2/3 exothermic runaway prevention.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-[#6DA7BF] flex items-center justify-between">
+                <span>View Chemical Automation Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================
           12. EXPLORE OTHER INDUSTRY SECTORS
       ========================================= */}
       <section className="py-20 bg-[#0A101A] border-t border-white/10">

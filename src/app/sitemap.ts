@@ -39,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/robotic-palletising-automation/',
     '/industries/aerospace-defence/',
     '/industries/pharmaceutical-medical/',
+    '/industries/specialty-chemicals-batch-reactions/',
     '/industries/marine-automation-systems/',
     '/industries/automotive-automation-for-tier-2-3-suppliers/',
     '/industries/automotive-press-line-automation/',
