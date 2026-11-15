@@ -44,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/logistics-warehousing-automation-solutions/',
     '/industries/water-utilities-automation-solutions/',
     '/industries/bess-battery-storage-scada/',
+    '/industries/municipal-clean-water-treatment/',
     '/blog/',
     '/blog/control-panel-forms-of-separation-bs-en-61439-guide/',
     '/blog/vfd-emc-noise-mitigation-grounding-shielding-guide/',

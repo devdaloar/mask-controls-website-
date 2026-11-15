@@ -1113,6 +1113,30 @@ export default function WaterUtilitiesAutomationPage() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
+
+            <Link
+              href="/industries/municipal-clean-water-treatment/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-[#6DA7BF]/30 hover:border-[#6DA7BF] transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-sky-500/20 text-sky-300 border border-sky-500/30">
+                    WIMES 3.01 / DWI Reg 31
+                  </span>
+                  <span className="text-xs font-mono text-[#6DA7BF]">SUB-SECTOR 02</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2">
+                  Municipal Clean Water Treatment Automation
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Form 4 Type 6/7 MCC switchboards, automated RGF backwash sequencing, DWI Reg 31 chemical dosing skids, and telemetry RTUs for water utility networks.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-[#6DA7BF] flex items-center justify-between">
+                <span>View Clean Water Treatment Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
           </div>
         </div>
       </section>
