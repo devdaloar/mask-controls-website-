@@ -962,6 +962,30 @@ export default function FoodFmcgAutomationPage() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
+
+            <Link
+              href="/industries/commercial-packaging-cartoning/"
+              className="p-6 rounded-2xl bg-[#0C121C] border border-blue-500/30 hover:border-blue-400 transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-semibold bg-blue-500/20 text-blue-300 border border-blue-500/30">
+                    ISO 13849-1 PLe / PackML
+                  </span>
+                  <span className="text-xs font-mono text-blue-400">SUB-SECTOR 04</span>
+                </div>
+                <h3 className="text-lg font-bold text-white group-hover:text-blue-300 transition-colors mb-2">
+                  Commercial Packaging &amp; Cartoning Automation
+                </h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Bespoke packaging control panels, delta robot pick-and-place conveyor tracking, automated case erectors, machine vision inspection, and PackML integration.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-white/10 text-xs font-semibold text-blue-400 flex items-center justify-between">
+                <span>View Packaging Engineering Guide</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
           </div>
         </div>
       </section>
