@@ -48,6 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/bess-battery-storage-scada/',
     '/industries/municipal-clean-water-treatment/',
     '/industries/data-centre-chiller-plant-automation/',
+    '/industries/data-centre-emergency-power-ats/',
     '/blog/',
     '/blog/control-panel-forms-of-separation-bs-en-61439-guide/',
     '/blog/vfd-emc-noise-mitigation-grounding-shielding-guide/',
