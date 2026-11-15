@@ -47,6 +47,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/automotive-press-line-automation/',
     '/industries/ev-battery-pack-assembly/',
     '/industries/logistics-warehousing-automation-solutions/',
+    '/industries/asrs-automated-storage-retrieval/',
     '/industries/water-utilities-automation-solutions/',
     '/industries/bess-battery-storage-scada/',
     '/industries/municipal-clean-water-treatment/',
