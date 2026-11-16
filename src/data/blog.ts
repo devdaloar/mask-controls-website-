@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "how-to-choose-control-panel-manufacturer-uk",
+    slug: "how-to-choose-control-panel-manufacturer-uk",
+    title: "How to Choose a Bespoke Control Panel Manufacturer in the UK: A 7-Step Engineering Checklist",
+    subtitle: "A comprehensive UK procurement guide evaluating panel builders on BS EN 61439 Form 4 separation, SCCR fault calculations, ISO accreditations, software ownership, and FAT simulation.",
+    category: "Industrial Automation",
+    date: "November 16, 2026",
+    isoDate: "2026-11-16",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Senior Control Systems & Turnkey Build Specialists"
+    },
+    readTime: "14 min read",
+    image: "/images/how-to-choose-control-panel-manufacturer-uk.jpg",
+    excerpt: "Procuring an industrial control panel or MCC is a mission-critical investment. Learn how to evaluate UK panel builders using our 7-step engineering checklist covering BS EN 61439 compliance, Form 4 separation, short-circuit ratings, open PLC code ownership, and turnkey commissioning.",
+    featured: true,
+    tags: ["Control Panel Manufacturer", "BS EN 61439", "Form 4 MCC", "UK Manufacturing", "Vendor Evaluation", "FAT Testing"]
+  },
+  {
     id: "control-panel-forms-of-separation-bs-en-61439-guide",
     slug: "control-panel-forms-of-separation-bs-en-61439-guide",
     title: "Form 1 to Form 4 Enclosure Separation (BS EN 61439-2): Choosing Busbar & Functional Unit Segregation in UK Control Panels",
