@@ -54,6 +54,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/data-centre-chiller-plant-automation/',
     '/industries/data-centre-emergency-power-ats/',
     '/blog/',
+    '/blog/top-plc-system-integrators-uk/',
+    '/blog/industrial-automation-reduce-downtime-factory-output/',
     '/blog/legacy-plc-migration-benefits-uk-manufacturers/',
     '/blog/how-to-choose-control-panel-manufacturer-uk/',
     '/blog/control-panel-forms-of-separation-bs-en-61439-guide/',

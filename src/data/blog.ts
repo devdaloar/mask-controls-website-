@@ -20,6 +20,42 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "industrial-automation-reduce-downtime-factory-output",
+    slug: "industrial-automation-reduce-downtime-factory-output",
+    title: "How Industrial Automation Boosts Factory Output & Cuts Unplanned Downtime: An Engineering Blueprint",
+    subtitle: "A practical guide for UK plant managers on deploying predictive IO-Link telemetry, ISA-18.2 alarm rationalization, and high-availability PLC redundancy to achieve OEE above 85%.",
+    category: "Industrial Automation",
+    date: "November 17, 2026",
+    isoDate: "2026-11-17",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Operations & Industrial Automation Specialists"
+    },
+    readTime: "13 min read",
+    image: "/images/industrial-automation-reduce-downtime-factory-output.jpg",
+    excerpt: "Unplanned factory downtime costs UK plants thousands of pounds per hour. Explore 5 proven automation engineering pillars that eliminate bottlenecks, implement predictive maintenance telemetry, and maximize line throughput.",
+    featured: true,
+    tags: ["Industrial Automation", "Reduce Downtime", "OEE Optimization", "Predictive Maintenance", "SCADA Telemetry", "UK Manufacturing"]
+  },
+  {
+    id: "top-plc-system-integrators-uk",
+    slug: "top-plc-system-integrators-uk",
+    title: "Top 10 PLC System Integrators & Control Panel Builders in the UK: 2026 Procurement Guide",
+    subtitle: "An objective engineering review comparing the UK's leading automation integrators across multi-vendor PLC capabilities, BS EN 61439 Form 4 panel assembly, and software source code ownership.",
+    category: "Automation Systems",
+    date: "November 17, 2026",
+    isoDate: "2026-11-17",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Senior Systems Integration & Turnkey Build Specialists"
+    },
+    readTime: "15 min read",
+    image: "/images/top-plc-system-integrators-uk.jpg",
+    excerpt: "Looking for the right UK automation systems integrator? Compare the top 10 PLC integrators and panel builders based on vendor independence, Form 4 switchgear standards, code ownership, and on-site commissioning capabilities.",
+    featured: true,
+    tags: ["PLC System Integrators", "Control Panel Builders", "UK Automation", "BS EN 61439 Form 4", "Turnkey Engineering", "Vendor Comparison"]
+  },
+  {
     id: "legacy-plc-migration-benefits-uk-manufacturers",
     slug: "legacy-plc-migration-benefits-uk-manufacturers",
     title: "6 Key Benefits of Legacy PLC Migration for UK Manufacturers: Operational ROI & Risk Mitigation",
