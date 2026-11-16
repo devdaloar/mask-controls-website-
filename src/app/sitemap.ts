@@ -64,6 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog/ip66-vs-ip69k-hygienic-control-panel-design-guide/',
     '/blog/industrial-control-panel-standards-bs-7671-en-60204-1-guide/',
     '/blog/legacy-plc-migration-strategy-guide/',
+    '/blog/siemens-tia-portal-vs-allen-bradley-studio-5000-guide/',
     '/blog/why-uk-manufacturers-are-outsourcing-plc-work/',
     '/blog/industrial-automation-systems-plc-solutions/',
     '/privacy-policy/'

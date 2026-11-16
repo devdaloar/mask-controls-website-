@@ -289,7 +289,19 @@ export default function Navbar() {
             Projects
           </Link>
 
-          {/* 6. About us */}
+          {/* 6. Blog */}
+          <Link 
+            href="/blog/" 
+            className={`px-3.5 py-2 text-[14px] font-medium transition-all duration-200 rounded-xl hover:text-white hover:bg-white/5 ${
+              pathname.startsWith("/blog") 
+                ? "text-white font-semibold" 
+                : "text-slate-300"
+            }`}
+          >
+            Blog
+          </Link>
+
+          {/* 7. About us */}
           <Link 
             href="/about/" 
             className={`px-3.5 py-2 text-[14px] font-medium transition-all duration-200 rounded-xl hover:text-white hover:bg-white/5 ${
@@ -472,6 +484,15 @@ export default function Navbar() {
             className="block py-2.5 text-sm font-semibold text-white border-b border-white/10"
           >
             Projects
+          </Link>
+
+          {/* Blog Link */}
+          <Link 
+            href="/blog/" 
+            onClick={closeMobileMenu}
+            className="block py-2.5 text-sm font-semibold text-white border-b border-white/10"
+          >
+            Blog
           </Link>
 
           {/* About us Link */}

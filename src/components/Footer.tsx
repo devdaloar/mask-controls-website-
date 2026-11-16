@@ -230,12 +230,18 @@ export default function Footer() {
                 </a>
               </div>
 
-              <div className="pt-2">
+              <div className="pt-2 space-y-2">
                 <Link 
                   href="/contact/" 
                   className="w-full py-2.5 rounded-lg bg-slate-900 border border-slate-800 text-center text-xs font-bold uppercase tracking-wider text-slate-300 hover:text-white hover:border-[#6DA7BF] transition-all block"
                 >
                   Online Contact Form
+                </Link>
+                <Link 
+                  href="/blog/" 
+                  className="w-full py-2.5 rounded-lg bg-[#0B1523] border border-[#6DA7BF]/40 text-center text-xs font-bold uppercase tracking-wider text-[#6DA7BF] hover:bg-[#6DA7BF]/10 hover:border-[#6DA7BF] transition-all block"
+                >
+                  Engineering Blog &amp; Guides
                 </Link>
               </div>
             </div>
@@ -250,15 +256,21 @@ export default function Footer() {
             &copy; 2026 Mask Control Systems Limited. Registered in England & Wales.
           </p>
 
-          <div className="flex items-center gap-6">
-            <Link href="/privacy-policy/" className="hover:text-slate-400 transition-colors">
-              Privacy Policy
+          <div className="flex flex-wrap items-center gap-6">
+            <Link href="/blog/" className="hover:text-[#6DA7BF] transition-colors font-medium text-slate-300">
+              Technical Blog
             </Link>
-            <Link href="/contact/" className="hover:text-slate-400 transition-colors">
-              Support
+            <Link href="/projects/" className="hover:text-slate-400 transition-colors">
+              Projects
             </Link>
             <Link href="/about/" className="hover:text-slate-400 transition-colors">
               Company
+            </Link>
+            <Link href="/contact/" className="hover:text-slate-400 transition-colors">
+              Contact
+            </Link>
+            <Link href="/privacy-policy/" className="hover:text-slate-400 transition-colors">
+              Privacy Policy
             </Link>
           </div>
         </div>
