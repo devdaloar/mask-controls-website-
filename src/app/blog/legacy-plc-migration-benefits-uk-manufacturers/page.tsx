@@ -3,40 +3,33 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
-  ShieldAlert,
-  Cpu,
-  Layers,
-  Activity,
+  Calendar,
+  Clock,
+  ArrowRight,
+  ChevronRight,
+  ChevronDown,
   CheckCircle2,
   AlertTriangle,
-  ArrowRight,
+  TrendingUp,
+  Cpu,
+  ShieldCheck,
+  Building2,
   Phone,
   Mail,
-  ChevronDown,
-  Gauge,
-  Factory,
-  Cog,
-  Wrench,
-  Binary,
-  Workflow,
-  Sparkles,
-  BarChart3,
-  Zap,
   Check,
   X,
-  FileCheck2,
-  ShieldCheck,
-  Award,
+  Layers,
+  Sparkles,
+  Zap,
+  Activity,
+  Workflow,
   HelpCircle,
-  Building2,
-  Compass,
-  Calculator,
   Lock,
-  TrendingUp,
-  Server,
+  BarChart3,
   RefreshCw,
-  Clock,
-  Coins,
+  FileCheck2,
+  Calculator,
+  Compass,
 } from 'lucide-react';
 
 /* =========================================================================
@@ -61,7 +54,7 @@ export const metadata: Metadata = {
       {
         url: 'https://maskcontrols.com/images/legacy-plc-migration-benefits-uk-manufacturers.jpg',
         width: 1200,
-        height: 630,
+        height: 675,
         alt: 'Industrial legacy PLC migration showing modernization of control racks in a UK manufacturing plant',
       },
     ],
@@ -77,109 +70,109 @@ export const metadata: Metadata = {
 /* =========================================================================
    STRUCTURED DATA (JSON-LD)
    ========================================================================= */
-const jsonLd = {
+const jsonLdBreadcrumb = {
   '@context': 'https://schema.org',
-  '@graph': [
+  '@type': 'BreadcrumbList',
+  itemListElement: [
     {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://maskcontrols.com/',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Technical Blog',
-          item: 'https://maskcontrols.com/blog/',
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
-          name: 'Legacy PLC Migration Benefits',
-          item: 'https://maskcontrols.com/blog/legacy-plc-migration-benefits-uk-manufacturers/',
-        },
-      ],
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://maskcontrols.com/',
     },
     {
-      '@type': 'BlogPosting',
-      headline: '6 Key Benefits of Legacy PLC Migration for UK Manufacturers: Operational ROI & Risk Mitigation',
-      description: 'Discover 6 key benefits of legacy PLC migration for UK plants. Eliminate obsolescence, reduce downtime, boost cybersecurity, and cut energy costs.',
-      image: 'https://maskcontrols.com/images/legacy-plc-migration-benefits-uk-manufacturers.jpg',
-      datePublished: '2026-11-16T12:00:00.000Z',
-      dateModified: '2026-11-16T12:00:00.000Z',
-      author: {
-        '@type': 'Organization',
-        name: 'MASK Controls Engineering Team',
-        url: 'https://maskcontrols.com/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'MASK Control Systems Ltd',
-        logo: {
-          '@type': 'ImageObject',
-          url: 'https://maskcontrols.com/images/mask-logo.png',
-        },
-      },
-      mainEntityOfPage: {
-        '@type': 'WebPage',
-        '@id': 'https://maskcontrols.com/blog/legacy-plc-migration-benefits-uk-manufacturers/',
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Blog',
+      item: 'https://maskcontrols.com/blog/',
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: 'Legacy PLC Migration Benefits',
+      item: 'https://maskcontrols.com/blog/legacy-plc-migration-benefits-uk-manufacturers/',
+    },
+  ],
+};
+
+const jsonLdArticle = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: '6 Key Benefits of Legacy PLC Migration for UK Manufacturers: Operational ROI & Risk Mitigation',
+  description: 'Discover 6 key benefits of legacy PLC migration for UK plants. Eliminate obsolescence, reduce downtime, boost cybersecurity, and cut energy costs.',
+  image: 'https://maskcontrols.com/images/legacy-plc-migration-benefits-uk-manufacturers.jpg',
+  datePublished: '2026-11-16T12:00:00.000Z',
+  dateModified: '2026-11-16T12:00:00.000Z',
+  author: {
+    '@type': 'Organization',
+    name: 'MASK Controls Engineering Team',
+    url: 'https://maskcontrols.com/',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'MASK Control Systems Ltd',
+    logo: {
+      '@type': 'ImageObject',
+      url: 'https://maskcontrols.com/images/mask-logo.png',
+    },
+  },
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': 'https://maskcontrols.com/blog/legacy-plc-migration-benefits-uk-manufacturers/',
+  },
+};
+
+const jsonLdFaq = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What are the main financial risks of delaying a legacy PLC migration?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Delaying migration exposes UK manufacturers to catastrophic unplanned downtime costing between £10,000 and £85,000 per hour. Grey-market replacement cards carry extortionate markups of 500% to 1000% with no warranty, while lead times can exceed 8 to 12 weeks, halting production lines indefinitely.',
       },
     },
     {
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What are the main financial risks of delaying a legacy PLC migration?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Delaying migration exposes UK manufacturers to catastrophic unplanned downtime costing between £10,000 and £85,000 per hour. Grey-market replacement cards carry extortionate markups of 500% to 1000% with no warranty, while lead times can exceed 8 to 12 weeks, halting production lines indefinitely.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Can an existing control panel enclosure be retained during a PLC upgrade?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. In the majority of brownfield migration projects, MASK Control Systems designs custom swing frames, adapter wiring assemblies, or 3D CAD backplates to fit modern Siemens S7-1500 or Allen-Bradley ControlLogix hardware directly into your existing enclosure, avoiding costly field rewiring and civil works.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How does legacy PLC migration resolve OT cybersecurity risks and NIS2 regulations?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Legacy PLCs lack encrypted communications, user authentication, and signed firmware, leaving them vulnerable to malware and network intrusion. Modern controllers feature hardware-level cryptographic chips, role-based access control, TLS encryption, and IEC 62443 compliance required by UK cybersecurity standards and corporate insurers.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What cutover strategies guarantee minimal factory downtime during migration?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'We employ phased swing-arm pre-wiring, digital twin factory simulation (FAT), and parallel communication gateways. By validating 100% of the converted logic and SCADA tags prior to site delivery, physical on-site cutovers are completed within standard weekend shutdowns or 24 to 48-hour planned turnarounds.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Which legacy PLC platforms are most urgent for migration in UK factories today?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The most urgent platforms facing complete obsolescence and discontinued support include Rockwell Allen-Bradley SLC 500, PLC-5, MicroLogix; Siemens SIMATIC S5 and early S7-200/S7-300; Mitsubishi MELSEC A-Series and FX1N; and Omron C200H and CQM1 series.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does MASK Control Systems provide full software ownership after migration?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes. MASK Control Systems provides 100% uncompiled, unencrypted source code, complete tag databases, network architecture diagrams, and comprehensive electrical schematics. You are never locked into proprietary licensing or dependent on single-source support contracts.',
-          },
-        },
-      ],
+      '@type': 'Question',
+      name: 'Can an existing control panel enclosure be retained during a PLC upgrade?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. In the majority of brownfield migration projects, MASK Control Systems designs custom swing frames, adapter wiring assemblies, or 3D CAD backplates to fit modern Siemens S7-1500 or Allen-Bradley ControlLogix hardware directly into your existing enclosure, avoiding costly field rewiring and civil works.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How does legacy PLC migration resolve OT cybersecurity risks and NIS2 regulations?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Legacy PLCs lack encrypted communications, user authentication, and signed firmware, leaving them vulnerable to malware and network intrusion. Modern controllers feature hardware-level cryptographic chips, role-based access control, TLS encryption, and IEC 62443 compliance required by UK cybersecurity standards and corporate insurers.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What cutover strategies guarantee minimal factory downtime during migration?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'We employ phased swing-arm pre-wiring, digital twin factory simulation (FAT), and parallel communication gateways. By validating 100% of the converted logic and SCADA tags prior to site delivery, physical on-site cutovers are completed within standard weekend shutdowns or 24 to 48-hour planned turnarounds.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Which legacy PLC platforms are most urgent for migration in UK factories today?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'The most urgent platforms facing complete obsolescence and discontinued support include Rockwell Allen-Bradley SLC 500, PLC-5, MicroLogix; Siemens SIMATIC S5 and early S7-200/S7-300; Mitsubishi MELSEC A-Series and FX1N; and Omron C200H and CQM1 series.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Does MASK Control Systems provide full software ownership after migration?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. MASK Control Systems provides 100% uncompiled, unencrypted source code, complete tag databases, network architecture diagrams, and comprehensive electrical schematics. You are never locked into proprietary licensing or dependent on single-source support contracts.',
+      },
     },
   ],
 };
@@ -189,490 +182,497 @@ export default function LegacyPlcMigrationBenefitsPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdArticle) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
       />
 
-      <article className="min-h-screen bg-slate-950 text-slate-100 selection:bg-cyan-500 selection:text-slate-950">
+      <main className="min-h-screen bg-[#070D16] text-slate-200">
         {/* =========================================================================
-            HERO HEADER
+            BREADCRUMB NAVIGATION (STICKY BRANDED BAR)
             ========================================================================= */}
-        <header className="relative pt-32 pb-20 overflow-hidden border-b border-slate-800 bg-gradient-to-b from-slate-900 via-slate-950 to-slate-950">
-          <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#06b6d4_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none" />
+        <nav aria-label="Breadcrumb" className="border-b border-white/10 bg-[#0C121C]/60 backdrop-blur-md sticky top-0 z-30">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center gap-2 text-xs text-slate-400">
+            <Link href="/" className="hover:text-[#6DA7BF] transition-colors">
+              Home
+            </Link>
+            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
+            <Link href="/blog/" className="hover:text-[#6DA7BF] transition-colors">
+              Blog
+            </Link>
+            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
+            <span className="text-white font-medium truncate">Legacy PLC Migration Benefits</span>
+          </div>
+        </nav>
+
+        {/* =========================================================================
+            HERO ARTICLE HEADER (MATCHING MASK DESIGN SYSTEM)
+            ========================================================================= */}
+        <section className="relative pt-12 pb-14 border-b border-white/10 bg-gradient-to-b from-[#0C121C] via-[#070D16] to-[#070D16] overflow-hidden">
+          <div className="absolute top-0 right-1/4 w-96 h-96 bg-[#6DA7BF]/5 rounded-full blur-3xl pointer-events-none" />
 
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            {/* Breadcrumb Navigation */}
-            <nav className="flex items-center space-x-2 text-xs font-mono text-cyan-400 mb-6 uppercase tracking-wider">
-              <Link href="/" className="hover:text-cyan-300 transition-colors">
-                Home
-              </Link>
-              <span>/</span>
-              <Link href="/blog/" className="hover:text-cyan-300 transition-colors">
-                Technical Blog
-              </Link>
-              <span>/</span>
-              <span className="text-slate-400">PLC Modernization</span>
-            </nav>
-
-            {/* Category & Read Time Badge */}
+            {/* Badges */}
             <div className="flex flex-wrap items-center gap-3 mb-6">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
+              <span className="px-3.5 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-[#6DA7BF]/15 text-[#6DA7BF] border border-[#6DA7BF]/30 flex items-center gap-1.5">
                 <Cpu className="w-3.5 h-3.5" />
-                PLC Modernization & Migration
+                PLC Modernization &amp; Migration
               </span>
-              <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium bg-slate-800/80 text-slate-300 border border-slate-700">
-                <Clock className="w-3 h-3 text-cyan-400" />
-                12 min read
-              </span>
-              <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                <TrendingUp className="w-3 h-3" />
-                Operational ROI Guide
+              <span className="px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 flex items-center gap-1.5">
+                <TrendingUp className="w-3.5 h-3.5 text-emerald-400" />
+                Operational ROI &amp; Risk Mitigation
               </span>
             </div>
 
-            {/* Main H1 Headline */}
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight mb-6">
-              6 Key Benefits of Legacy PLC Migration for UK Manufacturers: Operational ROI & Risk Mitigation
+            {/* H1 Headline */}
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight leading-[1.15] mb-6">
+              6 Key Benefits of Legacy PLC Migration for UK Manufacturers: Operational ROI &amp; Risk Mitigation
             </h1>
 
             {/* Sub-headline */}
-            <p className="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-4xl font-normal">
+            <p className="text-lg sm:text-xl text-slate-300 font-light leading-relaxed max-w-4xl mb-8">
               Operating obsolete programmable controllers like Allen-Bradley SLC 500 or Siemens S5 is a ticking operational timebomb. Discover how UK engineering directors eliminate catastrophic obsolescence, slash unplanned downtime, protect facilities against cyber threats, and unlock smart factory data.
             </p>
 
-            {/* Author & Publication Meta */}
-            <div className="mt-8 pt-6 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-slate-400">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-cyan-950 border border-cyan-500/30 flex items-center justify-center text-cyan-400 font-bold text-sm">
-                  MC
-                </div>
-                <div>
-                  <div className="text-slate-200 font-semibold">MASK Controls Engineering Team</div>
-                  <div className="text-slate-400 text-xs">Systems Integration & Turnkey Automation Group</div>
-                </div>
+            {/* Meta Information Bar */}
+            <div className="flex flex-wrap items-center gap-6 text-xs sm:text-sm text-slate-400 border-t border-white/10 pt-6">
+              <div className="flex items-center gap-2">
+                <Calendar className="w-4 h-4 text-[#6DA7BF]" />
+                <span>Published November 16, 2026</span>
               </div>
-              <div className="text-right">
-                <div className="text-slate-300">Published November 16, 2026</div>
-                <div className="text-cyan-400">UK Manufacturing Best Practice Guide</div>
+              <div className="flex items-center gap-2">
+                <Clock className="w-4 h-4 text-[#6DA7BF]" />
+                <span>12 min read</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <ShieldCheck className="w-4 h-4 text-[#6DA7BF]" />
+                <span>IEC 62443 &amp; BS EN 60204-1 Aligned</span>
               </div>
             </div>
           </div>
-        </header>
+        </section>
 
         {/* =========================================================================
-            FEATURED HERO IMAGE
+            CONTENT BODY (MAX-W-5XL BRANDED CONTAINER)
             ========================================================================= */}
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-20">
-          <div className="rounded-xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20">
+          
+          {/* Main Featured Image with Caption Overlay */}
+          <div className="relative aspect-[16/9] rounded-2xl overflow-hidden border border-white/10 mb-12 shadow-2xl bg-[#0C121C]">
             <Image
               src="/images/legacy-plc-migration-benefits-uk-manufacturers.jpg"
               alt="Industrial legacy PLC migration showing modernization of control racks in a UK manufacturing plant"
-              width={1200}
-              height={630}
+              fill
               priority
-              className="w-full h-auto object-cover max-h-[500px]"
+              className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 1024px"
             />
-            <div className="p-3 bg-slate-900/90 border-t border-slate-800 text-xs text-slate-400 flex items-center justify-between">
-              <span>Figure 1: Legacy controller rack conversion to high-speed industrial Ethernet and modern safety PLC architecture.</span>
-              <span className="text-cyan-400 font-mono">BS EN 60204-1 & IEC 62443 Compliant</span>
+            <div className="absolute inset-0 bg-gradient-to-t from-[#070D16]/80 via-transparent to-transparent pointer-events-none" />
+            <div className="absolute bottom-4 left-4 right-4 text-xs text-slate-300 font-light bg-black/60 backdrop-blur-md p-3.5 rounded-xl border border-white/10">
+              Figure 1: High-integrity PLC modernization replacing obsolete I/O racks with high-speed deterministic Ethernet, modern diagnostics, and integrated SIL3 failsafe safety.
             </div>
           </div>
-        </div>
 
-        {/* =========================================================================
-            MAIN ARTICLE CONTENT
-            ========================================================================= */}
-        <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-slate-300 leading-relaxed text-base sm:text-lg">
-          
-          {/* Executive Overview Card */}
-          <div className="mb-12 p-6 sm:p-8 rounded-xl bg-gradient-to-br from-cyan-950/30 via-slate-900 to-slate-900/90 border border-cyan-500/30 shadow-lg">
-            <h2 className="text-xl font-bold text-white flex items-center gap-2 mb-3">
-              <Sparkles className="w-5 h-5 text-cyan-400" />
-              Executive Summary: The Cost of Doing Nothing
-            </h2>
-            <p className="text-slate-300 text-base leading-relaxed mb-4">
+          {/* Executive Summary Decision Box */}
+          <div className="mb-14 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#0C121C] to-[#121B2A] border-2 border-[#6DA7BF]/40 shadow-2xl relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-32 h-32 bg-[#6DA7BF]/10 rounded-full blur-2xl pointer-events-none" />
+
+            <div className="flex items-center gap-3 mb-4">
+              <Sparkles className="w-6 h-6 text-[#6DA7BF]" />
+              <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
+                Executive Summary: The Cost of Doing Nothing
+              </h2>
+            </div>
+
+            <p className="text-sm sm:text-base text-slate-200 font-normal leading-relaxed mb-4">
               Across British manufacturing facilities in automotive, food processing, chemicals, and pharmaceuticals, thousands of critical production lines still run on legacy controllers installed between 1995 and 2008. While these systems once proved indestructible, OEM end-of-life notices have transformed them into high-stakes operational risks.
             </p>
-            <p className="text-slate-300 text-base leading-relaxed">
-              When a legacy CPU, power supply, or analog card fails today, plants no longer face a quick maintenance fix. They face emergency eBay auctions, counterfeit electronic components, astronomical downtime costs (£10,000 to £85,000+ per hour), and insurers questioning OT safety compliance. Proactive PLC migration is no longer an optional capital project; it is an existential business continuity imperative.
+            <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed">
+              When a legacy CPU, power supply, or analog card fails today, plants no longer face a routine maintenance fix. They face emergency secondary broker auctions, counterfeit electronic components, astronomical downtime costs (£10,000 to £85,000+ per hour), and insurers questioning OT safety compliance. Proactive PLC migration is no longer an optional capital project; it is an existential business continuity imperative.
             </p>
           </div>
 
-          {/* Quick Navigation Anchor Box */}
-          <div className="mb-16 p-6 rounded-lg bg-slate-900/60 border border-slate-800">
-            <div className="text-sm font-semibold text-white uppercase tracking-wider mb-3 flex items-center gap-2">
-              <Workflow className="w-4 h-4 text-cyan-400" />
+          {/* Table of Contents Grid */}
+          <div className="mb-14 p-6 sm:p-7 rounded-2xl bg-[#0C121C]/80 border border-white/10">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#6DA7BF] mb-4 flex items-center gap-2">
+              <Workflow className="w-4 h-4 text-[#6DA7BF]" />
               Inside This Guide: 6 Strategic ROI Drivers
             </div>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-cyan-400 font-medium">
-              <li>
-                <a href="#benefit-1" className="hover:text-cyan-300 flex items-center gap-1.5">
-                  <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
-                  1. Eliminate Obsolescence & Grey-Market Parts
-                </a>
-              </li>
-              <li>
-                <a href="#benefit-2" className="hover:text-cyan-300 flex items-center gap-1.5">
-                  <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
-                  2. Mitigate Crippling Unplanned Downtime
-                </a>
-              </li>
-              <li>
-                <a href="#benefit-3" className="hover:text-cyan-300 flex items-center gap-1.5">
-                  <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
-                  3. OT Cybersecurity & NIS2 Regulation Compliance
-                </a>
-              </li>
-              <li>
-                <a href="#benefit-4" className="hover:text-cyan-300 flex items-center gap-1.5">
-                  <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
-                  4. Unlock IIoT, OEE & Cloud SCADA Telemetry
-                </a>
-              </li>
-              <li>
-                <a href="#benefit-5" className="hover:text-cyan-300 flex items-center gap-1.5">
-                  <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
-                  5. Boost Energy Efficiency & Motor Control
-                </a>
-              </li>
-              <li>
-                <a href="#benefit-6" className="hover:text-cyan-300 flex items-center gap-1.5">
-                  <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
-                  6. Overcome Retiring Engineering Skill Gaps
-                </a>
-              </li>
-            </ul>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+              <a href="#benefit-1" className="p-3 rounded-xl bg-white/[0.02] border border-white/5 hover:border-[#6DA7BF]/40 transition-colors flex items-center justify-between group">
+                <span className="text-slate-200 group-hover:text-[#6DA7BF] font-medium">1. Eliminate Obsolescence &amp; Grey-Market Scarcity</span>
+                <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-[#6DA7BF] transition-transform group-hover:translate-x-1" />
+              </a>
+              <a href="#benefit-2" className="p-3 rounded-xl bg-white/[0.02] border border-white/5 hover:border-[#6DA7BF]/40 transition-colors flex items-center justify-between group">
+                <span className="text-slate-200 group-hover:text-[#6DA7BF] font-medium">2. Mitigate Crippling Unplanned Downtime</span>
+                <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-[#6DA7BF] transition-transform group-hover:translate-x-1" />
+              </a>
+              <a href="#benefit-3" className="p-3 rounded-xl bg-white/[0.02] border border-white/5 hover:border-[#6DA7BF]/40 transition-colors flex items-center justify-between group">
+                <span className="text-slate-200 group-hover:text-[#6DA7BF] font-medium">3. OT Cybersecurity &amp; UK NIS Compliance</span>
+                <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-[#6DA7BF] transition-transform group-hover:translate-x-1" />
+              </a>
+              <a href="#benefit-4" className="p-3 rounded-xl bg-white/[0.02] border border-white/5 hover:border-[#6DA7BF]/40 transition-colors flex items-center justify-between group">
+                <span className="text-slate-200 group-hover:text-[#6DA7BF] font-medium">4. Unlock IIoT, OEE &amp; Cloud SCADA Telemetry</span>
+                <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-[#6DA7BF] transition-transform group-hover:translate-x-1" />
+              </a>
+              <a href="#benefit-5" className="p-3 rounded-xl bg-white/[0.02] border border-white/5 hover:border-[#6DA7BF]/40 transition-colors flex items-center justify-between group">
+                <span className="text-slate-200 group-hover:text-[#6DA7BF] font-medium">5. Boost Motor Efficiency &amp; Carbon Reduction</span>
+                <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-[#6DA7BF] transition-transform group-hover:translate-x-1" />
+              </a>
+              <a href="#benefit-6" className="p-3 rounded-xl bg-white/[0.02] border border-white/5 hover:border-[#6DA7BF]/40 transition-colors flex items-center justify-between group">
+                <span className="text-slate-200 group-hover:text-[#6DA7BF] font-medium">6. Overcome Retiring Engineering Skill Gaps</span>
+                <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-[#6DA7BF] transition-transform group-hover:translate-x-1" />
+              </a>
+            </div>
           </div>
 
           {/* -------------------------------------------------------------------
               BENEFIT 1
               ------------------------------------------------------------------- */}
-          <section id="benefit-1" className="mb-16 scroll-mt-24">
+          <section id="benefit-1" className="mb-14 scroll-mt-20">
             <div className="flex items-center gap-3 mb-4">
-              <span className="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center text-lg">
+              <span className="w-9 h-9 rounded-xl bg-[#6DA7BF]/15 border border-[#6DA7BF]/30 text-[#6DA7BF] font-bold flex items-center justify-center text-base">
                 1
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
-                Eliminate Obsolescence Risk & Grey-Market Component Scarcity
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                Eliminate Obsolescence Risk &amp; Grey-Market Component Scarcity
               </h2>
             </div>
 
-            <p className="mb-4">
-              The primary trigger for PLC migration in UK industrial plants is hardware obsolescence. Global automation vendors such as Siemens, Rockwell Automation (Allen-Bradley), Mitsubishi Electric, and Schneider Electric enforce disciplined product lifecycles. Once a platform enters "Discontinued" or "Silver Series" status, factory spare production ceases entirely.
+            <p className="text-slate-300 font-light leading-relaxed mb-6">
+              The primary catalyst for PLC migration across UK manufacturing is hardware obsolescence. Global automation vendors such as Siemens, Rockwell Automation (Allen-Bradley), Mitsubishi Electric, and Schneider Electric enforce disciplined product lifecycles. Once a platform enters &quot;Discontinued&quot; or &quot;Silver Series&quot; status, factory spare manufacturing ceases permanently.
             </p>
 
-            <div className="my-6 p-4 rounded-lg bg-amber-950/20 border-l-4 border-amber-500 text-slate-300 text-sm">
-              <strong className="text-amber-400 block mb-1">Critical Obsolescence Watchlist for UK Manufacturers:</strong>
-              <ul className="list-disc list-inside space-y-1 text-slate-300">
-                <li><strong>Rockwell Automation:</strong> SLC 500, PLC-5, MicroLogix 1000/1200/1500, PanelView Standard.</li>
-                <li><strong>Siemens:</strong> SIMATIC S5 (100U/115U/135U/155U), S7-200, early S7-300/400 revisions.</li>
-                <li><strong>Mitsubishi:</strong> MELSEC A-Series, FX1N, FX2N, AnS micro controllers.</li>
-                <li><strong>Schneider / Modicon:</strong> TSX Quantum, Premium, Micro 07 series.</li>
-                <li><strong>Omron:</strong> Sysmac C200H, C1000H, CQM1, CPM2A series.</li>
+            <div className="my-6 p-6 rounded-2xl bg-amber-500/[0.06] border border-amber-500/30 text-slate-300 text-sm">
+              <div className="flex items-center gap-2 text-amber-300 font-bold mb-3">
+                <AlertTriangle className="w-5 h-5 text-amber-400" />
+                Critical Obsolescence Watchlist for UK Industrial Facilities:
+              </div>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-slate-300 text-xs sm:text-sm">
+                <li className="p-2.5 rounded-lg bg-black/40 border border-white/5">
+                  <strong className="text-white block">Rockwell Automation:</strong> SLC 500, PLC-5, MicroLogix 1000/1200/1500, PanelView Standard.
+                </li>
+                <li className="p-2.5 rounded-lg bg-black/40 border border-white/5">
+                  <strong className="text-white block">Siemens:</strong> SIMATIC S5 (100U/115U/135U/155U), S7-200, early S7-300/400.
+                </li>
+                <li className="p-2.5 rounded-lg bg-black/40 border border-white/5">
+                  <strong className="text-white block">Mitsubishi Electric:</strong> MELSEC A-Series, FX1N, FX2N, AnS micro PLCs.
+                </li>
+                <li className="p-2.5 rounded-lg bg-black/40 border border-white/5">
+                  <strong className="text-white block">Schneider / Modicon:</strong> TSX Quantum, TSX Premium, Micro 07 series.
+                </li>
+                <li className="p-2.5 rounded-lg bg-black/40 border border-white/5 sm:col-span-2">
+                  <strong className="text-white block">Omron:</strong> Sysmac C200H, C1000H, CQM1, CPM2A series.
+                </li>
               </ul>
             </div>
 
-            <p className="mb-4">
-              Relying on legacy hardware forces engineering managers into a dangerous reliance on secondary brokers and refurbished online sellers. This creates three acute business liabilities:
+            <p className="text-slate-300 font-light leading-relaxed mb-4">
+              Relying on legacy hardware forces engineering managers into a dangerous dependence on secondary brokers and refurbished online sellers. This creates three acute business liabilities:
             </p>
 
-            <ul className="space-y-3 mb-6">
-              <li className="flex items-start gap-3">
-                <AlertTriangle className="w-5 h-5 text-amber-400 shrink-0 mt-1" />
-                <span><strong>Extortionate Component Markups:</strong> Obsolete analog cards and power supplies regularly sell for 500% to 1,200% over their original list price as global broker stocks dwindle.</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <AlertTriangle className="w-5 h-5 text-amber-400 shrink-0 mt-1" />
-                <span><strong>Counterfeit & Degraded Silicon:</strong> Used parts sourced from overseas dismantlers often contain aged electrolytic capacitors, heat-fatigued solder joints, or altered firmware with zero manufacturer warranty.</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <AlertTriangle className="w-5 h-5 text-amber-400 shrink-0 mt-1" />
-                <span><strong>Crippling Procurement Delays:</strong> When an unstocked legacy I/O module burns out, locating an identical spare can take 4 to 12 weeks, during which your line sits completely idle.</span>
-              </li>
-            </ul>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
+              <div className="p-5 rounded-xl bg-[#0C121C] border border-white/10 space-y-2">
+                <div className="text-rose-400 font-bold text-sm">Extreme Markups</div>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Obsolete analog cards and power supplies regularly command 500% to 1,200% over original catalog list prices as global stocks shrink.
+                </p>
+              </div>
+              <div className="p-5 rounded-xl bg-[#0C121C] border border-white/10 space-y-2">
+                <div className="text-rose-400 font-bold text-sm">Degraded Silicon</div>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Used cards sourced from overseas dismantlers carry aged electrolytic capacitors, thermal solder fatigue, and zero OEM warranty.
+                </p>
+              </div>
+              <div className="p-5 rounded-xl bg-[#0C121C] border border-white/10 space-y-2">
+                <div className="text-rose-400 font-bold text-sm">Procurement Delays</div>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  When an unstocked I/O card burns out, sourcing an identical replacement can take 4 to 12 weeks, during which your line sits completely halted.
+                </p>
+              </div>
+            </div>
 
-            <p>
-              By executing a planned modernization to modern platforms such as <Link href="/siemens-plc/" className="text-cyan-400 hover:underline">Siemens SIMATIC S7-1500</Link> or <Link href="/allen-bradley-plc/" className="text-cyan-400 hover:underline">Allen-Bradley ControlLogix 5580</Link>, your operations benefit from guaranteed 10 to 15-year active commercial availability, off-the-shelf distributor inventory, and direct factory technical warranties.
+            <p className="text-slate-300 font-light leading-relaxed">
+              By executing a planned modernization to active architectures like <Link href="/siemens-plc/" className="text-[#6DA7BF] hover:underline font-medium">Siemens SIMATIC S7-1500</Link> or <Link href="/allen-bradley-plc/" className="text-[#6DA7BF] hover:underline font-medium">Allen-Bradley ControlLogix 5580</Link>, your plant benefits from guaranteed 10 to 15-year active commercial support, off-the-shelf distributor availability, and full manufacturer warranty.
             </p>
           </section>
 
           {/* -------------------------------------------------------------------
               BENEFIT 2
               ------------------------------------------------------------------- */}
-          <section id="benefit-2" className="mb-16 scroll-mt-24">
+          <section id="benefit-2" className="mb-14 scroll-mt-20">
             <div className="flex items-center gap-3 mb-4">
-              <span className="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center text-lg">
+              <span className="w-9 h-9 rounded-xl bg-[#6DA7BF]/15 border border-[#6DA7BF]/30 text-[#6DA7BF] font-bold flex items-center justify-center text-base">
                 2
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
-                Mitigate Crippling Unplanned Downtime & Preserve Revenue
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                Mitigate Crippling Unplanned Downtime &amp; Preserve Revenue
               </h2>
             </div>
 
-            <p className="mb-4">
-              Unplanned downtime is the single largest destroyers of manufacturing gross margin. In UK food and beverage plants, bottling lines, tier-1 automotive sub-assembly plants, and continuous chemical batch reactors, an unexpected line stoppage triggers immediate cascading costs:
+            <p className="text-slate-300 font-light leading-relaxed mb-6">
+              Unplanned downtime is the single greatest destroyer of manufacturing gross margin. In UK food and beverage processing, high-speed packaging, tier-1 automotive manufacturing, and continuous chemical batch operations, an unscheduled stoppage causes immediate financial losses:
             </p>
 
-            {/* Financial Downtime Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
-              <div className="p-4 rounded-lg bg-slate-900 border border-slate-800 text-center">
-                <div className="text-slate-400 text-xs font-mono uppercase mb-1">Food & Beverage</div>
-                <div className="text-2xl font-black text-rose-400 mb-1">£8k to £25k</div>
-                <div className="text-xs text-slate-400">Average cost per hour (spoilage and cleanout)</div>
+            {/* Downtime Cards Grid */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+              <div className="p-5 rounded-xl bg-[#0C121C] border border-rose-500/30 text-center">
+                <div className="text-slate-400 text-xs font-mono uppercase mb-1">Food &amp; Beverage</div>
+                <div className="text-2xl sm:text-3xl font-black text-rose-400 mb-1">£8k to £25k</div>
+                <div className="text-xs text-slate-400 font-light">Per hour (product spoilage &amp; CIP purge)</div>
               </div>
-              <div className="p-4 rounded-lg bg-slate-900 border border-slate-800 text-center">
+              <div className="p-5 rounded-xl bg-[#0C121C] border border-rose-500/30 text-center">
                 <div className="text-slate-400 text-xs font-mono uppercase mb-1">Automotive Tier-1</div>
-                <div className="text-2xl font-black text-rose-400 mb-1">£35k to £95k</div>
-                <div className="text-xs text-slate-400">Average cost per hour (OEM stoppage penalties)</div>
+                <div className="text-2xl sm:text-3xl font-black text-rose-400 mb-1">£35k to £95k</div>
+                <div className="text-xs text-slate-400 font-light">Per hour (OEM stoppage penalties)</div>
               </div>
-              <div className="p-4 rounded-lg bg-slate-900 border border-slate-800 text-center">
-                <div className="text-slate-400 text-xs font-mono uppercase mb-1">Chemicals & Polymers</div>
-                <div className="text-2xl font-black text-rose-400 mb-1">£20k to £60k</div>
-                <div className="text-xs text-slate-400">Average cost per hour (batch loss and re-purge)</div>
+              <div className="p-5 rounded-xl bg-[#0C121C] border border-rose-500/30 text-center">
+                <div className="text-slate-400 text-xs font-mono uppercase mb-1">Chemicals &amp; Plastics</div>
+                <div className="text-2xl sm:text-3xl font-black text-rose-400 mb-1">£20k to £60k</div>
+                <div className="text-xs text-slate-400 font-light">Per hour (cured polymer waste &amp; cleanout)</div>
               </div>
             </div>
 
-            <p className="mb-4">
-              When a legacy system crashes, diagnosis is notoriously sluggish. Engineers must search for retired laptops running Windows 98 or XP, connect through fragile RS-232 serial adapters, and navigate archaic ladder logic without diagnostic cross-referencing.
+            <p className="text-slate-300 font-light leading-relaxed mb-4">
+              When a legacy controller crashes, fault-finding is notoriously sluggish. Engineers must search for vintage laptops running Windows 98 or XP, connect through fragile RS-232 serial adapters, and navigate archaic ladder logic without descriptive rung comments.
             </p>
-
-            <p>
-              In contrast, modern automation systems incorporate onboard web servers, detailed diagnostic buffers, and millisecond-accurate timestamping. When a field transducer faults or an MCC contactor trips, modern controllers instantly report the exact channel, device name, and failure mode directly to the HMI or remote engineering smartphone, turning hours of forensic hunting into a 5-minute component swap.
+            <p className="text-slate-300 font-light leading-relaxed">
+              In contrast, modern automation systems incorporate onboard web servers, granular diagnostic buffers, and millisecond-accurate timestamping. When a field sensor faults or an MCC contactor trips, modern controllers instantly report the exact channel, device tag, and failure condition directly to the HMI or remote engineering smartphone, turning hours of forensic searching into a 5-minute component swap.
             </p>
           </section>
 
           {/* -------------------------------------------------------------------
               BENEFIT 3
               ------------------------------------------------------------------- */}
-          <section id="benefit-3" className="mb-16 scroll-mt-24">
+          <section id="benefit-3" className="mb-14 scroll-mt-20">
             <div className="flex items-center gap-3 mb-4">
-              <span className="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center text-lg">
+              <span className="w-9 h-9 rounded-xl bg-[#6DA7BF]/15 border border-[#6DA7BF]/30 text-[#6DA7BF] font-bold flex items-center justify-center text-base">
                 3
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
-                Hardened OT Cybersecurity & Compliance with UK NIS Regulations
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                Hardened OT Cybersecurity &amp; Compliance with UK NIS Regulations
               </h2>
             </div>
 
-            <p className="mb-4">
-              When legacy PLCs were engineered in the 1990s, factory floors were completely air-gapped from corporate IT networks and the public internet. Today, operational technology (OT) is interconnected with manufacturing execution systems (MES), enterprise resource planning (ERP), and remote vendor support tunnels.
+            <p className="text-slate-300 font-light leading-relaxed mb-6">
+              When legacy PLCs were engineered in the 1990s, plant floors were completely isolated from corporate IT networks and the internet. Today, operational technology (OT) is interconnected with manufacturing execution systems (MES), ERP databases, and remote vendor diagnostics.
             </p>
 
-            <div className="p-6 rounded-xl bg-slate-900 border border-slate-800 mb-6">
-              <h3 className="text-lg font-bold text-white flex items-center gap-2 mb-3">
-                <Lock className="w-5 h-5 text-cyan-400" />
-                The Dangerous Vulnerabilities of Legacy Controllers
-              </h3>
-              <p className="text-slate-300 text-sm leading-relaxed mb-4">
-                Controllers like Rockwell SLC 500 or Siemens S5 lack fundamental security foundations. Any device on the local network can overwrite registers, force I/O bits, extract proprietary recipe logic, or upload malicious bytecode without any password authentication or cryptographic validation.
+            <div className="p-6 sm:p-7 rounded-2xl bg-[#0C121C] border border-white/10 mb-6">
+              <div className="flex items-center gap-2.5 text-white font-bold text-base sm:text-lg mb-3">
+                <Lock className="w-5 h-5 text-[#6DA7BF]" />
+                The Severe Vulnerabilities of Vintage Control Racks
+              </div>
+              <p className="text-slate-300 text-sm font-light leading-relaxed mb-5">
+                Controllers like Rockwell SLC 500 or Siemens S5 lack fundamental security controls. Any device on the factory network can overwrite registers, force I/O bits, copy proprietary recipe logic, or upload corrupt bytecode without password authentication or cryptographic verification.
               </p>
+              
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-mono">
-                <div className="p-3 rounded bg-slate-950 border border-red-500/20 text-red-300">
-                  <span className="font-bold block mb-1 text-red-400">Legacy Architecture Risks:</span>
-                  • Clear-text communication protocols<br />
-                  • Zero role-based access control (RBAC)<br />
-                  • Vulnerable to Man-in-the-Middle (MitM)<br />
-                  • Hardcoded default engineering passwords<br />
-                  • Unsigned firmware update mechanisms
+                <div className="p-4 rounded-xl bg-rose-500/[0.05] border border-rose-500/20 text-rose-300 space-y-1">
+                  <span className="font-bold text-rose-400 block mb-1">Legacy Architecture Vulnerabilities:</span>
+                  <div>• Clear-text communication protocols</div>
+                  <div>• Zero role-based access control (RBAC)</div>
+                  <div>• Vulnerable to Man-in-the-Middle (MitM)</div>
+                  <div>• Hardcoded default engineering passwords</div>
+                  <div>• Unsigned firmware update mechanisms</div>
                 </div>
-                <div className="p-3 rounded bg-slate-950 border border-emerald-500/20 text-emerald-300">
-                  <span className="font-bold block mb-1 text-emerald-400">Modern Architecture Defences:</span>
-                  • IEC 62443 certified controller security<br />
-                  • TLS-encrypted communications (OPC UA / CIP Security)<br />
-                  • Hardware-level secure boot & crypto chips<br />
-                  • Granular user privileges and audit logs<br />
-                  • Compliance with UK NIS Regulations & Cyber Essentials
+                <div className="p-4 rounded-xl bg-emerald-500/[0.05] border border-emerald-500/20 text-emerald-300 space-y-1">
+                  <span className="font-bold text-emerald-400 block mb-1">Modern Architecture Defences:</span>
+                  <div>• IEC 62443 certified controller security</div>
+                  <div>• TLS-encrypted communications (OPC UA / CIP Security)</div>
+                  <div>• Hardware secure boot &amp; crypto chips</div>
+                  <div>• Granular user privileges and audit logs</div>
+                  <div>• Compliance with UK NIS Regulations</div>
                 </div>
               </div>
             </div>
 
-            <p>
-              Major UK industrial insurance underwriters increasingly inspect factory OT environments prior to renewing business interruption policies. Migrating to modern secure controllers ensures your facility satisfies strict cyber insurance mandates and eliminates the threat of lateral ransomware infection spreading into production equipment.
+            <p className="text-slate-300 font-light leading-relaxed">
+              Major UK industrial insurance underwriters increasingly audit factory OT environments before renewing business interruption coverage. Migrating to modern secure controllers guarantees compliance with cybersecurity mandates and prevents ransomware from spreading across production equipment.
             </p>
           </section>
 
           {/* -------------------------------------------------------------------
               BENEFIT 4
               ------------------------------------------------------------------- */}
-          <section id="benefit-4" className="mb-16 scroll-mt-24">
+          <section id="benefit-4" className="mb-14 scroll-mt-20">
             <div className="flex items-center gap-3 mb-4">
-              <span className="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center text-lg">
+              <span className="w-9 h-9 rounded-xl bg-[#6DA7BF]/15 border border-[#6DA7BF]/30 text-[#6DA7BF] font-bold flex items-center justify-center text-base">
                 4
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
-                Unlock IIoT, Real-Time OEE Metrics & Seamless SCADA Integration
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                Unlock IIoT, Real-Time OEE Metrics &amp; Seamless SCADA Integration
               </h2>
             </div>
 
-            <p className="mb-4">
-              Data is the lifeblood of modern production optimization. Continuous improvement directors rely on overall equipment effectiveness (OEE) tracking, predictive maintenance vibration analysis, and energy monitoring to maintain global competitiveness.
+            <p className="text-slate-300 font-light leading-relaxed mb-6">
+              Data is the cornerstone of modern industrial optimization. Continuous improvement managers depend on Overall Equipment Effectiveness (OEE) tracking, predictive vibration analysis, and energy monitoring to stay competitive.
             </p>
 
-            <p className="mb-4">
-              Legacy controllers lock this data in proprietary, isolated islands. Protocols such as Allen-Bradley Data Highway Plus (DH+), Remote I/O (RIO), Siemens PROFIBUS DP, or Modbus RTU communicate at agonizingly slow serial baud rates and cannot publish data directly to IP-based management dashboards without cumbersome protocol convertors.
+            <p className="text-slate-300 font-light leading-relaxed mb-6">
+              Legacy controllers isolate this data in proprietary silos. Protocols such as Allen-Bradley Data Highway Plus (DH+), Remote I/O (RIO), Siemens PROFIBUS DP, or Modbus RTU communicate at slow serial speeds and cannot publish data directly to IP-based plant dashboards without clunky hardware protocol gateways.
             </p>
 
-            <div className="my-6 p-6 rounded-xl bg-slate-900 border border-cyan-500/20 flex flex-col sm:flex-row items-center gap-6">
-              <div className="shrink-0 p-4 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
-                <BarChart3 className="w-12 h-12" />
+            <div className="my-6 p-6 sm:p-7 rounded-2xl bg-[#0C121C] border border-[#6DA7BF]/30 flex flex-col sm:flex-row items-center gap-6">
+              <div className="shrink-0 p-4 rounded-2xl bg-[#6DA7BF]/15 border border-[#6DA7BF]/30 text-[#6DA7BF]">
+                <BarChart3 className="w-10 h-10" />
               </div>
               <div>
-                <h3 className="text-lg font-bold text-white mb-2">Modern Fieldbus & Cloud Edge Connectivity</h3>
-                <p className="text-sm text-slate-300 leading-relaxed">
-                  Modern PLC processors feature native multi-port gigabit Ethernet, supporting <strong>PROFINET</strong>, <strong>EtherNet/IP</strong>, <strong>Modbus TCP</strong>, <strong>OPC UA</strong>, and lightweight <strong>MQTT</strong>. Controllers can publish live cycle times, reject rates, motor torque signatures, and temperature profiles directly to SQL historians, Ignition SCADA, or AWS/Azure IoT hubs without secondary middleware.
+                <h3 className="text-base sm:text-lg font-bold text-white mb-2">Modern Fieldbus &amp; Cloud Edge Connectivity</h3>
+                <p className="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
+                  Modern PLC processors include native multi-port gigabit Ethernet, supporting <strong>PROFINET</strong>, <strong>EtherNet/IP</strong>, <strong>Modbus TCP</strong>, <strong>OPC UA</strong>, and lightweight <strong>MQTT</strong>. Controllers publish live cycle times, reject counts, motor torque profiles, and thermal metrics directly to SQL historians, Ignition SCADA, or cloud IoT dashboards without third-party converters.
                 </p>
               </div>
             </div>
 
-            <p>
-              Discover how MASK Control Systems integrates real-time telemetry into modern architectures via our dedicated <Link href="/systems-integration/" className="text-cyan-400 hover:underline">Systems Integration Services</Link> and secure <Link href="/remote-monitoring/" className="text-cyan-400 hover:underline">Remote Monitoring Solutions</Link>.
+            <p className="text-slate-300 font-light leading-relaxed">
+              Explore how MASK Control Systems integrates live telemetry into modern systems via our specialized <Link href="/systems-integration/" className="text-[#6DA7BF] hover:underline font-medium">Systems Integration Services</Link> and secure <Link href="/remote-monitoring/" className="text-[#6DA7BF] hover:underline font-medium">Remote Monitoring Solutions</Link>.
             </p>
           </section>
 
           {/* -------------------------------------------------------------------
               BENEFIT 5
               ------------------------------------------------------------------- */}
-          <section id="benefit-5" className="mb-16 scroll-mt-24">
+          <section id="benefit-5" className="mb-14 scroll-mt-20">
             <div className="flex items-center gap-3 mb-4">
-              <span className="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center text-lg">
+              <span className="w-9 h-9 rounded-xl bg-[#6DA7BF]/15 border border-[#6DA7BF]/30 text-[#6DA7BF] font-bold flex items-center justify-center text-base">
                 5
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
-                Boost Energy Efficiency & Reduce Industrial Carbon Footprint
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                Boost Motor Efficiency &amp; Reduce Industrial Carbon Footprint
               </h2>
             </div>
 
-            <p className="mb-4">
-              With UK industrial electricity tariffs remaining high, energy consumption represents one of the largest controllable operational expenditures. Vintage control panels frequently operate motors via direct-on-line (DOL) contactors or antiquated star-delta starters that draw massive inrush currents and run fixed-speed pumps and fans continuously at 100% capacity.
-            </p>
-
-            <p className="mb-4">
-              Modern PLC migration allows plants to seamlessly integrate networked <strong>Variable Frequency Drives (VFDs)</strong> and smart electronic overload relays across Ethernet networks. Benefits include:
+            <p className="text-slate-300 font-light leading-relaxed mb-6">
+              With UK industrial electricity tariffs remaining high, energy consumption represents one of the largest controllable operating expenses. Vintage control cabinets frequently run motors via direct-on-line (DOL) contactors or antiquated star-delta starters that draw heavy inrush currents and run fans and pumps at constant 100% speed.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-              <div className="p-4 rounded-lg bg-slate-900 border border-slate-800">
-                <div className="flex items-center gap-2 font-bold text-emerald-400 mb-2">
-                  <Zap className="w-4 h-4" />
+              <div className="p-5 rounded-xl bg-[#0C121C] border border-white/10 space-y-2">
+                <div className="flex items-center gap-2 font-bold text-emerald-400 text-sm">
+                  <Zap className="w-4 h-4 text-emerald-400" />
                   Dynamic Demand Profiling
                 </div>
-                <p className="text-xs text-slate-300 leading-relaxed">
-                  Controllers automatically throttle motor speeds to match instantaneous process demand (e.g. slowing air handling units or slurry pumps during dwell periods), reducing motor electrical draw by 20% to 45% under Affinity Law dynamics.
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Modern PLCs coordinate networked Variable Speed Drives (VFDs) to match exact real-time process demand, slashing motor electricity consumption by 20% to 45% under Affinity Law physics.
                 </p>
               </div>
-              <div className="p-4 rounded-lg bg-slate-900 border border-slate-800">
-                <div className="flex items-center gap-2 font-bold text-emerald-400 mb-2">
-                  <FileCheck2 className="w-4 h-4" />
-                  SECR & Carbon Reporting
+              <div className="p-5 rounded-xl bg-[#0C121C] border border-white/10 space-y-2">
+                <div className="flex items-center gap-2 font-bold text-emerald-400 text-sm">
+                  <FileCheck2 className="w-4 h-4 text-emerald-400" />
+                  SECR &amp; Carbon Accounting
                 </div>
-                <p className="text-xs text-slate-300 leading-relaxed">
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
                   Integrated smart energy transducers feed real-time kWh metrics per manufactured batch directly into plant management reporting, satisfying UK Streamlined Energy and Carbon Reporting (SECR) legal mandates.
                 </p>
               </div>
             </div>
 
-            <p>
-              To ensure electromagnetic compatibility and prevent high-frequency inverter noise from disrupting sensitive signals during VFD integration, read our engineering guide on <Link href="/blog/vfd-emc-noise-mitigation-grounding-shielding-guide/" className="text-cyan-400 hover:underline">VFD EMC Noise Mitigation & Shielding</Link>.
+            <p className="text-slate-300 font-light leading-relaxed">
+              To guarantee electromagnetic compatibility and protect digital instrumentation from high-frequency noise during drive upgrades, consult our engineering guide on <Link href="/blog/vfd-emc-noise-mitigation-grounding-shielding-guide/" className="text-[#6DA7BF] hover:underline font-medium">VFD EMC Noise Mitigation &amp; Shielding</Link>.
             </p>
           </section>
 
           {/* -------------------------------------------------------------------
               BENEFIT 6
               ------------------------------------------------------------------- */}
-          <section id="benefit-6" className="mb-16 scroll-mt-24">
+          <section id="benefit-6" className="mb-14 scroll-mt-20">
             <div className="flex items-center gap-3 mb-4">
-              <span className="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center text-lg">
+              <span className="w-9 h-9 rounded-xl bg-[#6DA7BF]/15 border border-[#6DA7BF]/30 text-[#6DA7BF] font-bold flex items-center justify-center text-base">
                 6
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
-                Overcome the Retiring Engineering Skills Deficit
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                Overcome Retiring Engineering Skill Gaps &amp; Tooling Friction
               </h2>
             </div>
 
-            <p className="mb-4">
-              The UK manufacturing sector faces a documented demographic crisis. The generation of controls engineers and electrical technicians who mastered DOS-based programming, hand-soldered serial dongles, and obsolete instruction sets (such as STEP 5 Statement List or RSLogix 500 memory addressing) are rapidly retiring.
+            <p className="text-slate-300 font-light leading-relaxed mb-6">
+              The UK manufacturing sector faces a well-documented engineering demographic shortage. The generation of controls engineers and electrical technicians who mastered DOS-based programming, custom serial pinouts, and obsolete instruction sets (such as STEP 5 Statement List or RSLogix 500 memory addressing) are rapidly retiring.
             </p>
 
-            <p className="mb-4">
-              Recruiting younger graduate engineers or apprentices to maintain obsolete control software is nearly impossible. Modern automation talent is trained on standard IEC 61131-3 languages (Structured Text, Function Block Diagram, Sequential Function Chart) and modern integrated development environments (IDEs) like:
-            </p>
-
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
-              <div className="p-4 rounded-lg bg-slate-900 border border-slate-800 text-center">
-                <div className="font-bold text-white mb-1">Siemens TIA Portal</div>
-                <div className="text-xs text-slate-400">Integrated safety, drives, visualization, and cloud telemetry</div>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+              <div className="p-4 rounded-xl bg-[#0C121C] border border-white/10 text-center">
+                <div className="font-bold text-white text-sm mb-1">Siemens TIA Portal</div>
+                <div className="text-xs text-slate-400 font-light">Unified programming for safety, drives, and cloud telemetry</div>
               </div>
-              <div className="p-4 rounded-lg bg-slate-900 border border-slate-800 text-center">
-                <div className="font-bold text-white mb-1">Rockwell Studio 5000</div>
-                <div className="text-xs text-slate-400">Modern tag-based architecture with CIP safety and motion</div>
+              <div className="p-4 rounded-xl bg-[#0C121C] border border-white/10 text-center">
+                <div className="font-bold text-white text-sm mb-1">Rockwell Studio 5000</div>
+                <div className="text-xs text-slate-400 font-light">Tag-based architecture with CIP safety and integrated motion</div>
               </div>
-              <div className="p-4 rounded-lg bg-slate-900 border border-slate-800 text-center">
-                <div className="font-bold text-white mb-1">Schneider EcoStruxure</div>
-                <div className="text-xs text-slate-400">Object-oriented machine programming and cyber resilience</div>
+              <div className="p-4 rounded-xl bg-[#0C121C] border border-white/10 text-center">
+                <div className="font-bold text-white text-sm mb-1">Schneider EcoStruxure</div>
+                <div className="text-xs text-slate-400 font-light">Object-oriented modular logic with cyber-resilient firmware</div>
               </div>
             </div>
 
-            <p>
-              By modernizing to modern PLC platforms, your facility broadens its support talent pool exponentially. Any competent controls engineer or certified systems integrator can rapidly connect via modern laptops, diagnose faults, adjust parameters, or provide secure remote VPN assistance within minutes.
+            <p className="text-slate-300 font-light leading-relaxed">
+              Modernizing to standard IEC 61131-3 platforms expands your engineering support talent pool exponentially. Any competent modern controls engineer or certified systems integrator can connect via standard laptops, run diagnostics, adjust code, or deliver secure remote VPN assistance within minutes.
             </p>
           </section>
 
           {/* -------------------------------------------------------------------
-              TOTAL COST OF OWNERSHIP (TCO) COMPARISON TABLE
+              TCO COMPARISON TABLE
               ------------------------------------------------------------------- */}
-          <section className="mb-16 scroll-mt-24">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4 flex items-center gap-2">
-              <Calculator className="w-6 h-6 text-cyan-400" />
+          <section className="mb-14 scroll-mt-20">
+            <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight mb-4 flex items-center gap-3">
+              <Calculator className="w-6 h-6 text-[#6DA7BF]" />
               Total Cost of Ownership (TCO): Retaining Legacy vs Modern Migration
             </h2>
-            <p className="text-slate-300 mb-6">
-              Evaluating a PLC modernization project requires looking beyond the initial capital expenditure (CapEx) to examine the cumulative operating expenditures (OpEx) and catastrophic downtime risks over a 5-year operating window:
+            <p className="text-slate-300 font-light leading-relaxed mb-6">
+              Evaluating an automation upgrade requires looking beyond initial capital expenditure (CapEx) to consider cumulative operating expenditures (OpEx) and catastrophic downtime risks over a 5-year operating window:
             </p>
 
-            <div className="overflow-x-auto rounded-xl border border-slate-800 shadow-xl mb-6">
-              <table className="w-full text-left text-sm border-collapse bg-slate-900/60">
+            <div className="overflow-x-auto rounded-2xl border border-white/10 shadow-2xl mb-4 bg-[#0C121C]">
+              <table className="w-full text-left text-xs sm:text-sm border-collapse">
                 <thead>
-                  <tr className="border-b border-slate-700 bg-slate-800/80 text-xs font-mono uppercase tracking-wider text-slate-200">
-                    <th className="p-4">Operational Category</th>
-                    <th className="p-4 text-rose-300">Retaining Legacy PLC System</th>
-                    <th className="p-4 text-emerald-300">Modernized MASK PLC Architecture</th>
+                  <tr className="border-b border-white/10 bg-white/[0.03] text-xs font-mono uppercase tracking-wider text-slate-200">
+                    <th className="p-4 sm:p-5">Operational Category</th>
+                    <th className="p-4 sm:p-5 text-rose-300">Retaining Legacy PLC System</th>
+                    <th className="p-4 sm:p-5 text-emerald-300">Modernized MASK Architecture</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-slate-800 text-slate-300">
+                <tbody className="divide-y divide-white/5 text-slate-300 font-light">
                   <tr>
-                    <td className="p-4 font-semibold text-white">Spare Parts Sourcing</td>
-                    <td className="p-4 text-rose-300">Unregulated grey brokers, 500% to 1000% markups, 4 to 12 week lead times</td>
-                    <td className="p-4 text-emerald-300">Off-the-shelf authorized UK stock, next-day delivery, standard list pricing</td>
+                    <td className="p-4 sm:p-5 font-semibold text-white">Spare Parts Sourcing</td>
+                    <td className="p-4 sm:p-5 text-rose-300">Unregulated brokers, 500% to 1000% markups, 4 to 12 week lead times</td>
+                    <td className="p-4 sm:p-5 text-emerald-300">Off-the-shelf UK stock, next-day delivery, standard list pricing</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-semibold text-white">Cybersecurity & Compliance</td>
-                    <td className="p-4 text-rose-300">Unencrypted plaintext, no access logs, high insurance audit non-compliance risk</td>
-                    <td className="p-4 text-emerald-300">Hardware secure-boot, encrypted TLS / CIP Security, IEC 62443 aligned</td>
+                    <td className="p-4 sm:p-5 font-semibold text-white">Cybersecurity &amp; Compliance</td>
+                    <td className="p-4 sm:p-5 text-rose-300">Unencrypted plaintext, no access logs, high insurance audit non-compliance risk</td>
+                    <td className="p-4 sm:p-5 text-emerald-300">Hardware secure-boot, encrypted TLS / CIP Security, IEC 62443 aligned</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-semibold text-white">Mean Time to Repair (MTTR)</td>
-                    <td className="p-4 text-rose-300">4 to 16 hours (manual multimeter tracing, missing ladder comments)</td>
-                    <td className="p-4 text-emerald-300">15 to 30 minutes (plain-text HMI alarms, web server diagnostics)</td>
+                    <td className="p-4 sm:p-5 font-semibold text-white">Mean Time to Repair (MTTR)</td>
+                    <td className="p-4 sm:p-5 text-rose-300">4 to 16 hours (manual multimeter tracing, missing ladder comments)</td>
+                    <td className="p-4 sm:p-5 text-emerald-300">15 to 30 minutes (plain-text HMI alarms, web server diagnostics)</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-semibold text-white">Engineering Support Access</td>
-                    <td className="p-4 text-rose-300">Shrinking pool of semi-retired contractors charging premium emergency callout rates</td>
-                    <td className="p-4 text-emerald-300">Vast national pool of qualified engineers, full unencrypted open code ownership</td>
+                    <td className="p-4 sm:p-5 font-semibold text-white">Engineering Support Access</td>
+                    <td className="p-4 sm:p-5 text-rose-300">Shrinking pool of semi-retired contractors charging premium emergency callout rates</td>
+                    <td className="p-4 sm:p-5 text-emerald-300">Vast national pool of qualified engineers, full unencrypted open code ownership</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-semibold text-white">Factory Data & Analytics</td>
-                    <td className="p-4 text-rose-300">Isolated serial silos, manual paper clipboards, no live OEE metrics</td>
-                    <td className="p-4 text-emerald-300">Native OPC UA / MQTT, automated real-time cloud SCADA & ERP reporting</td>
+                    <td className="p-4 sm:p-5 font-semibold text-white">Factory Data &amp; Analytics</td>
+                    <td className="p-4 sm:p-5 text-rose-300">Isolated serial silos, manual paper clipboards, no live OEE metrics</td>
+                    <td className="p-4 sm:p-5 text-emerald-300">Native OPC UA / MQTT, automated real-time cloud SCADA &amp; ERP reporting</td>
                   </tr>
                   <tr>
-                    <td className="p-4 font-semibold text-white">Safety System Integration</td>
-                    <td className="p-4 text-rose-300">Complex discrete safety relays requiring extensive interlock rewiring</td>
-                    <td className="p-4 text-emerald-300">Integrated Fail-Safe Safety PLC (SIL3 / PLe) over yellow safety fieldbus</td>
+                    <td className="p-4 sm:p-5 font-semibold text-white">Safety System Integration</td>
+                    <td className="p-4 sm:p-5 text-rose-300">Complex discrete safety relays requiring extensive interlock rewiring</td>
+                    <td className="p-4 sm:p-5 text-emerald-300">Integrated Fail-Safe Safety PLC (SIL3 / PLe) over safety fieldbus</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
-            <p className="text-sm text-slate-400 italic">
+            <p className="text-xs text-slate-400 font-light italic">
               Table 1: 5-year Total Cost of Ownership comparison between obsolete legacy controllers and modern industrial automation infrastructure.
             </p>
           </section>
@@ -680,136 +680,128 @@ export default function LegacyPlcMigrationBenefitsPage() {
           {/* -------------------------------------------------------------------
               ZERO-DOWNTIME MIGRATION METHODOLOGY
               ------------------------------------------------------------------- */}
-          <section className="mb-16 scroll-mt-24">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4 flex items-center gap-2">
-              <RefreshCw className="w-6 h-6 text-cyan-400" />
+          <section className="mb-14 scroll-mt-20">
+            <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight mb-4 flex items-center gap-3">
+              <RefreshCw className="w-6 h-6 text-[#6DA7BF]" />
               How MASK Control Systems Executes Zero-Downtime Cutover
             </h2>
-            <p className="mb-4">
-              The primary fear voiced by plant directors is not the cost of hardware, but the fear of prolonged production stoppage during site cutover. At MASK Control Systems Ltd, our phased migration methodology guarantees seamless transition:
+            <p className="text-slate-300 font-light leading-relaxed mb-6">
+              The primary concern voiced by plant directors is the fear of prolonged production stoppage during site cutover. At MASK Control Systems Ltd, our phased migration methodology guarantees seamless execution:
             </p>
 
-            <div className="space-y-4 my-6">
-              <div className="p-5 rounded-lg bg-slate-900 border border-slate-800 flex items-start gap-4">
-                <div className="w-8 h-8 rounded-full bg-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center shrink-0 mt-0.5">
-                  1
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+              <div className="p-5 rounded-2xl bg-[#0C121C] border border-white/10 space-y-2">
+                <div className="flex items-center gap-2 font-bold text-white text-sm">
+                  <span className="w-6 h-6 rounded-full bg-[#6DA7BF]/20 text-[#6DA7BF] flex items-center justify-center text-xs">1</span>
+                  Code Audit &amp; Logic Translation
                 </div>
-                <div>
-                  <h3 className="text-base font-bold text-white mb-1">Pre-Cutover Code Conversion & Logic Audit</h3>
-                  <p className="text-sm text-slate-300">
-                    We extract your existing program, resolve obsolete timer formats and indirect memory registers, and convert the architecture into clean, modular IEC 61131-3 logic with full tag documentation.
-                  </p>
-                </div>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  We extract your existing program, resolve obsolete timer formats and indirect memory registers, and convert the logic into clean, modular IEC 61131-3 code with full tag documentation.
+                </p>
               </div>
 
-              <div className="p-5 rounded-lg bg-slate-900 border border-slate-800 flex items-start gap-4">
-                <div className="w-8 h-8 rounded-full bg-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center shrink-0 mt-0.5">
-                  2
+              <div className="p-5 rounded-2xl bg-[#0C121C] border border-white/10 space-y-2">
+                <div className="flex items-center gap-2 font-bold text-white text-sm">
+                  <span className="w-6 h-6 rounded-full bg-[#6DA7BF]/20 text-[#6DA7BF] flex items-center justify-center text-xs">2</span>
+                  Digital Twin Simulation &amp; FAT
                 </div>
-                <div>
-                  <h3 className="text-base font-bold text-white mb-1">Digital Twin Simulation & Factory Acceptance Testing (FAT)</h3>
-                  <p className="text-sm text-slate-300">
-                    Before setting foot in your factory, the complete new hardware rack is built and tested at our UK facility. We simulate full plant I/O sequences, emergency stops, recipe management, and SCADA tags, achieving 100% logic verification prior to dispatch.
-                  </p>
-                </div>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Before visiting your plant, the complete hardware rack is tested at our UK workshop against simulated I/O, emergency stops, and SCADA communication, achieving 100% logic verification prior to dispatch.
+                </p>
               </div>
 
-              <div className="p-5 rounded-lg bg-slate-900 border border-slate-800 flex items-start gap-4">
-                <div className="w-8 h-8 rounded-full bg-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center shrink-0 mt-0.5">
-                  3
+              <div className="p-5 rounded-2xl bg-[#0C121C] border border-white/10 space-y-2">
+                <div className="flex items-center gap-2 font-bold text-white text-sm">
+                  <span className="w-6 h-6 rounded-full bg-[#6DA7BF]/20 text-[#6DA7BF] flex items-center justify-center text-xs">3</span>
+                  Swing-Arm Wiring Harness Adapters
                 </div>
-                <div>
-                  <h3 className="text-base font-bold text-white mb-1">Swing-Arm & Enclosure Adapter Engineering</h3>
-                  <p className="text-sm text-slate-300">
-                    Where existing field wiring is intact, we design pre-wired wiring harness adapters or custom 3D CAD backplates that drop directly into the footprint of your old SLC 500 or S5 rack, avoiding days of field termination tracing.
-                  </p>
-                </div>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Where existing field wiring is intact, we design pre-wired harness adapters or custom 3D CAD backplates that drop directly into the footprint of your old rack, avoiding days of field termination tracing.
+                </p>
               </div>
 
-              <div className="p-5 rounded-lg bg-slate-900 border border-slate-800 flex items-start gap-4">
-                <div className="w-8 h-8 rounded-full bg-cyan-500/20 text-cyan-400 font-bold flex items-center justify-center shrink-0 mt-0.5">
-                  4
+              <div className="p-5 rounded-2xl bg-[#0C121C] border border-white/10 space-y-2">
+                <div className="flex items-center gap-2 font-bold text-white text-sm">
+                  <span className="w-6 h-6 rounded-full bg-[#6DA7BF]/20 text-[#6DA7BF] flex items-center justify-center text-xs">4</span>
+                  Weekend Shutdown Commissioning
                 </div>
-                <div>
-                  <h3 className="text-base font-bold text-white mb-1">Weekend Shutdown Cutover & Standby Commissioning</h3>
-                  <p className="text-sm text-slate-300">
-                    Physical changeover occurs during scheduled 24 to 48-hour weekend windows. Our senior automation engineers remain on site for first-production shift support, ensuring your plant restarts smoothly on Monday morning.
-                  </p>
-                </div>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Physical cutover is scheduled during standard 24 to 48-hour weekend windows. Our senior automation engineers remain on site for first-production shift support, ensuring smooth Monday startup.
+                </p>
               </div>
             </div>
 
-            <p>
-              For an in-depth technical walkthrough on step-by-step conversion techniques for SLC 500 and Siemens S5, explore our companion technical guide: <Link href="/blog/legacy-plc-migration-strategy-guide/" className="text-cyan-400 hover:underline">Legacy PLC Migration Strategy & Implementation</Link>.
+            <p className="text-slate-300 font-light leading-relaxed">
+              For an in-depth technical walkthrough on step-by-step conversion techniques for SLC 500 and Siemens S5, explore our companion technical guide: <Link href="/blog/legacy-plc-migration-strategy-guide/" className="text-[#6DA7BF] hover:underline font-medium">Legacy PLC Migration Strategy &amp; Implementation</Link>.
             </p>
           </section>
 
           {/* -------------------------------------------------------------------
-              COLLAPSIBLE FAQS (WITH ACCORDION & ROTATING CHEVRONS)
+              COLLAPSIBLE FAQS (GROUP-OPEN ROTATING CHEVRON)
               ------------------------------------------------------------------- */}
-          <section className="mb-16 scroll-mt-24">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-6 flex items-center gap-2">
-              <HelpCircle className="w-6 h-6 text-cyan-400" />
+          <section className="mb-14 scroll-mt-20">
+            <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight mb-6 flex items-center gap-3">
+              <HelpCircle className="w-6 h-6 text-[#6DA7BF]" />
               Frequently Asked Questions: Legacy PLC Migration
             </h2>
 
             <div className="space-y-4">
-              <details className="group rounded-xl border border-slate-800 bg-slate-900/60 p-5 transition-colors hover:border-slate-700 open:border-cyan-500/30 open:bg-slate-900">
-                <summary className="flex cursor-pointer items-center justify-between font-semibold text-white list-none">
-                  <span className="text-base sm:text-lg">What are the main financial risks of delaying a legacy PLC migration?</span>
-                  <ChevronDown className="w-5 h-5 text-cyan-400 transition-transform duration-300 group-open:rotate-180" />
+              <details className="group rounded-2xl border border-white/10 bg-[#0C121C]/60 p-6 transition-all duration-300 hover:border-white/20 open:bg-[#0C121C] open:border-[#6DA7BF]/40">
+                <summary className="flex cursor-pointer items-center justify-between font-bold text-white list-none text-base sm:text-lg">
+                  <span>What are the main financial risks of delaying a legacy PLC migration?</span>
+                  <ChevronDown className="w-5 h-5 text-[#6DA7BF] transition-transform duration-300 group-open:rotate-180 shrink-0 ml-4" />
                 </summary>
-                <div className="mt-4 pt-4 border-t border-slate-800 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <div className="mt-4 pt-4 border-t border-white/10 text-sm sm:text-base text-slate-300 font-light leading-relaxed">
                   Delaying migration exposes UK manufacturers to catastrophic unplanned downtime costing between £10,000 and £85,000 per hour. Grey-market replacement cards carry extortionate markups of 500% to 1000% with no warranty, while lead times can exceed 8 to 12 weeks, halting production lines indefinitely.
                 </div>
               </details>
 
-              <details className="group rounded-xl border border-slate-800 bg-slate-900/60 p-5 transition-colors hover:border-slate-700 open:border-cyan-500/30 open:bg-slate-900">
-                <summary className="flex cursor-pointer items-center justify-between font-semibold text-white list-none">
-                  <span className="text-base sm:text-lg">Can an existing control panel enclosure be retained during a PLC upgrade?</span>
-                  <ChevronDown className="w-5 h-5 text-cyan-400 transition-transform duration-300 group-open:rotate-180" />
+              <details className="group rounded-2xl border border-white/10 bg-[#0C121C]/60 p-6 transition-all duration-300 hover:border-white/20 open:bg-[#0C121C] open:border-[#6DA7BF]/40">
+                <summary className="flex cursor-pointer items-center justify-between font-bold text-white list-none text-base sm:text-lg">
+                  <span>Can an existing control panel enclosure be retained during a PLC upgrade?</span>
+                  <ChevronDown className="w-5 h-5 text-[#6DA7BF] transition-transform duration-300 group-open:rotate-180 shrink-0 ml-4" />
                 </summary>
-                <div className="mt-4 pt-4 border-t border-slate-800 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <div className="mt-4 pt-4 border-t border-white/10 text-sm sm:text-base text-slate-300 font-light leading-relaxed">
                   Yes. In the majority of brownfield migration projects, MASK Control Systems designs custom swing frames, adapter wiring assemblies, or 3D CAD backplates to fit modern Siemens S7-1500 or Allen-Bradley ControlLogix hardware directly into your existing enclosure, avoiding costly field rewiring and civil works.
                 </div>
               </details>
 
-              <details className="group rounded-xl border border-slate-800 bg-slate-900/60 p-5 transition-colors hover:border-slate-700 open:border-cyan-500/30 open:bg-slate-900">
-                <summary className="flex cursor-pointer items-center justify-between font-semibold text-white list-none">
-                  <span className="text-base sm:text-lg">How does legacy PLC migration resolve OT cybersecurity risks and NIS2 regulations?</span>
-                  <ChevronDown className="w-5 h-5 text-cyan-400 transition-transform duration-300 group-open:rotate-180" />
+              <details className="group rounded-2xl border border-white/10 bg-[#0C121C]/60 p-6 transition-all duration-300 hover:border-white/20 open:bg-[#0C121C] open:border-[#6DA7BF]/40">
+                <summary className="flex cursor-pointer items-center justify-between font-bold text-white list-none text-base sm:text-lg">
+                  <span>How does legacy PLC migration resolve OT cybersecurity risks and NIS2 regulations?</span>
+                  <ChevronDown className="w-5 h-5 text-[#6DA7BF] transition-transform duration-300 group-open:rotate-180 shrink-0 ml-4" />
                 </summary>
-                <div className="mt-4 pt-4 border-t border-slate-800 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <div className="mt-4 pt-4 border-t border-white/10 text-sm sm:text-base text-slate-300 font-light leading-relaxed">
                   Legacy PLCs lack encrypted communications, user authentication, and signed firmware, leaving them vulnerable to malware and network intrusion. Modern controllers feature hardware-level cryptographic chips, role-based access control, TLS encryption, and IEC 62443 compliance required by UK cybersecurity standards and corporate insurers.
                 </div>
               </details>
 
-              <details className="group rounded-xl border border-slate-800 bg-slate-900/60 p-5 transition-colors hover:border-slate-700 open:border-cyan-500/30 open:bg-slate-900">
-                <summary className="flex cursor-pointer items-center justify-between font-semibold text-white list-none">
-                  <span className="text-base sm:text-lg">What cutover strategies guarantee minimal factory downtime during migration?</span>
-                  <ChevronDown className="w-5 h-5 text-cyan-400 transition-transform duration-300 group-open:rotate-180" />
+              <details className="group rounded-2xl border border-white/10 bg-[#0C121C]/60 p-6 transition-all duration-300 hover:border-white/20 open:bg-[#0C121C] open:border-[#6DA7BF]/40">
+                <summary className="flex cursor-pointer items-center justify-between font-bold text-white list-none text-base sm:text-lg">
+                  <span>What cutover strategies guarantee minimal factory downtime during migration?</span>
+                  <ChevronDown className="w-5 h-5 text-[#6DA7BF] transition-transform duration-300 group-open:rotate-180 shrink-0 ml-4" />
                 </summary>
-                <div className="mt-4 pt-4 border-t border-slate-800 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <div className="mt-4 pt-4 border-t border-white/10 text-sm sm:text-base text-slate-300 font-light leading-relaxed">
                   We employ phased swing-arm pre-wiring, digital twin factory simulation (FAT), and parallel communication gateways. By validating 100% of the converted logic and SCADA tags prior to site delivery, physical on-site cutovers are completed within standard weekend shutdowns or 24 to 48-hour planned turnarounds.
                 </div>
               </details>
 
-              <details className="group rounded-xl border border-slate-800 bg-slate-900/60 p-5 transition-colors hover:border-slate-700 open:border-cyan-500/30 open:bg-slate-900">
-                <summary className="flex cursor-pointer items-center justify-between font-semibold text-white list-none">
-                  <span className="text-base sm:text-lg">Which legacy PLC platforms are most urgent for migration in UK factories today?</span>
-                  <ChevronDown className="w-5 h-5 text-cyan-400 transition-transform duration-300 group-open:rotate-180" />
+              <details className="group rounded-2xl border border-white/10 bg-[#0C121C]/60 p-6 transition-all duration-300 hover:border-white/20 open:bg-[#0C121C] open:border-[#6DA7BF]/40">
+                <summary className="flex cursor-pointer items-center justify-between font-bold text-white list-none text-base sm:text-lg">
+                  <span>Which legacy PLC platforms are most urgent for migration in UK factories today?</span>
+                  <ChevronDown className="w-5 h-5 text-[#6DA7BF] transition-transform duration-300 group-open:rotate-180 shrink-0 ml-4" />
                 </summary>
-                <div className="mt-4 pt-4 border-t border-slate-800 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <div className="mt-4 pt-4 border-t border-white/10 text-sm sm:text-base text-slate-300 font-light leading-relaxed">
                   The most urgent platforms facing complete obsolescence and discontinued support include Rockwell Allen-Bradley SLC 500, PLC-5, MicroLogix; Siemens SIMATIC S5 and early S7-200/S7-300; Mitsubishi MELSEC A-Series and FX1N; and Omron C200H and CQM1 series.
                 </div>
               </details>
 
-              <details className="group rounded-xl border border-slate-800 bg-slate-900/60 p-5 transition-colors hover:border-slate-700 open:border-cyan-500/30 open:bg-slate-900">
-                <summary className="flex cursor-pointer items-center justify-between font-semibold text-white list-none">
-                  <span className="text-base sm:text-lg">Does MASK Control Systems provide full software ownership after migration?</span>
-                  <ChevronDown className="w-5 h-5 text-cyan-400 transition-transform duration-300 group-open:rotate-180" />
+              <details className="group rounded-2xl border border-white/10 bg-[#0C121C]/60 p-6 transition-all duration-300 hover:border-white/20 open:bg-[#0C121C] open:border-[#6DA7BF]/40">
+                <summary className="flex cursor-pointer items-center justify-between font-bold text-white list-none text-base sm:text-lg">
+                  <span>Does MASK Control Systems provide full software ownership after migration?</span>
+                  <ChevronDown className="w-5 h-5 text-[#6DA7BF] transition-transform duration-300 group-open:rotate-180 shrink-0 ml-4" />
                 </summary>
-                <div className="mt-4 pt-4 border-t border-slate-800 text-sm sm:text-base text-slate-300 leading-relaxed">
+                <div className="mt-4 pt-4 border-t border-white/10 text-sm sm:text-base text-slate-300 font-light leading-relaxed">
                   Yes. MASK Control Systems provides 100% uncompiled, unencrypted source code, complete tag databases, network architecture diagrams, and comprehensive electrical schematics. You are never locked into proprietary licensing or dependent on single-source support contracts.
                 </div>
               </details>
@@ -817,39 +809,43 @@ export default function LegacyPlcMigrationBenefitsPage() {
           </section>
 
           {/* -------------------------------------------------------------------
-              CALL TO ACTION (CTA) BLOCK
+              CALL TO ACTION (CTA) CARD
               ------------------------------------------------------------------- */}
-          <section className="mt-16 p-8 sm:p-10 rounded-2xl bg-gradient-to-br from-slate-900 via-cyan-950/40 to-slate-900 border border-cyan-500/40 shadow-2xl relative overflow-hidden">
-            <div className="relative z-10 text-center max-w-2xl mx-auto">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 mb-4">
+          <section className="my-16 p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#0C121C] via-[#0E1A29] to-[#0C121C] border-2 border-[#6DA7BF]/40 shadow-2xl relative overflow-hidden">
+            <div className="absolute -top-24 -right-24 w-80 h-80 bg-[#6DA7BF]/10 rounded-full blur-3xl pointer-events-none" />
+            
+            <div className="relative z-10 text-center max-w-2xl mx-auto space-y-6">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-semibold bg-[#6DA7BF]/15 text-[#6DA7BF] border border-[#6DA7BF]/30">
                 <ShieldCheck className="w-4 h-4" />
-                Zero-Downtime Migration Assurance
+                Zero-Downtime Turnkey Migration
               </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
+              
+              <h2 className="text-2xl sm:text-4xl font-black text-white tracking-tight">
                 Plan Your UK Factory PLC Migration with MASK Control Systems
               </h2>
-              <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-8">
+              
+              <p className="text-slate-300 text-sm sm:text-base font-light leading-relaxed">
                 Protect your plant against catastrophic obsolescence and unbudgeted downtime. Our Devon and UK-wide controls engineering team provides comprehensive plant audits, digital twin simulation, and rapid turnkey cutover.
               </p>
 
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
                 <Link
                   href="/contact/"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold transition-all shadow-lg hover:shadow-cyan-500/25"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-[#6DA7BF] hover:bg-[#5b95ac] text-[#070D16] font-bold text-sm tracking-wide transition-all shadow-lg shadow-[#6DA7BF]/20 hover:scale-[1.02]"
                 >
                   Request a Free On-Site PLC Audit
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <a
                   href="tel:+447412999343"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-semibold border border-slate-700 transition-colors"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] text-white font-semibold text-sm border border-white/10 transition-colors"
                 >
-                  <Phone className="w-4 h-4 text-cyan-400" />
+                  <Phone className="w-4 h-4 text-[#6DA7BF]" />
                   +44 7412 999343
                 </a>
               </div>
 
-              <div className="mt-6 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400 font-mono">
+              <div className="pt-4 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400 font-mono">
                 <span className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400" />
                   100% Code Ownership
@@ -866,8 +862,8 @@ export default function LegacyPlcMigrationBenefitsPage() {
             </div>
           </section>
 
-        </main>
-      </article>
+        </div>
+      </main>
     </>
   );
 }
