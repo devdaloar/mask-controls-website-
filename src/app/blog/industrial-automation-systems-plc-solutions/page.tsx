@@ -7,6 +7,8 @@ import {
   Clock, 
   ArrowRight, 
   ChevronRight, 
+  ChevronDown,
+  HelpCircle,
   CheckCircle2, 
   TrendingUp, 
   Cpu, 
@@ -99,6 +101,51 @@ export default function IndustrialAutomationGuidePage() {
           }
         },
         "image": "https://maskcontrols.com/images/industrial-automation-guide.jpg"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the difference between a PLC, DCS, and SCADA system in industrial automation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A PLC (Programmable Logic Controller) executes ultra-fast, deterministic millisecond logic for discrete machine operations. A DCS (Distributed Control System) coordinates plant-wide analog process loops (such as refineries or chemical plants). SCADA (Supervisory Control and Data Acquisition) sits above PLCs and DCS, providing graphical human-machine interfaces, historical trend logging, and plant-wide telemetry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much downtime can modern industrial automation eliminate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "By implementing deterministic PLC controls, predictive condition monitoring sensors, and automated fault interlocks, UK manufacturing facilities typically achieve a 30% to 50% reduction in unplanned production stoppages, alongside rapid remote telemetry diagnostics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which PLC platform is best: Siemens, Allen-Bradley, or Mitsubishi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ideal platform depends on regional standards, industry vertical, and machine complexity. Siemens (TIA Portal / S7-1500) excels across European and UK manufacturing with advanced Profinet motion. Rockwell Allen-Bradley (Studio 5000 / ControlLogix) dominates North American and automotive supply chains. Mitsubishi (iQ-R / FX5U) provides legendary execution speed and cost efficiency for standalone machinery, while Unitronics delivers compact all-in-one HMI/PLC solutions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the typical return on investment (ROI) timeframe for a factory automation project?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most UK industrial automation projects achieve complete capital payback within 12 to 18 months through reduced scrap rates, increased cycle throughput (typically +25% to +40%), lower energy consumption via variable speed drives, and reduced overtime labour overheads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can modern automation systems be integrated into older machines without replacing physical mechanicals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Legacy machine retrofits and obsolescence overhauls are a core engineering discipline. MASK replaces obsolete controllers, relay logic, and DC drives with modern fail-safe PLCs and servo drives, preserving robust mechanical frames while upgrading control performance and safety compliance to modern BS EN 60204-1 standards."
+            }
+          }
+        ]
       }
     ]
   };
@@ -171,10 +218,22 @@ export default function IndustrialAutomationGuidePage() {
       link: "/siemens-plc/"
     },
     {
+      name: "Allen-Bradley / Rockwell",
+      ecosystem: "ControlLogix / CompactLogix • Studio 5000 • FactoryTalk",
+      desc: "The premier standard across automotive, aerospace, and continuous process plants, featuring CIP Safety and EtherNet/IP deterministic motion.",
+      link: "/allen-bradley-plc/"
+    },
+    {
       name: "Mitsubishi PLC Systems",
       ecosystem: "MELSEC iQ-R / iQ-F / FX5U • GX Works3 • GOT HMI",
       desc: "Renowned for legendary hardware reliability, ultra-fast instruction execution (0.98ns), and seamless CC-Link IE motion networking.",
       link: "/mitsubishi-plc/"
+    },
+    {
+      name: "Schneider Electric PLC",
+      ecosystem: "Modicon M580 / M340 • EcoStruxure • Modbus TCP",
+      desc: "High-integrity dual-redundant ePACs engineered for water utilities, infrastructure, and heavy industrial automation networks.",
+      link: "/schneider-electric-plc/"
     },
     {
       name: "Unitronics PLC Integration",
@@ -374,7 +433,7 @@ export default function IndustrialAutomationGuidePage() {
                 Major Industrial PLC Platforms We Engineer:
               </h3>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {plcPlatforms.map((p, idx) => (
                   <div 
                     key={idx}
@@ -644,6 +703,72 @@ export default function IndustrialAutomationGuidePage() {
                 </div>
                 <p className="text-xs text-slate-400">Demonstrated success with leading enterprises including Alstom, Babcock, and the UK Ministry of Defence.</p>
               </div>
+            </div>
+          </div>
+
+          {/* FAQ Section with Interactive Accordions */}
+          <div className="space-y-6 pt-10 border-t border-white/10">
+            <div className="flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 text-xs font-mono font-semibold w-fit">
+              <HelpCircle className="w-3.5 h-3.5" />
+              <span>FREQUENTLY ASKED QUESTIONS</span>
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+              Key Questions: Industrial Automation Systems &amp; PLC Architectures
+            </h2>
+            <p className="text-slate-400 text-sm leading-relaxed">
+              Addressing essential technical queries on PLC selection, downtime reduction, ROI metrics, and legacy machine modernization:
+            </p>
+
+            <div className="space-y-4 pt-2">
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>What is the difference between a PLC, DCS, and SCADA system in industrial automation?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  A PLC (Programmable Logic Controller) executes ultra-fast, deterministic millisecond logic for discrete machine operations. A DCS (Distributed Control System) coordinates plant-wide analog process loops (such as refineries or chemical plants). SCADA (Supervisory Control and Data Acquisition) sits above PLCs and DCS, providing graphical human-machine interfaces, historical trend logging, and plant-wide telemetry.
+                </div>
+              </details>
+
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>How much downtime can modern industrial automation eliminate?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  By implementing deterministic PLC controls, predictive condition monitoring sensors, and automated fault interlocks, UK manufacturing facilities typically achieve a 30% to 50% reduction in unplanned production stoppages, alongside rapid remote telemetry diagnostics.
+                </div>
+              </details>
+
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>Which PLC platform is best: Siemens, Allen-Bradley, or Mitsubishi?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  The ideal platform depends on regional standards, industry vertical, and machine complexity. Siemens (TIA Portal / S7-1500) excels across European and UK manufacturing with advanced Profinet motion. Rockwell Allen-Bradley (Studio 5000 / ControlLogix) dominates North American and automotive supply chains. Mitsubishi (iQ-R / FX5U) provides legendary execution speed and cost efficiency for standalone machinery, while Unitronics delivers compact all-in-one HMI/PLC solutions.
+                </div>
+              </details>
+
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>What is the typical return on investment (ROI) timeframe for a factory automation project?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  Most UK industrial automation projects achieve complete capital payback within 12 to 18 months through reduced scrap rates, increased cycle throughput (typically +25% to +40%), lower energy consumption via variable speed drives, and reduced overtime labour overheads.
+                </div>
+              </details>
+
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>Can modern automation systems be integrated into older machines without replacing physical mechanicals?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  Yes. Legacy machine retrofits and obsolescence overhauls are a core engineering discipline. MASK replaces obsolete controllers, relay logic, and DC drives with modern fail-safe PLCs and servo drives, preserving robust mechanical frames while upgrading control performance and safety compliance to modern BS EN 60204-1 standards.
+                </div>
+              </details>
             </div>
           </div>
 

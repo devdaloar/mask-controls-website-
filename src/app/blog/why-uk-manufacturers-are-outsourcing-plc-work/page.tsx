@@ -7,6 +7,8 @@ import {
   Clock, 
   ArrowRight, 
   ChevronRight, 
+  ChevronDown,
+  HelpCircle,
   Share2, 
   CheckCircle2, 
   AlertTriangle, 
@@ -98,6 +100,51 @@ export default function WhyOutsourcePlcBlogPage() {
           }
         },
         "image": "https://maskcontrols.com/images/why-uk-manufacturers-outsourcing-plc.jpg"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are UK manufacturing plants outsourcing PLC programming instead of hiring in-house?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With over 61,000 engineering vacancies across the UK and senior controls engineers commanding high salaries and lengthy notice periods, outsourcing to a specialist systems integrator like MASK eliminates recruitment delays, provides immediate multi-vendor platform expertise, and significantly reduces overhead costs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do outsourced PLC partnerships protect intellectual property and software code?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Professional UK engineering partners like MASK supply fully documented, uncompiled PLC source code, annotated rung comments, and master EPLAN schematics upon project commissioning. Clients maintain 100% ownership of their operational software and CAD files with zero proprietary lock-in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can an outsourced controls team support legacy PLC platforms like Siemens S5 or Allen-Bradley SLC 500?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. While in-house teams often lack experience with obsolete architectures, outsourced specialists maintain legacy programming terminals, communication cables, and software licenses to diagnose, modify, and migrate aging systems to modern platforms like Siemens S7-1500 or Rockwell CompactLogix."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What response times can UK manufacturers expect for emergency PLC breakdowns?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MASK provides 24/7 emergency support agreements featuring encrypted VPN remote diagnostics for rapid fault-finding within minutes, backed by nationwide flying engineer dispatch across England, Scotland, and Wales for on-site hardware recovery."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does outsourcing PLC work reduce project risk during factory shutdowns?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Factory shutdowns require intensive engineering capacity over tight 48 to 72-hour windows. An outsourced partner deploys scalable multi-disciplinary teams to execute pre-tested panel swap-outs, I/O loop checks, and commissioning, ensuring production resumes without costly shift overruns."
+            }
+          }
+        ]
       }
     ]
   };
@@ -536,6 +583,72 @@ export default function WhyOutsourcePlcBlogPage() {
                   Read Verified Client Reviews &rarr;
                 </Link>
               </div>
+            </div>
+          </div>
+
+          {/* FAQ Section with Interactive Accordions */}
+          <div className="space-y-6 pt-10 border-t border-white/10">
+            <div className="flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 text-xs font-mono font-semibold w-fit">
+              <HelpCircle className="w-3.5 h-3.5" />
+              <span>FREQUENTLY ASKED QUESTIONS</span>
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+              Key Questions: Outsourcing PLC &amp; Control Engineering
+            </h2>
+            <p className="text-slate-400 text-sm leading-relaxed">
+              Addressing practical management questions on IP protection, legacy hardware support, response times, and cost structures:
+            </p>
+
+            <div className="space-y-4 pt-2">
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>Why are UK manufacturing plants outsourcing PLC programming instead of hiring in-house?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  With over 61,000 engineering vacancies across the UK and senior controls engineers commanding high salaries and lengthy notice periods, outsourcing to a specialist systems integrator like MASK eliminates recruitment delays, provides immediate multi-vendor platform expertise, and significantly reduces overhead costs.
+                </div>
+              </details>
+
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>How do outsourced PLC partnerships protect intellectual property and software code?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  Professional UK engineering partners like MASK supply fully documented, uncompiled PLC source code, annotated rung comments, and master EPLAN schematics upon project commissioning. Clients maintain 100% ownership of their operational software and CAD files with zero proprietary lock-in.
+                </div>
+              </details>
+
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>Can an outsourced controls team support legacy PLC platforms like Siemens S5 or Allen-Bradley SLC 500?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  Yes. While in-house teams often lack experience with obsolete architectures, outsourced specialists maintain legacy programming terminals, communication cables, and software licenses to diagnose, modify, and migrate aging systems to modern platforms like Siemens S7-1500 or Rockwell CompactLogix.
+                </div>
+              </details>
+
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>What response times can UK manufacturers expect for emergency PLC breakdowns?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  MASK provides 24/7 emergency support agreements featuring encrypted VPN remote diagnostics for rapid fault-finding within minutes, backed by nationwide flying engineer dispatch across England, Scotland, and Wales for on-site hardware recovery.
+                </div>
+              </details>
+
+              <details className="group p-5 rounded-2xl bg-[#0C121C] border border-white/10 [&_summary::-webkit-details-marker]:hidden">
+                <summary className="flex items-center justify-between cursor-pointer text-white font-semibold text-sm sm:text-base hover:text-[#6DA7BF] transition-colors">
+                  <span>How does outsourcing PLC work reduce project risk during factory shutdowns?</span>
+                  <ChevronDown className="w-5 h-5 text-slate-400 transition-transform group-open:rotate-180 text-[#6DA7BF] shrink-0 ml-2" />
+                </summary>
+                <div className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-4 font-light">
+                  Factory shutdowns require intensive engineering capacity over tight 48 to 72-hour windows. An outsourced partner deploys scalable multi-disciplinary teams to execute pre-tested panel swap-outs, I/O loop checks, and commissioning, ensuring production resumes without costly shift overruns.
+                </div>
+              </details>
             </div>
           </div>
 
