@@ -1166,20 +1166,20 @@ export default function SpecialtyChemicalsBatchReactionsPage() {
               </Link>
 
               <Link
-                href="/blog/safety-plc-vs-safety-relay-iso-13849-guide/"
+                href="/industries/paints-inks-industrial-coatings/"
                 className="p-5 rounded-2xl bg-[#0C121C] border border-white/10 hover:border-[#6DA7BF]/60 transition-all group flex flex-col justify-between"
               >
                 <div>
-                  <div className="text-xs font-mono text-[#6DA7BF] mb-2">TECHNICAL GUIDE</div>
+                  <div className="text-xs font-mono text-[#6DA7BF] mb-2">ATEX ZONE 1 PROCESS</div>
                   <h3 className="text-base font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2">
-                    Safety PLC vs Safety Relay
+                    Paints, Resins &amp; Coatings
                   </h3>
                   <p className="text-xs text-slate-400 font-light leading-relaxed">
-                    Functional safety engineering guide covering SIL ratings, Cat 4 PLe architectures, and proof test calculations.
+                    Automated solvent batching, high-shear disperser VFD control, pigging systems, and DSEAR 2002 compliant panels.
                   </p>
                 </div>
                 <div className="mt-4 pt-3 border-t border-white/5 text-xs font-semibold text-[#6DA7BF] flex items-center justify-between">
-                  <span>Read Safety Guide</span>
+                  <span>Explore Coatings</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>
               </Link>
