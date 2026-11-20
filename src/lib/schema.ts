@@ -65,14 +65,6 @@ export const LOCAL_BUSINESS_SCHEMA = {
     "latitude": 50.8587,
     "longitude": -3.3912
   },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "08:00",
-      "closes": "18:00"
-    }
-  ],
   "areaServed": [
     { "@type": "Country", "name": "United Kingdom" },
     { "@type": "AdministrativeArea", "name": "Worldwide" }

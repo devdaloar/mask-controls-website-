@@ -108,11 +108,10 @@ export default function ContactPage() {
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "4.9",
-            "reviewCount": "28",
+            "reviewCount": "38",
             "bestRating": "5",
             "worstRating": "1"
-          },
-          "openingHours": "Mo-Fr 08:00-17:30"
+          }
         }
       },
       {
@@ -331,12 +330,12 @@ export default function ContactPage() {
                     <span className="text-slate-200">CULLOMPTON, DEVON</span>
                   </div>
                   <div className="flex items-center justify-between text-xs font-mono">
-                    <span className="text-slate-400">HOURS:</span>
-                    <span className="text-emerald-400">MON-FRI: 08:00 - 17:30</span>
+                    <span className="text-slate-400">AVAILABILITY:</span>
+                    <span className="text-emerald-400 font-bold">24/7 CONTINUOUS SERVICE</span>
                   </div>
                   <div className="pt-2 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
-                    <span>24/7 BREAKDOWN SUPPORT</span>
-                    <span className="text-[#6DA7BF]">UK WIDE</span>
+                    <span>24/7 BREAKDOWN &amp; ON-CALL SUPPORT</span>
+                    <span className="text-[#6DA7BF]">UK &amp; WORLDWIDE</span>
                   </div>
                 </div>
               </div>
@@ -439,34 +438,34 @@ export default function ContactPage() {
 
             {/* Right: Operational Details & Direct Access */}
             <div className="lg:col-span-5 space-y-6">
-              {/* Working Hours Card */}
+              {/* 24/7 Operations Card */}
               <div className="p-6 rounded-2xl bg-[#0C121C] border border-white/10 space-y-4">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-xl bg-[#6DA7BF]/15 flex items-center justify-center text-[#6DA7BF]">
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="text-base font-bold text-white">Workshop &amp; Engineering Hours</h3>
-                    <p className="text-xs text-slate-400">Regular Operational Schedule</p>
+                    <h3 className="text-base font-bold text-white">24/7 Engineering Availability</h3>
+                    <p className="text-xs text-slate-400">Continuous Support &amp; On-Call Engineering</p>
                   </div>
                 </div>
 
                 <div className="space-y-2 text-xs border-t border-white/10 pt-4">
                   <div className="flex items-center justify-between py-1">
-                    <span className="text-slate-400">Monday - Thursday:</span>
-                    <span className="font-mono text-white font-medium">08:00 - 17:30 GMT</span>
+                    <span className="text-slate-400">Engineering Support:</span>
+                    <span className="font-mono text-emerald-400 font-bold">24 Hours / 7 Days</span>
                   </div>
                   <div className="flex items-center justify-between py-1">
-                    <span className="text-slate-400">Friday:</span>
-                    <span className="font-mono text-white font-medium">08:00 - 16:30 GMT</span>
+                    <span className="text-slate-400">Breakdown &amp; Fault Diagnostics:</span>
+                    <span className="font-mono text-white font-medium">Immediate 24/7 Response</span>
                   </div>
                   <div className="flex items-center justify-between py-1">
-                    <span className="text-slate-400">Saturday - Sunday:</span>
-                    <span className="font-mono text-slate-400">Emergency Support Only</span>
+                    <span className="text-slate-400">Site Commissioning &amp; Cutover:</span>
+                    <span className="font-mono text-white font-medium">Scheduled Around the Clock</span>
                   </div>
                   <div className="flex items-center justify-between py-1 pt-2 border-t border-white/5 text-[#6DA7BF] font-semibold">
-                    <span>Emergency Breakdown Service:</span>
-                    <span className="font-mono">24/7 Available</span>
+                    <span>Emergency Direct Hotline:</span>
+                    <span className="font-mono">+44 7412 999343</span>
                   </div>
                 </div>
               </div>
