@@ -228,20 +228,7 @@ export default function DataCentreChillerPlantAutomationPage() {
       />
 
       <main className="min-h-screen bg-[#070D16] text-slate-100 selection:bg-[#6DA7BF] selection:text-[#070D16]">
-        {/* Breadcrumb Navigation */}
-        <nav aria-label="Breadcrumb" className="border-b border-white/10 bg-[#0C121C]/60 backdrop-blur-md sticky top-0 z-20">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center gap-2 text-xs text-slate-400">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
-            <span>/</span>
-            <Link href="/industries/" className="hover:text-white transition-colors">Industries</Link>
-            <span>/</span>
-            <Link href="/industries/water-utilities-automation-solutions/" className="hover:text-white transition-colors">
-              Water &amp; Utilities
-            </Link>
-            <span>/</span>
-            <span className="text-[#6DA7BF] font-medium truncate">Data Centre Chiller Plant Automation</span>
-          </div>
-        </nav>
+        
 
         {/* =========================================================================
             1. HERO SECTION (Living Island Card)

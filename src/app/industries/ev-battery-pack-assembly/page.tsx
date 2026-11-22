@@ -226,20 +226,7 @@ export default function EVBatteryPackAssemblyPage() {
       />
 
       <main className="min-h-screen bg-[#070D16] text-slate-100 selection:bg-[#6DA7BF] selection:text-[#070D16]">
-        {/* Breadcrumb Navigation */}
-        <nav aria-label="Breadcrumb" className="border-b border-white/10 bg-[#0C121C]/60 backdrop-blur-md sticky top-0 z-20">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center gap-2 text-xs text-slate-400">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
-            <span>/</span>
-            <Link href="/industries/" className="hover:text-white transition-colors">Industries</Link>
-            <span>/</span>
-            <Link href="/industries/automotive-automation-for-tier-2-3-suppliers/" className="hover:text-white transition-colors">
-              Automotive (Tier 2/3)
-            </Link>
-            <span>/</span>
-            <span className="text-[#6DA7BF] font-medium truncate">EV Battery Pack Assembly Automation</span>
-          </div>
-        </nav>
+        
 
         {/* =========================================================================
             1. HERO SECTION (Living Island Card)

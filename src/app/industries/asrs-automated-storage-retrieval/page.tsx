@@ -238,30 +238,7 @@ export default function AsrsAutomatedStorageRetrievalPage() {
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Breadcrumb Navigation */}
-          <nav aria-label="Breadcrumb" className="mb-6">
-            <ol className="flex flex-wrap items-center gap-2 text-xs text-slate-400">
-              <li>
-                <Link href="/" className="hover:text-white transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li className="text-slate-600">/</li>
-              <li>
-                <Link href="/industries/" className="hover:text-white transition-colors">
-                  Industries
-                </Link>
-              </li>
-              <li className="text-slate-600">/</li>
-              <li>
-                <Link href="/industries/logistics-warehousing-automation-solutions/" className="hover:text-white transition-colors">
-                  Logistics &amp; Warehousing
-                </Link>
-              </li>
-              <li className="text-slate-600">/</li>
-              <li className="text-[#6DA7BF] font-medium">ASRS Automated Storage &amp; Retrieval</li>
-            </ol>
-          </nav>
+          
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-8 space-y-6">
