@@ -26,7 +26,7 @@ try {
   execSync('npm run build', { stdio: 'inherit', env });
 }
 
-console.log(`\n🚀 Step 2/2: Deploying directly to Mike's Cloudflare Account (${env.CLOUDFLARE_ACCOUNT_ID})...`);
+console.log(`\n🚀 Step 2/2: Deploying directly to Adam's Cloudflare Account (${env.CLOUDFLARE_ACCOUNT_ID})...`);
 execSync(`npx wrangler pages deploy out --project-name ${env.CLOUDFLARE_PROJECT_NAME || 'mask-controls-website'} --commit-dirty=true`, {
   stdio: 'inherit',
   env
