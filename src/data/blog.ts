@@ -20,6 +20,24 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "industrial-cybersecurity-iec-62443-ot-plc-protection-guide",
+    slug: "industrial-cybersecurity-iec-62443-ot-plc-protection-guide",
+    title: "Industrial Cybersecurity & IEC 62443: Protecting UK Factory OT & PLC Networks",
+    subtitle: "A practical engineering guide to Purdue Model network segmentation, industrial deep packet inspection, secure remote access, and HSE OG-0086 compliance.",
+    category: "Industrial Automation",
+    date: "November 26, 2026",
+    isoDate: "2026-11-26",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Industrial Cybersecurity & Turnkey Systems Group"
+    },
+    readTime: "12 min read",
+    image: "/images/industrial-cybersecurity-iec-62443-ot-plc-protection-guide.jpg",
+    excerpt: "Discover how to segment Purdue Model zones and conduits, deploy deep packet inspection firewalls, eliminate unmanaged vendor remote access, and protect factory PLCs from cyber threats.",
+    featured: true,
+    tags: ["Industrial Cybersecurity", "IEC 62443", "OT Security", "PLC Protection", "HSE OG-0086", "Industrial Firewalls", "UK Manufacturing"]
+  },
+  {
     id: "industrial-automation-reduce-downtime-factory-output",
     slug: "industrial-automation-reduce-downtime-factory-output",
     title: "How Industrial Automation Boosts Factory Output & Cuts Unplanned Downtime: An Engineering Blueprint",

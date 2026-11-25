@@ -55,6 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/industries/data-centre-chiller-plant-automation/',
     '/industries/data-centre-emergency-power-ats/',
     '/blog/',
+    '/blog/industrial-cybersecurity-iec-62443-ot-plc-protection-guide/',
     '/blog/top-plc-system-integrators-uk/',
     '/blog/industrial-automation-reduce-downtime-factory-output/',
     '/blog/legacy-plc-migration-benefits-uk-manufacturers/',
