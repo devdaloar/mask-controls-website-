@@ -728,11 +728,11 @@ export default function IndustrialCybersecurityPage() {
                 </Link>
                 
                 <a
-                  href="tel:01515288200"
+                  href="tel:+447412999343"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm border border-white/10 transition-colors"
                 >
                   <Phone className="w-4 h-4 text-[#6DA7BF]" />
-                  <span>Call 0151 528 8200</span>
+                  <span>Call +44 7412 999343</span>
                 </a>
               </div>
             </div>

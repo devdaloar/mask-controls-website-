@@ -303,11 +303,11 @@ export default function TimberProcessingSawmillsKilnDryingPage() {
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <a
-                  href="tel:01582235451"
+                  href="tel:+447412999343"
                   className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold px-5 py-3.5 rounded-lg text-sm sm:text-base border border-white/20 transition-colors"
                 >
                   <Phone className="w-4 h-4 text-[#6DA7BF]" />
-                  <span>01582 235 451</span>
+                  <span>+44 7412 999343</span>
                 </a>
               </div>
             </div>
@@ -868,11 +868,11 @@ export default function TimberProcessingSawmillsKilnDryingPage() {
               <ArrowRight className="w-4 h-4" />
             </Link>
             <a
-              href="tel:01582235451"
+              href="tel:+447412999343"
               className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold px-6 py-4 rounded-lg text-sm sm:text-base border border-white/20 transition-colors"
             >
               <Phone className="w-5 h-5 text-[#6DA7BF]" />
-              <span>01582 235 451</span>
+              <span>+44 7412 999343</span>
             </a>
           </div>
 
