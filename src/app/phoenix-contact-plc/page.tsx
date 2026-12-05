@@ -203,7 +203,7 @@ export default function PhoenixContactPlcPage() {
     {
       title: "SafetyBridge Technology (SIL3 / PL e)",
       desc: "Certified network-independent functional safety design. We implement SafetyBridge Technology to transmit safe digital and analog signals across standard industrial networks without dedicated safety PLCs.",
-      image: "/images/panel-assembly.jpg",
+      image: "/images/safety-plc-vs-safety-relay-guide.jpg",
       alt: "Phoenix Contact SafetyBridge Functional Safety SIL3 and PL e Engineering",
       points: [
         "Full compliance with ISO 13849-1 (PL e) and IEC 62061 (SIL3)",
@@ -215,7 +215,7 @@ export default function PhoenixContactPlcPage() {
     {
       title: "BS EN 61439 Control Panel Manufacturing",
       desc: "Bespoke industrial electrical enclosures engineered at our UK workshop. We incorporate Phoenix Contact controllers, QUINT power supplies, surge protection, and laser-tagged push-in terminals.",
-      image: "/images/installation-wiring.jpg",
+      image: "/images/Custom Electrical Control Panel Design & Manufacturing.jpg",
       alt: "Custom Phoenix Contact Control Panel Manufacturing to BS EN 61439 Standards",
       points: [
         "In-house electrical CAD schematics drafted in Eplan and AutoCAD Electrical",

@@ -201,7 +201,7 @@ export default function DeltaPlcPage() {
     {
       title: "BS EN 61439 Control Panel Manufacturing",
       desc: "Bespoke industrial electrical enclosures designed and built at our UK facility. Every cabinet is constructed to BS EN 61439 and BS 7671 standards with laser-etched wiring and complete electrical CAD schematics.",
-      image: "/images/panel-assembly.jpg",
+      image: "/images/Custom Electrical Control Panel Design & Manufacturing.jpg",
       alt: "Bespoke Delta Control Panel Manufacturing to BS EN 61439 Standards",
       points: [
         "In-house electrical CAD drafting using AutoCAD Electrical and Eplan",
@@ -213,7 +213,7 @@ export default function DeltaPlcPage() {
     {
       title: "Legacy WPLSoft to Modern ISPSoft Migrations",
       desc: "Planned, risk-free modernization converting obsolete DVP brick controllers to contemporary modular AS-series PLCs. We eliminate legacy hardware obsolescence while improving machine productivity.",
-      image: "/images/installation-wiring.jpg",
+      image: "/images/Obsolescence Management and Modernization.jpg",
       alt: "Legacy Delta DVP to AS Series Modernization and Upgrade Services",
       points: [
         "Thorough code audit converting legacy mnemonic instructions to structured logic",

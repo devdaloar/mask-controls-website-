@@ -110,6 +110,24 @@ export const blogPosts: BlogPost[] = [
     tags: ["Control Panel Manufacturer", "BS EN 61439", "Form 4 MCC", "UK Manufacturing", "Vendor Evaluation", "FAT Testing"]
   },
   {
+    id: "siemens-tia-portal-vs-allen-bradley-studio-5000-guide",
+    slug: "siemens-tia-portal-vs-allen-bradley-studio-5000-guide",
+    title: "Siemens TIA Portal vs Allen-Bradley Studio 5000: An Engineering Architecture, Licensing & Lifecycle Comparison for UK Industry",
+    subtitle: "An exhaustive engineering comparison for UK plant managers, automation directors, and EC&I specialists evaluating Siemens S7-1200/1500 and Rockwell CompactLogix/ControlLogix.",
+    category: "PLC Programming",
+    date: "November 15, 2026",
+    isoDate: "2026-11-15",
+    author: {
+      name: "MASK Controls Engineering Team",
+      role: "Senior Multi-Platform PLC & Integration Specialists"
+    },
+    readTime: "17 min read",
+    image: "/images/siemens-tia-portal-vs-allen-bradley-studio-5000-guide.jpg",
+    excerpt: "Comprehensive UK engineering comparison of Siemens TIA Portal vs Allen-Bradley Studio 5000. Discover key differences in memory structures, industrial fieldbuses, safety integration, long-term software licensing, and migration economics.",
+    featured: false,
+    tags: ["Siemens TIA Portal", "Allen-Bradley Studio 5000", "PLC Comparison", "S7-1500 vs ControlLogix", "UK Manufacturing"]
+  },
+  {
     id: "control-panel-forms-of-separation-bs-en-61439-guide",
     slug: "control-panel-forms-of-separation-bs-en-61439-guide",
     title: "Form 1 to Form 4 Enclosure Separation (BS EN 61439-2): Choosing Busbar & Functional Unit Segregation in UK Control Panels",

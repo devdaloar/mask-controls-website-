@@ -93,14 +93,14 @@ export default function TestimonialsPage() {
     { name: "Dunlop", src: "/images/Dunlop-scaled.png" },
     { name: "Alstom", src: "/images/Alstom-scaled.png" },
     { name: "Babcock", src: "/images/Babcock-scaled.png" },
-    { name: "Ministry of Defence", src: "/images/Ministry_of_Defence-scaled.png" },
+    { name: "Ministry of Defence", src: "/images/UK-MOD-scaled.png" },
     { name: "Emirates", src: "/images/Emirates-scaled.png" },
     { name: "Hydro", src: "/images/Hydro-scaled.png" },
     { name: "University of Exeter", src: "/images/University-of-Exeter-scaled.png" },
     { name: "University of Southampton", src: "/images/University-of-Southampton-scaled.png" },
     { name: "University of Warwick", src: "/images/University-of-Warwick-scaled.png" },
-    { name: "Field International", src: "/images/Field-International-scaled.png" },
-    { name: "Bureau Veritas", src: "/images/Bureau-Veritas-scaled.png" }
+    { name: "Field International", src: "/images/Field-international-scaled.png" },
+    { name: "Bureau Veritas", src: "/images/Varitas-Marine-scaled.png" }
   ];
 
   return (
