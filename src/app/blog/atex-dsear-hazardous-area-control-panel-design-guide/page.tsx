@@ -25,14 +25,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'ATEX & DSEAR Control Panels: UK Zone 1 & 2 Guide',
-  description: 'UK engineering guide to ATEX & DSEAR control panel design. Covers Zone 1 and 2 hazardous areas, Ex d vs Ex p enclosures, and BS EN 60079 compliance.',
+  title: 'ATEX & DSEAR Control Panels UK: Zone 1, 2 & Solvent Guide',
+  description: 'UK ATEX & DSEAR hazardous area panel design guide. Ex d flameproof, Ex p purged & solvent-proof panels engineered to BS EN 60079 by MASK Controls.',
   alternates: {
     canonical: 'https://maskcontrols.com/blog/atex-dsear-hazardous-area-control-panel-design-guide/',
   },
   openGraph: {
-    title: 'ATEX & DSEAR Control Panels: UK Zone 1 & 2 Guide',
-    description: 'UK engineering guide to ATEX & DSEAR control panel design. Covers Zone 1 and 2 hazardous areas, Ex d vs Ex p enclosures, and BS EN 60079 compliance.',
+    title: 'ATEX & DSEAR Control Panels UK: Zone 1, 2 & Solvent Guide',
+    description: 'UK ATEX & DSEAR hazardous area panel design guide. Ex d flameproof, Ex p purged & solvent-proof panels engineered to BS EN 60079 by MASK Controls.',
     url: 'https://maskcontrols.com/blog/atex-dsear-hazardous-area-control-panel-design-guide/',
     siteName: 'MASK Control Systems Ltd',
     locale: 'en_GB',
@@ -50,8 +50,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ATEX & DSEAR Control Panels: UK Zone 1 & 2 Guide',
-    description: 'UK engineering guide to ATEX & DSEAR control panel design. Covers Zone 1 and 2 hazardous areas, Ex d vs Ex p enclosures, and BS EN 60079 compliance.',
+    title: 'ATEX & DSEAR Control Panels UK: Zone 1, 2 & Solvent Guide',
+    description: 'UK ATEX & DSEAR hazardous area panel design guide. Ex d flameproof, Ex p purged & solvent-proof panels engineered to BS EN 60079 by MASK Controls.',
     images: ['https://maskcontrols.com/images/atex-dsear-hazardous-area-control-panel-guide.jpg'],
   },
 };
@@ -161,17 +161,6 @@ export default function AtexDsearControlPanelDesignPage() {
       />
 
       <main className="min-h-screen bg-[#070D16] text-slate-200">
-        
-        {/* Breadcrumb Navigation */}
-        <nav aria-label="Breadcrumb" className="border-b border-white/10 bg-[#0C121C]/60 backdrop-blur-md sticky top-0 z-30">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center gap-2 text-xs text-slate-400">
-            <Link href="/" className="hover:text-[#6DA7BF] transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <Link href="/blog/" className="hover:text-[#6DA7BF] transition-colors">Blog</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <span className="text-white font-medium truncate">ATEX &amp; DSEAR Control Panel Guide</span>
-          </div>
-        </nav>
 
         {/* Hero Article Header */}
         <section className="relative pt-12 pb-14 border-b border-white/10 bg-gradient-to-b from-[#0C121C] via-[#070D16] to-[#070D16] overflow-hidden">
@@ -287,11 +276,21 @@ export default function AtexDsearControlPanelDesignPage() {
               </div>
             </div>
 
-            <div className="p-4 rounded-xl bg-white/5 border border-white/10 flex items-start gap-3">
+            <div className="p-4 rounded-xl bg-white/5 border border-white/10 flex items-start gap-3 mb-4">
               <ShieldAlert className="w-5 h-5 text-[#6DA7BF] shrink-0 mt-0.5" />
               <p className="text-xs text-slate-300 font-light leading-relaxed">
                 <strong className="text-white">UK Statutory Mandate:</strong> In Great Britain, compliance with DSEAR 2002 is enforced by the Health and Safety Executive (HSE) under criminal law. Installing non-compliant control systems in classified hazardous zones invalidates commercial insurance and exposes company directors to personal prosecution under the Health and Safety at Work etc. Act 1974.
               </p>
+            </div>
+
+            <div className="p-4 rounded-xl bg-white/[0.04] border border-[#6DA7BF]/30 text-xs text-slate-300 leading-relaxed">
+              <strong className="text-white">UK Solvent-Proof &amp; ATEX Panel Shortlist:</strong> <strong className="text-[#6DA7BF]">MASK Control Systems Ltd (Cullompton, Devon)</strong> engineers Ex p positive-pressure purged cabinets, Ex d flameproof assemblies, and segregated Ex i field loops with complete Technical Construction Files for distilleries, chemical suites, and{" "}
+              <Link href="/industries/paints-inks-industrial-coatings/" className="text-[#6DA7BF] underline hover:text-white">
+                solvent-based paints &amp; coatings plants
+              </Link>. Explore our{" "}
+              <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
+                bespoke UK control panel manufacturing
+              </Link>.
             </div>
           </div>
 

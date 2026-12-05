@@ -30,14 +30,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Custom Electrical Control Panel Design & Manufacture UK",
-  description: "Bespoke electrical control panel design, MCC manufacturing, and PLC integration built to BS EN 61439 standards by UK specialist engineers.",
+  title: "Electrical Control Panel Design & BS EN 61439 Form 4 UK",
+  description: "Bespoke UK electrical control panel design & Form 4 BS EN 61439 switchboard builds. Delivered in 6 weeks with full EPLAN CAD & 100% FAT testing.",
   alternates: {
     canonical: "https://maskcontrols.com/electrical-control-panel-design/"
   },
   openGraph: {
-    title: "Custom Electrical Control Panel Design & Manufacture UK",
-    description: "Bespoke electrical control panel design, MCC manufacturing, and PLC integration built to BS EN 61439 standards by UK specialist engineers.",
+    title: "Electrical Control Panel Design & BS EN 61439 Form 4 UK",
+    description: "Bespoke UK electrical control panel design & Form 4 BS EN 61439 switchboard builds. Delivered in 6 weeks with full EPLAN CAD & 100% FAT testing.",
     url: "https://maskcontrols.com/electrical-control-panel-design/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",
@@ -87,8 +87,29 @@ export default function ElectricalControlPanelDesignPage() {
           "worstRating": "1"
         }
         },
-        "description": "Bespoke electrical control panels, PLC enclosures, motor control centres (MCC), and automated control systems engineered and manufactured in the UK.",
+        "description": "Bespoke electrical control panels, BS EN 61439 Form 4 switchboards, PLC enclosures, and motor control centres (MCC) engineered and manufactured in the UK within 4 to 6 weeks.",
         "areaServed": ["United Kingdom", "Europe", "Middle East", "Worldwide"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can MASK Control Systems build a BS EN 61439 Form 4 switchboard within six weeks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Standard bespoke PLC and MCC cabinets are built in 3 to 4 weeks, and type-tested BS EN 61439-2 Form 4 Type 2, Type 6, or Type 7 commercial and industrial switchboards are engineered, wired, and FAT-tested in our Cullompton, Devon workshop within 4 to 6 weeks depending on switchgear lead times."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What documentation and testing come with bespoke UK electrical control panels?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every panel includes full EPLAN or AutoCAD electrical schematics, busbar torque logs, cable schedules, ferrule numbering, BS 7671 / EN 60204-1 insulation and continuity certificates, and a witnessed 100% Factory Acceptance Test (FAT) prior to UK dispatch."
+            }
+          }
+        ]
       }
     ]
   };
@@ -128,18 +149,18 @@ export default function ElectricalControlPanelDesignPage() {
               {/* Status Pill */}
               <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-slate-300 backdrop-blur-md">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#6DA7BF] shadow-[0_0_10px_#6DA7BF] animate-pulse" />
-                <span>UK Panel Workshop • BS 7671 & EN 60204 Standards</span>
+                <span>Devon UK Workshop • BS EN 61439 Form 2 &amp; Form 4 Builds</span>
               </div>
 
               {/* Main Headline */}
               <h1 className="text-3xl sm:text-5xl lg:text-[48px] font-extrabold text-white leading-[1.15] tracking-tight">
-                Custom Electrical Control Panel{" "}
-                <span className="text-[#6DA7BF]">Design & Manufacturing</span>
+                Bespoke Electrical Control Panel{" "}
+                <span className="text-[#6DA7BF]">Design &amp; BS EN 61439 Build UK</span>
               </h1>
 
               {/* Subheading */}
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl font-light">
-                UK-based engineers designing and building high-quality electrical control panels, PLC systems, and automation solutions for industrial applications worldwide.
+                Turnkey UK electrical control panels, MCCs, and Form 4 commercial switchboards designed, wired, and 100% FAT tested in Devon with 4 to 6 week build turnaround.
               </p>
 
               {/* Quick Trust Highlights */}
@@ -148,19 +169,19 @@ export default function ElectricalControlPanelDesignPage() {
                   <div className="w-5 h-5 rounded-full bg-[#6DA7BF]/20 flex items-center justify-center shrink-0">
                     <Check className="w-3.5 h-3.5 text-[#6DA7BF]" />
                   </div>
-                  <span>Fully Bespoke Hardware & Enclosure Architecture</span>
+                  <span>BS EN 61439 Form 2, Form 4 Type 2/6/7 Builds</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-300 font-medium">
                   <div className="w-5 h-5 rounded-full bg-[#6DA7BF]/20 flex items-center justify-center shrink-0">
                     <Check className="w-3.5 h-3.5 text-[#6DA7BF]" />
                   </div>
-                  <span>Integrated PLC, HMI, VFD & Servo Drives</span>
+                  <span>Integrated PLC, HMI, VFD &amp; Servo Drives</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-300 font-medium">
                   <div className="w-5 h-5 rounded-full bg-[#6DA7BF]/20 flex items-center justify-center shrink-0">
                     <Check className="w-3.5 h-3.5 text-[#6DA7BF]" />
                   </div>
-                  <span>Complete CAD Schematics & Wiring Schedules</span>
+                  <span>4-6 Week UK Build &amp; EPLAN CAD Schematics</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-300 font-medium">
                   <div className="w-5 h-5 rounded-full bg-[#6DA7BF]/20 flex items-center justify-center shrink-0">
@@ -943,6 +964,72 @@ export default function ElectricalControlPanelDesignPage() {
               </p>
             </div>
 
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================
+          9B. BS EN 61439 FORM 4 LEAD TIMES & FAQ
+      ========================================= */}
+      <section className="py-16 px-3 sm:px-6 lg:px-8 border-b border-white/5">
+        <div className="max-w-7xl mx-auto space-y-10">
+          <div className="bg-[#0C121C] border border-[#6DA7BF]/30 rounded-3xl p-6 sm:p-10 shadow-xl space-y-6">
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-white/10 pb-6">
+              <div>
+                <span className="text-[11px] font-bold uppercase tracking-wider text-[#6DA7BF]">
+                  UK Panel Workshop Benchmarks
+                </span>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+                  BS EN 61439 Form 2 &amp; Form 4 Lead Times
+                </h2>
+              </div>
+              <Link
+                href="/blog/control-panel-forms-of-separation-bs-en-61439-guide/"
+                className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] hover:text-white transition-colors inline-flex items-center gap-1.5"
+              >
+                <span>Read BS EN 61439 Separation Guide</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="p-5 rounded-2xl bg-[#070D16] border border-white/10 space-y-2">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF]">3 to 4 Weeks</div>
+                <h3 className="text-base font-bold text-white">Bespoke PLC &amp; OEM Machine Panels</h3>
+                <p className="text-xs text-slate-400 font-light leading-relaxed">
+                  Form 1 and Form 2a/2b mild steel or 316L stainless enclosures with Siemens, Allen-Bradley, Mitsubishi, or Schneider PLCs, VFDs, and full EPLAN documentation.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-[#070D16] border border-[#6DA7BF]/40 space-y-2">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF]">4 to 6 Weeks</div>
+                <h3 className="text-base font-bold text-white">BS EN 61439 Form 4 Switchboards</h3>
+                <p className="text-xs text-slate-300 font-light leading-relaxed">
+                  Form 4 Type 2, Type 6, and Type 7 compartmentalised motor control centres (MCC) and commercial switchboards up to 1600A with copper busbar separation and witness FAT.
+                </p>
+              </div>
+              <div className="p-5 rounded-2xl bg-[#070D16] border border-white/10 space-y-2">
+                <div className="text-xs font-bold uppercase tracking-wider text-emerald-400">Rapid Retrofits</div>
+                <h3 className="text-base font-bold text-white">Backplate Swaps &amp; Weekend Cutovers</h3>
+                <p className="text-xs text-slate-400 font-light leading-relaxed">
+                  Pre-wired replacement backplates built and FAT-tested in Devon for same-weekend drop-in upgrades, cutting site downtime on critical UK production lines.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="bg-[#0C121C] border border-white/10 rounded-2xl p-6 space-y-2">
+              <h3 className="text-base font-bold text-white">Can MASK Control Systems build a BS EN 61439 Form 4 switchboard within six weeks?</h3>
+              <p className="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
+                Yes. Because schematic engineering, busbar fabrication, wiring, and 100% FAT take place under one roof at our Cullompton, Devon workshop, we routinely deliver bespoke BS EN 61439-2 Form 4 Type 2, Type 6, and Type 7 commercial switchboards and MCCs within 4 to 6 weeks.
+              </p>
+            </div>
+            <div className="bg-[#0C121C] border border-white/10 rounded-2xl p-6 space-y-2">
+              <h3 className="text-base font-bold text-white">What documentation and test certificates are delivered with each panel?</h3>
+              <p className="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
+                Every control cabinet ships with EPLAN or AutoCAD schematics, terminal and ferrule schedules, I/O allocation lists, thermal calculations, BS 7671 / EN 60204-1 insulation and earth continuity test sheets, and signed FAT verification records.
+              </p>
+            </div>
           </div>
         </div>
       </section>

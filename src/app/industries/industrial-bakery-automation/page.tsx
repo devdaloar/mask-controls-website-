@@ -37,14 +37,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Industrial Bakery Automation: UK Control Systems',
-  description: 'Bespoke UK industrial bakery control panels, multi-zone tunnel oven PID control, proofer humidity automation, and EN 1672-2 hygienic dough mixing systems.',
+  title: 'UK Bakery Automation & Thyristor Oven Control Panels',
+  description: 'Bespoke UK bakery automation, multi-zone thyristor oven PID panels, spiral proofer climate control & EN 1672-2 hygienic dough mixing systems.',
   alternates: {
     canonical: 'https://maskcontrols.com/industries/industrial-bakery-automation/',
   },
   openGraph: {
-    title: 'Industrial Bakery Automation: UK Control Systems',
-    description: 'Bespoke UK industrial bakery control panels, multi-zone tunnel oven PID control, proofer humidity automation, and EN 1672-2 hygienic dough mixing systems.',
+    title: 'UK Bakery Automation & Thyristor Oven Control Panels',
+    description: 'Bespoke UK bakery automation, multi-zone thyristor oven PID panels, spiral proofer climate control & EN 1672-2 hygienic dough mixing systems.',
     url: 'https://maskcontrols.com/industries/industrial-bakery-automation/',
     siteName: 'MASK Control Systems Ltd',
     locale: 'en_GB',
@@ -60,8 +60,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Industrial Bakery Automation: UK Control Systems',
-    description: 'Bespoke UK industrial bakery control panels, multi-zone tunnel oven PID control, proofer humidity automation, and EN 1672-2 hygienic dough mixing systems.',
+    title: 'UK Bakery Automation & Thyristor Oven Control Panels',
+    description: 'Bespoke UK bakery automation, multi-zone thyristor oven PID panels, spiral proofer climate control & EN 1672-2 hygienic dough mixing systems.',
     images: ['https://maskcontrols.com/images/industrial-bakery-automation.jpg'],
   },
 };
@@ -205,11 +205,14 @@ export default function IndustrialBakeryAutomationPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
               <div className="lg:col-span-7 space-y-6">
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight leading-[1.15]">
-                  Industrial Bakery &amp; Confectionery Automation: Multi-Zone Tunnel Ovens, Proofer Climate &amp; Continuous Mixing Control Panels
+                  UK Bakery Automation: Thyristor Oven Panels, Proofer Climate &amp; Continuous Mixing Control
                 </h1>
 
                 <p className="text-lg sm:text-xl text-slate-300 font-light leading-relaxed">
-                  Engineered for UK high-speed plant bakeries, biscuit manufacturers, and artisan confectionery producers. MASK Control Systems Ltd delivers turnkey industrial control panels, continuous dough mixing automation, precision proofer psychrometrics, and multi-zone tunnel oven burners that eliminate waste and accelerate line speed.
+                  Engineered for UK plant bakeries, biscuit lines, and industrial confectionery sites. MASK Control Systems Ltd builds bespoke{" "}
+                  <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline underline-offset-4 hover:text-white">
+                    BS EN 61439 electrical control panels
+                  </Link>, SCR thyristor power units for electric tunnel ovens, continuous dough mixing automation, and ISA-88 recipe systems.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -361,12 +364,12 @@ export default function IndustrialBakeryAutomationPage() {
                 <div className="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
                   <Flame className="w-6 h-6" />
                 </div>
-                <h3 className="text-lg font-bold text-white">Multi-Zone Gas &amp; Electric Tunnel Ovens</h3>
+                <h3 className="text-lg font-bold text-white">Thyristor Power Units &amp; Multi-Zone Tunnel Ovens</h3>
                 <p className="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
-                  Independent top and bottom burner modulation across 3 to 8 thermal zones. Integrates wire mesh belt VFD speed coordination, exhaust moisture damper modulation, BS EN 746-2 burner management, and automated optical crumb color pyrometry.
+                  Precision SCR thyristor power controller panels (zero-cross and phase-angle firing for electric and hybrid ovens) plus independent gas burner PID modulation across 3 to 8 zones, belt VFD coordination, and BS EN 746-2 combustion safety.
                 </p>
                 <div className="pt-2 text-xs text-amber-400 font-semibold flex items-center gap-1">
-                  <span>Dynamic Thermal Profiling &amp; Gas Savings</span>
+                  <span>SCR Thyristor PID &amp; 12-22% Energy Reduction</span>
                 </div>
               </div>
 

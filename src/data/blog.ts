@@ -267,7 +267,7 @@ export const blogPosts: BlogPost[] = [
     },
     readTime: "14 min read",
     image: "/images/hygienic-ip69k-control-panel-design.jpg",
-    excerpt: "Operating electrical enclosures in high-care food and beverage environments requires strict compliance with EHEDG and BS EN 1672-2. Explore the technical differences between IP66 and IP69K ratings, sloped-roof 30-degree geometries, blue silicone food-contact gaskets, hygienic cable entry, and closed-loop thermal calculation.",
+    excerpt: "Does a washdown food line need IP69K or is IP66 enough? Compare 100 bar 80°C resistance, 316L stainless fabrication, 30-degree sloped roofs, blue silicone gaskets, and closed-loop thermal calculation under EHEDG & BS EN 1672-2.",
     featured: false,
     tags: ["Hygienic Design", "IP69K Washdown", "Food & Beverage", "EHEDG Standards", "Control Panel Design", "UK Manufacturing"]
   },
@@ -303,7 +303,7 @@ export const blogPosts: BlogPost[] = [
     },
     readTime: "12 min read",
     image: "/images/legacy-plc-migration-guide.jpg",
-    excerpt: "Operating obsolete PLCs exposes manufacturing facilities to catastrophic line stoppages and exorbitant grey-market spare costs. Discover how our engineering team executes seamless, phased PLC migrations across Siemens, Allen-Bradley, and Omron systems without shutting down plant operations.",
+    excerpt: "Migrate obsolete Siemens S5/S7-300, Allen-Bradley SLC 500 & Omron PLCs with zero unplanned downtime. Compare cutover timelines, weekend swaps, 6-14 month ROI payback, and pre-wired backplate upgrades.",
     featured: false,
     tags: ["PLC Migration", "Legacy Upgrades", "Siemens S7-1500", "Allen-Bradley", "Obsolescence Management", "UK Manufacturing"]
   },

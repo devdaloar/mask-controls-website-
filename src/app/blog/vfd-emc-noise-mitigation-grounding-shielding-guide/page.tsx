@@ -26,14 +26,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'VFD EMC Noise & Grounding Guide: UK BS EN 61800-3',
-  description: 'UK engineering guide to VFD EMC noise mitigation. Learn 360° shield grounding, line chokes, du/dt filters, and panel layout under BS EN 61800-3 standards.',
+  title: 'VFD EMC Noise & Grounding Checklist: UK BS EN 61800-3',
+  description: 'Eliminate VFD EMI & fieldbus faults to BS EN 61800-3. 360° brass EMC glands, <0.05Ω earth bonding, du/dt chokes & four-zone UK panel design rules.',
   alternates: {
     canonical: 'https://maskcontrols.com/blog/vfd-emc-noise-mitigation-grounding-shielding-guide/',
   },
   openGraph: {
-    title: 'VFD EMC Noise & Grounding Guide: UK BS EN 61800-3',
-    description: 'UK engineering guide to VFD EMC noise mitigation. Learn 360° shield grounding, line chokes, du/dt filters, and panel layout under BS EN 61800-3 standards.',
+    title: 'VFD EMC Noise & Grounding Checklist: UK BS EN 61800-3',
+    description: 'Eliminate VFD EMI & fieldbus faults to BS EN 61800-3. 360° brass EMC glands, <0.05Ω earth bonding, du/dt chokes & four-zone UK panel design rules.',
     url: 'https://maskcontrols.com/blog/vfd-emc-noise-mitigation-grounding-shielding-guide/',
     siteName: 'MASK Control Systems Ltd',
     locale: 'en_GB',
@@ -51,8 +51,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'VFD EMC Noise & Grounding Guide: UK BS EN 61800-3',
-    description: 'UK engineering guide to VFD EMC noise mitigation. Learn 360° shield grounding, line chokes, du/dt filters, and panel layout under BS EN 61800-3 standards.',
+    title: 'VFD EMC Noise & Grounding Checklist: UK BS EN 61800-3',
+    description: 'Eliminate VFD EMI & fieldbus faults to BS EN 61800-3. 360° brass EMC glands, <0.05Ω earth bonding, du/dt chokes & four-zone UK panel design rules.',
     images: ['https://maskcontrols.com/images/vfd-emc-noise-mitigation-grounding-shielding-guide.jpg'],
   },
 };
@@ -162,17 +162,6 @@ export default function VfdEmcNoiseMitigationGuidePage() {
       />
 
       <main className="min-h-screen bg-[#070D16] text-slate-200">
-        
-        {/* Breadcrumb Navigation */}
-        <nav aria-label="Breadcrumb" className="border-b border-white/10 bg-[#0C121C]/60 backdrop-blur-md sticky top-0 z-30">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center gap-2 text-xs text-slate-400">
-            <Link href="/" className="hover:text-[#6DA7BF] transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <Link href="/blog/" className="hover:text-[#6DA7BF] transition-colors">Blog</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <span className="text-white font-medium truncate">VFD EMC Noise &amp; Grounding</span>
-          </div>
-        </nav>
 
         {/* Hero Article Header */}
         <section className="relative pt-12 pb-14 border-b border-white/10 bg-gradient-to-b from-[#0C121C] via-[#070D16] to-[#070D16] overflow-hidden">
@@ -288,11 +277,19 @@ export default function VfdEmcNoiseMitigationGuidePage() {
               </div>
             </div>
 
-            <div className="p-4 rounded-xl bg-white/5 border border-white/10 flex items-start gap-3">
+            <div className="p-4 rounded-xl bg-white/5 border border-white/10 flex items-start gap-3 mb-4">
               <ShieldAlert className="w-5 h-5 text-[#6DA7BF] shrink-0 mt-0.5" />
               <p className="text-xs text-slate-300 font-light leading-relaxed">
                 <strong className="text-white">UK Statutory Requirement:</strong> Under the Electromagnetic Compatibility Regulations 2016 (UK Statutory Instrument 2016 No. 1091), industrial machines placed on the market in Great Britain must not generate excessive electromagnetic disturbance and must possess adequate internal immunity. Non-compliant control panels can be prohibited from operation by the Health and Safety Executive (HSE).
               </p>
+            </div>
+
+            <div className="p-4 rounded-xl bg-white/[0.04] border border-[#6DA7BF]/30 text-xs text-slate-300 leading-relaxed">
+              <strong className="text-white">Need Noise-Immune UK Panel Engineering?</strong> <strong className="text-[#6DA7BF]">MASK Control Systems Ltd (Devon, UK)</strong> builds four-zone segregated VFD motor control panels on unpainted galvanised backplates with full{" "}
+              <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
+                BS EN 61439 &amp; BS EN 61800-3 electrical control panel verification
+              </Link>{" "}
+              and UKCA conformity files.
             </div>
           </div>
 

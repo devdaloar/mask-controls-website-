@@ -39,14 +39,14 @@ import {
 import { industriesList } from "@/data/navigation";
 
 export const metadata: Metadata = {
-  title: "Schneider Electric PLC Programming & Modicon Systems",
-  description: "Expert Schneider Electric Modicon M221, M241, M251, M262 & M580 PLC programming, EcoStruxure automation and legacy migrations across the UK.",
+  title: "Schneider Modicon PLC Programming & Migration | UK",
+  description: "UK Schneider Modicon M221, M241, M262, M340 & M580 PLC specialists. EcoStruxure programming, WIMES AMP8 water panels & Quantum/TSX upgrades.",
   alternates: {
     canonical: "https://maskcontrols.com/schneider-electric-plc/"
   },
   openGraph: {
-    title: "Schneider Electric PLC Programming & Modicon Systems",
-    description: "Expert Schneider Electric Modicon M221, M241, M251, M262 & M580 PLC programming, EcoStruxure automation and legacy migrations across the UK.",
+    title: "Schneider Modicon PLC Programming & Migration | UK",
+    description: "UK Schneider Modicon M221, M241, M262, M340 & M580 PLC specialists. EcoStruxure programming, WIMES AMP8 water panels & Quantum/TSX upgrades.",
     url: "https://maskcontrols.com/schneider-electric-plc/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",
@@ -158,6 +158,14 @@ export default function SchneiderElectricPlcPage() {
               "@type": "Answer",
               "text": "Our engineering headquarters and panel manufacturing facility are located in Cullompton, Devon. We provide rapid nationwide on-site support across England, Scotland, Wales, and international commissioning worldwide."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you build Schneider Modicon M340 and M580 panels to UK water WIMES AMP8 specifications?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. MASK Control Systems Ltd engineers Form 4 Type 2/6/7 MCC panels and hot-standby Modicon M580 ePAC systems compliant with UK water utility WIMES 3.01 standards for AMP8 pumping, chemical dosing, and treatment upgrades."
+            }
           }
         ]
       }
@@ -268,8 +276,8 @@ export default function SchneiderElectricPlcPage() {
 
   const applications = [
     {
-      title: "Water & Wastewater Management",
-      desc: "Pumping station automation, chemical dosing, flow monitoring, and telemetry with Modicon M340 and M580 ePACs."
+      title: "UK Water & WIMES AMP8 Utilities",
+      desc: "WIMES-aligned Form 4 pumping station MCCs, chemical dosing, reservoir telemetry, and hot-standby Modicon M340 and M580 ePACs."
     },
     {
       title: "Food, Beverage & FMCG",
@@ -379,6 +387,10 @@ export default function SchneiderElectricPlcPage() {
     {
       q: "Where do you provide Schneider Electric PLC engineering support?",
       a: "Our engineering headquarters and panel manufacturing facility are located in Cullompton, Devon. We provide rapid nationwide on-site support across England, Scotland, Wales, and international commissioning worldwide."
+    },
+    {
+      q: "Do you build Schneider Modicon M340 and M580 panels to UK water WIMES AMP8 specifications?",
+      a: "Yes. MASK Control Systems Ltd engineers Form 4 Type 2/6/7 MCC panels and hot-standby Modicon M580 ePAC systems compliant with UK water utility WIMES 3.01 standards for AMP8 pumping, chemical dosing, and treatment upgrades."
     }
   ];
 
@@ -807,7 +819,10 @@ export default function SchneiderElectricPlcPage() {
                   Why Choose MASK Control Systems for Your Schneider PLC Projects
                 </h2>
                 <p className="text-slate-300 text-xs sm:text-sm leading-relaxed font-light">
-                  We are not just programmers; we are turnkey control systems engineers with our own dedicated panel manufacturing facility in Cullompton, Devon. We design, build, test, and commission complete systems with absolute accountability.
+                  We are not just programmers; we are turnkey control systems engineers with our own dedicated panel manufacturing facility in Cullompton, Devon. We design, build, test, and commission complete systems with absolute accountability, backed by our{" "}
+                  <Link href="/blog/legacy-plc-migration-strategy-guide/" className="text-[#6DA7BF] underline underline-offset-2 hover:text-white">
+                    non-disruptive legacy PLC migration methodology
+                  </Link>.
                 </p>
 
                 <div className="space-y-3">

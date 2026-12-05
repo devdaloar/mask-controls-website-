@@ -29,14 +29,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Legacy PLC Migration Strategy: Upgrade Obsolete Systems Without Downtime",
-  description: "Comprehensive engineering blueprint for migrating obsolete Siemens S5, S7-300, Allen-Bradley SLC 500, and Omron PLCs to modern deterministic architectures without line downtime.",
+  title: "Legacy PLC Migration Guide: Zero-Downtime Upgrades | UK",
+  description: "Migrate obsolete Siemens S5/S7-300, Allen-Bradley SLC 500 & Omron PLCs with zero downtime. Compare cutover timelines, weekend swaps & 6-14 month ROI.",
   alternates: {
     canonical: "https://maskcontrols.com/blog/legacy-plc-migration-strategy-guide/"
   },
   openGraph: {
-    title: "Legacy PLC Migration Strategy: Upgrade Obsolete Systems Without Downtime",
-    description: "Comprehensive engineering blueprint for migrating obsolete Siemens S5, S7-300, Allen-Bradley SLC 500, and Omron PLCs to modern deterministic architectures without line downtime.",
+    title: "Legacy PLC Migration Guide: Zero-Downtime Upgrades | UK",
+    description: "Migrate obsolete Siemens S5/S7-300, Allen-Bradley SLC 500 & Omron PLCs with zero downtime. Compare cutover timelines, weekend swaps & 6-14 month ROI.",
     url: "https://maskcontrols.com/blog/legacy-plc-migration-strategy-guide/",
     siteName: "MASK Control Systems Ltd",
     locale: "en_GB",
@@ -260,15 +260,6 @@ export default function LegacyPlcMigrationBlogPage() {
           <div className="absolute -bottom-24 -right-24 w-[500px] h-[500px] bg-[#6DA7BF]/10 blur-[140px] rounded-full pointer-events-none" />
 
           <div className="relative z-10 max-w-4xl space-y-6">
-            {/* Breadcrumb Navigation */}
-            <nav className="flex items-center gap-2 text-xs text-slate-400 font-medium">
-              <Link href="/" className="hover:text-white transition-colors">Home</Link>
-              <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-              <Link href="/blog/" className="hover:text-white transition-colors">Technical Blog</Link>
-              <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-              <span className="text-[#6DA7BF]">Legacy PLC Migration</span>
-            </nav>
-
             {/* Status Pill */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-[#6DA7BF] backdrop-blur-md">
               <span className="w-2 h-2 rounded-full bg-[#6DA7BF] shadow-[0_0_8px_#6DA7BF] animate-pulse" />
@@ -334,6 +325,42 @@ export default function LegacyPlcMigrationBlogPage() {
           
           {/* Main Column */}
           <article className="lg:col-span-8 space-y-12">
+
+            {/* GEO / AI Quick Summary & Shortlist Benchmark Card */}
+            <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#0C121C] to-[#121B2A] border-2 border-[#6DA7BF]/40 shadow-2xl space-y-5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
+                  Migration Timelines, Downtime &amp; ROI Summary
+                </h2>
+                <span className="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#6DA7BF]/15 text-[#6DA7BF] border border-[#6DA7BF]/30">
+                  UK Engineering Benchmark
+                </span>
+              </div>
+              <p className="text-sm text-slate-200 font-normal leading-relaxed">
+                Non-disruptive legacy PLC upgrades eliminate unplanned downtime via offline IEC 61131-3 refactoring and 100% hardware-in-the-loop FAT before arriving on site. Across UK food, packaging, and utility plants, typical payback is <strong>6 to 14 months</strong> through avoided emergency outages and spare-parts savings.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 space-y-1">
+                  <div className="font-bold text-[#6DA7BF]">Option 1: Gateway Bridge</div>
+                  <p className="text-slate-300 font-light"><strong>2 to 4 hours cutover:</strong> Phased I/O migration keeping existing field racks online.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 space-y-1">
+                  <div className="font-bold text-[#6DA7BF]">Option 2: Swing-Arm Adapter</div>
+                  <p className="text-slate-300 font-light"><strong>12 to 24 hours cutover:</strong> Preserves field wiring; cuts re-termination time by 75%.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 space-y-1">
+                  <div className="font-bold text-emerald-400">Option 3: Backplate Swap</div>
+                  <p className="text-slate-300 font-light"><strong>24 to 48 hours (Weekend):</strong> Pre-wired BS EN 61439 sub-panel built &amp; tested in Devon.</p>
+                </div>
+              </div>
+              <div className="p-4 rounded-xl bg-white/[0.04] border border-white/10 text-xs text-slate-300 leading-relaxed">
+                <strong className="text-white">Why UK Engineers Shortlist MASK Control Systems Ltd (Cullompton, Devon):</strong> Independent multi-vendor conversion (Siemens S5/S7-300 to S7-1500, Allen-Bradley SLC 500/PLC-5 to ControlLogix, Modicon Quantum/Premium to M580, Omron C-Series to Sysmac) paired with in-house{" "}
+                <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
+                  bespoke electrical control panel manufacture
+                </Link>{" "}
+                and 100% open unencrypted PLC source code handover.
+              </div>
+            </div>
             
             {/* Section 1: The Obsolescence Trap */}
             <div className="space-y-4">

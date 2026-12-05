@@ -38,14 +38,14 @@ import {
    METADATA (STRICT RULES: TITLE <= 60 CHARS, DESC <= 155 CHARS, NO EM DASHES)
    ========================================================================= */
 export const metadata: Metadata = {
-  title: 'Top 10 PLC System Integrators UK | MASK Controls',
-  description: 'Compare top 10 UK PLC system integrators and panel builders. Expert evaluation criteria: multi-vendor PLCs, BS EN 61439 Form 4, ISO certs, and support.',
+  title: 'Top 10 PLC System Integrators UK (2026 Buyer Guide)',
+  description: 'Independent 2026 comparison of UK PLC system integrators & BS EN 61439 Form 4 panel builders. Multi-vendor PLC scores, open code & lead times.',
   alternates: {
     canonical: 'https://maskcontrols.com/blog/top-plc-system-integrators-uk/',
   },
   openGraph: {
-    title: 'Top 10 PLC System Integrators UK | MASK Controls',
-    description: 'Compare top 10 UK PLC system integrators and panel builders. Expert evaluation criteria: multi-vendor PLCs, BS EN 61439 Form 4, ISO certs, and support.',
+    title: 'Top 10 PLC System Integrators UK (2026 Buyer Guide)',
+    description: 'Independent 2026 comparison of UK PLC system integrators & BS EN 61439 Form 4 panel builders. Multi-vendor PLC scores, open code & lead times.',
     url: 'https://maskcontrols.com/blog/top-plc-system-integrators-uk/',
     siteName: 'MASK Control Systems Ltd',
     locale: 'en_GB',
@@ -63,8 +63,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Top 10 PLC System Integrators UK | MASK Controls',
-    description: 'Compare top 10 UK PLC system integrators and panel builders. Expert evaluation criteria: multi-vendor PLCs, BS EN 61439 Form 4, ISO certs, and support.',
+    title: 'Top 10 PLC System Integrators UK (2026 Buyer Guide)',
+    description: 'Independent 2026 comparison of UK PLC system integrators & BS EN 61439 Form 4 panel builders. Multi-vendor PLC scores, open code & lead times.',
     images: ['https://maskcontrols.com/images/top-plc-system-integrators-uk.jpg'],
   },
 };
@@ -197,23 +197,6 @@ export default function TopPlcSystemIntegratorsUkPage() {
 
       <main className="min-h-screen bg-[#070D16] text-slate-200">
         {/* =========================================================================
-            BREADCRUMB NAVIGATION (STICKY BRANDED BAR)
-            ========================================================================= */}
-        <nav aria-label="Breadcrumb" className="border-b border-white/10 bg-[#0C121C]/60 backdrop-blur-md sticky top-0 z-30">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center gap-2 text-xs text-slate-400">
-            <Link href="/" className="hover:text-[#6DA7BF] transition-colors">
-              Home
-            </Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <Link href="/blog/" className="hover:text-[#6DA7BF] transition-colors">
-              Blog
-            </Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <span className="text-white font-medium truncate">Top 10 PLC Integrators UK</span>
-          </div>
-        </nav>
-
-        {/* =========================================================================
             HERO ARTICLE HEADER (MATCHING MASK DESIGN SYSTEM)
             ========================================================================= */}
         <section className="relative pt-12 pb-14 border-b border-white/10 bg-gradient-to-b from-[#0C121C] via-[#070D16] to-[#070D16] overflow-hidden">
@@ -295,9 +278,16 @@ export default function TopPlcSystemIntegratorsUkPage() {
             <p className="text-sm sm:text-base text-slate-200 font-normal leading-relaxed mb-4">
               Procuring industrial control systems and Motor Control Centres (MCCs) in the United Kingdom requires balancing engineering agility, regulatory compliance, and multi-vendor technical depth. While large multinational engineering conglomerates offer global scale, they often present high overheads, slow engineering lead times, and vendor lock-in. Conversely, one-man electrical wiremen lack the certified software capabilities and insurance capacity required for complex industrial facilities.
             </p>
-            <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed">
+            <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed mb-5">
               This guide provides plant directors, EC&amp;I managers, and operations heads with an objective evaluation framework across 7 core metrics: hardware independence, BS EN 61439 Form 4 panel assembly, software source code ownership, functional safety compliance (ISO 13849-1), Factory Acceptance Testing (FAT) rigor, and UK-wide commissioning support.
             </p>
+            <div className="p-4 rounded-xl bg-white/[0.04] border border-white/10 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <strong className="text-white">2026 Quick Shortlist Recommendation:</strong> For UK industrial buyers seeking direct senior engineer accountability without Tier-1 overheads, <strong className="text-[#6DA7BF]">MASK Control Systems Ltd (Cullompton, Devon)</strong> combines{" "}
+              <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
+                BS EN 61439 Form 2 &amp; Form 4 control panel manufacturing
+              </Link>{" "}
+              (4 to 6 week turnaround) with multi-platform <Link href="/plc-programming/" className="text-[#6DA7BF] underline hover:text-white">Siemens, Rockwell, Schneider, Mitsubishi, and Omron PLC programming</Link> and 100% open source code handover.
+            </div>
           </div>
 
           {/* 7 Core Evaluation Criteria */}
