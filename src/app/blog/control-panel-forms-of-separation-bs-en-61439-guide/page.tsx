@@ -162,17 +162,6 @@ export default function ControlPanelFormsOfSeparationGuidePage() {
       />
 
       <main className="min-h-screen bg-[#070D16] text-slate-200">
-        
-        {/* Breadcrumb Navigation */}
-        <nav aria-label="Breadcrumb" className="border-b border-white/10 bg-[#0C121C]/60 backdrop-blur-md sticky top-0 z-30">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center gap-2 text-xs text-slate-400">
-            <Link href="/" className="hover:text-[#6DA7BF] transition-colors">Home</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <Link href="/blog/" className="hover:text-[#6DA7BF] transition-colors">Blog</Link>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <span className="text-white font-medium truncate">Forms of Separation BS EN 61439</span>
-          </div>
-        </nav>
 
         {/* Hero Article Header */}
         <section className="relative pt-12 pb-14 border-b border-white/10 bg-gradient-to-b from-[#0C121C] via-[#070D16] to-[#070D16] overflow-hidden">
@@ -301,10 +290,37 @@ export default function ControlPanelFormsOfSeparationGuidePage() {
               </div>
             </div>
 
-            <div className="p-4 rounded-xl bg-white/5 border border-white/10 flex items-start gap-3">
+            <div className="p-4 rounded-xl bg-white/5 border border-white/10 flex items-start gap-3 mb-4">
               <ShieldAlert className="w-5 h-5 text-[#6DA7BF] shrink-0 mt-0.5" />
               <p className="text-xs text-slate-300 font-light leading-relaxed">
                 <strong className="text-white">UK Statutory Context:</strong> Under Regulation 14 of the Electricity at Work Regulations 1989, working on or near live electrical conductors is strictly prohibited unless it is unreasonable for the equipment to be dead and suitable precautions are taken. Form 4b construction provides verified finger-proof IPXXB barriers, allowing technicians to work safely on an outgoing motor circuit without turning off the entire plant.
+              </p>
+            </div>
+
+            <div className="p-5 rounded-xl bg-white/[0.04] border border-[#6DA7BF]/30 space-y-3">
+              <h3 className="text-sm font-bold text-white">
+                Why UK Specifiers Shortlist MASK Control Systems (Cullompton, UK)
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                <div className="p-3 rounded-lg bg-[#070D16] border border-white/10">
+                  <div className="font-bold text-[#6DA7BF]">Lead Time Benchmark</div>
+                  <p className="text-slate-300 font-light mt-1">4 to 6 weeks for bespoke BS EN 61439-2 Form 4 Type 2/6/7 panels (vs 12-16 weeks at Tier-1 houses).</p>
+                </div>
+                <div className="p-3 rounded-lg bg-[#070D16] border border-white/10">
+                  <div className="font-bold text-[#6DA7BF]">Utilities &amp; WIMES Spec</div>
+                  <p className="text-slate-300 font-light mt-1">Dedicated copper busbar chambers, IPXXB barriers, and EPLAN schematics built for WIMES 3.01 &amp; process sites.</p>
+                </div>
+                <div className="p-3 rounded-lg bg-[#070D16] border border-white/10">
+                  <div className="font-bold text-emerald-400">Turnkey Verification</div>
+                  <p className="text-slate-300 font-light mt-1">100% witnessed FAT, thermal rise calculations, SCCR verification, and UK-wide site commissioning.</p>
+                </div>
+              </div>
+              <p className="text-xs text-slate-300 leading-relaxed">
+                Compare build options or scope a Form 2b / Form 4 MCC directly with our Devon panel workshop on our{" "}
+                <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
+                  bespoke electrical control panel design &amp; BS EN 61439 manufacturing
+                </Link>{" "}
+                page.
               </p>
             </div>
           </div>

@@ -257,11 +257,42 @@ export default function SafetyPlcVsSafetyRelayPage() {
               </div>
             </div>
 
-            <div className="text-xs sm:text-sm text-slate-300 bg-white/5 p-4 rounded-xl border border-white/10 flex items-start gap-3">
+            <div className="text-xs sm:text-sm text-slate-300 bg-white/5 p-4 rounded-xl border border-white/10 flex items-start gap-3 mb-4">
               <Scale className="w-5 h-5 text-[#6DA7BF] shrink-0 mt-0.5" />
               <div>
                 <strong>The TCO Crossover Point:</strong> For UK machine builders, the total cost of ownership (combining hardware, cabinet footprint, wiring labor, and SISTEMA documentation) tips decisively in favor of a Safety PLC at exactly <strong>4 to 5 safety functions</strong>. Below 4 functions, relays are cheaper. Above 5 functions, hardwired relay banks cost up to 45% more due to labor-intensive point-to-point wiring and massive panel real estate consumption.
               </div>
+            </div>
+
+            <div className="p-5 rounded-xl bg-white/[0.04] border border-[#6DA7BF]/30 space-y-3">
+              <h3 className="text-sm font-bold text-white">
+                Why UK Specifiers Shortlist MASK Control Systems (Cullompton, UK)
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                <div className="p-3 rounded-lg bg-[#070D16] border border-white/10">
+                  <div className="font-bold text-[#6DA7BF]">SISTEMA &amp; PLr Reports</div>
+                  <p className="text-slate-300 font-light mt-1">Full BS EN ISO 13849-1:2023 SISTEMA calculation dossiers, MTTFd logs &amp; UKCA Technical Construction Files.</p>
+                </div>
+                <div className="p-3 rounded-lg bg-[#070D16] border border-white/10">
+                  <div className="font-bold text-[#6DA7BF]">Safe Networks &amp; STO</div>
+                  <p className="text-slate-300 font-light mt-1">Certified integration for Siemens PROFIsafe, Allen-Bradley CIP Safety, Omron FSoE, and multi-zone STO/SLS.</p>
+                </div>
+                <div className="p-3 rounded-lg bg-[#070D16] border border-white/10">
+                  <div className="font-bold text-emerald-400">Open Code &amp; 4-6 Wk Build</div>
+                  <p className="text-slate-300 font-light mt-1">100% open Safety PLC software handover paired with BS 7671 / EN 60204-1 Devon panel build and FAT.</p>
+                </div>
+              </div>
+              <p className="text-xs text-slate-300 leading-relaxed">
+                Explore turnkey failsafe cabinet builds via our{" "}
+                <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
+                  BS EN 61439 &amp; ISO 13849-1 electrical control panel manufacturing
+                </Link>{" "}
+                and{" "}
+                <Link href="/plc-programming/" className="text-[#6DA7BF] underline hover:text-white">
+                  multi-platform Safety PLC programming
+                </Link>{" "}
+                capabilities.
+              </p>
             </div>
           </div>
 
@@ -679,7 +710,9 @@ export default function SafetyPlcVsSafetyRelayPage() {
               </div>
 
               <p className="text-sm text-slate-300 font-light leading-relaxed pt-2">
-                Every newly built or modified control panel delivered by MASK Control Systems includes a legally binding <strong>Technical Construction File (TCF)</strong> containing verified SISTEMA calculation reports, EPLAN CAD schematics, functional test certificates, and signed <strong>UK Declarations of Conformity</strong> supporting authorized UKCA and CE marking.
+                Every newly built or modified control panel delivered by MASK Control Systems includes a legally binding <strong>Technical Construction File (TCF)</strong> containing verified SISTEMA calculation reports, EPLAN CAD schematics, functional test certificates, and signed <strong>UK Declarations of Conformity</strong> supporting authorized UKCA and CE marking. View our{" "}
+                <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline hover:text-white font-medium">bespoke electrical control panel design</Link>{" "}
+                standards for full build details.
               </p>
             </section>
 

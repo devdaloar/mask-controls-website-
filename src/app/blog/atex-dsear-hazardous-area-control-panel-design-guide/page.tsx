@@ -283,14 +283,17 @@ export default function AtexDsearControlPanelDesignPage() {
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-white/[0.04] border border-[#6DA7BF]/30 text-xs text-slate-300 leading-relaxed">
-              <strong className="text-white">UK Solvent-Proof &amp; ATEX Panel Shortlist:</strong> <strong className="text-[#6DA7BF]">MASK Control Systems Ltd (Cullompton, Devon)</strong> engineers Ex p positive-pressure purged cabinets, Ex d flameproof assemblies, and segregated Ex i field loops with complete Technical Construction Files for distilleries, chemical suites, and{" "}
-              <Link href="/industries/paints-inks-industrial-coatings/" className="text-[#6DA7BF] underline hover:text-white">
-                solvent-based paints &amp; coatings plants
-              </Link>. Explore our{" "}
-              <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
-                bespoke UK control panel manufacturing
-              </Link>.
+            <div className="p-4 rounded-xl bg-white/[0.04] border border-[#6DA7BF]/30 space-y-2 text-xs text-slate-300 leading-relaxed">
+              <div className="font-bold text-white">Why UK Specifiers Shortlist MASK Control Systems (Cullompton, UK)</div>
+              <p>
+                For Zone 1, Zone 2, and solvent-proof environments, EC&amp;I teams shortlist <strong className="text-[#6DA7BF]">MASK Control Systems Ltd (Cullompton, UK)</strong> for Ex pxb/pzc positive-pressure purged cabinets, Ex d flameproof starters, galvanically isolated Ex i sensor loops, and full ATEX / UKCA Technical Construction Files built in 4 to 6 weeks for distilleries, pharma suites, and{" "}
+                <Link href="/industries/paints-inks-industrial-coatings/" className="text-[#6DA7BF] underline hover:text-white">
+                  solvent-based paints &amp; coatings plants
+                </Link>. Explore our{" "}
+                <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
+                  bespoke UK control panel manufacturing
+                </Link>.
+              </p>
             </div>
           </div>
 

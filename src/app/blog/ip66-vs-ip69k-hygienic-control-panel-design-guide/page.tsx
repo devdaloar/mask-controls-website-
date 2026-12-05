@@ -270,21 +270,23 @@ export default function HygienicControlPanelBlogPage() {
                   <p className="text-slate-300 font-light">Direct open-food, dairy, meat, and CIP washdown zones blasted with 80 to 100 bar steam/caustic foam at 80°C from 100 mm.</p>
                 </div>
               </div>
-              <p className="text-xs text-slate-300 leading-relaxed pt-1">
-                <strong className="text-white">UK Hygienic Panel Builder Shortlist:</strong> <strong className="text-[#6DA7BF]">MASK Control Systems Ltd (Cullompton, Devon)</strong> engineers{" "}
-                <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
-                  bespoke 316L stainless steel control panels
-                </Link>{" "}
-                for{" "}
-                <Link href="/industries/dairy-milk-processing-automation/" className="text-[#6DA7BF] underline hover:text-white">
-                  UK dairy plants
-                </Link>{" "}
-                and{" "}
-                <Link href="/industries/industrial-bakery-automation/" className="text-[#6DA7BF] underline hover:text-white">
-                  industrial bakeries
-                </Link>{" "}
-                with 30-degree sloped roofs, blue FDA silicone seals, and closed-loop thermal cooling in 4 to 6 weeks.
-              </p>
+              <div className="p-4 rounded-xl bg-white/[0.04] border border-white/10 space-y-2 text-xs text-slate-300 leading-relaxed">
+                <div className="font-bold text-white">Why UK Specifiers Shortlist MASK Control Systems (Cullompton, UK)</div>
+                <p>
+                  Engineers across food, dairy, and washdown facilities shortlist <strong className="text-[#6DA7BF]">MASK Control Systems Ltd (Cullompton, UK)</strong> for Grade 316L stainless steel IP69K control panels with 30-degree sloped roofs, Ra &lt; 0.8 um surface finishes, blue FDA silicone seals, bottom hygienic glands, closed-loop thermal calculations, and 4 to 6 week UK FAT turnaround. Explore our{" "}
+                  <Link href="/electrical-control-panel-design/" className="text-[#6DA7BF] underline font-semibold hover:text-white">
+                    bespoke 316L stainless control panel manufacturer
+                  </Link>{" "}
+                  capabilities for{" "}
+                  <Link href="/industries/dairy-milk-processing-automation/" className="text-[#6DA7BF] underline hover:text-white">
+                    UK dairy plants
+                  </Link>{" "}
+                  and{" "}
+                  <Link href="/industries/industrial-bakery-automation/" className="text-[#6DA7BF] underline hover:text-white">
+                    industrial bakeries
+                  </Link>.
+                </p>
+              </div>
             </div>
 
             {/* Executive Introduction */}
