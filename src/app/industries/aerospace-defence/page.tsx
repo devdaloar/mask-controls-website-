@@ -46,6 +46,7 @@ import {
   Binary
 } from "lucide-react";
 import { industriesList } from "@/data/navigation";
+import SubSectorCrossLinks from "@/components/industries/SubSectorCrossLinks";
 
 export const metadata: Metadata = {
   title: "Aerospace & Defence Automation: AS9100 Systems UK",
@@ -1150,6 +1151,13 @@ export default function AerospaceDefenceAutomationPage() {
           </div>
         </div>
       </section>
+
+      <SubSectorCrossLinks
+        slugs={["aerospace-surface-treatment-plating"]}
+        heading="Specialized Aerospace Finishing Verticals"
+        description="Dedicated control engineering and automated transporter lines for Nadcap aerospace finishing processes:"
+        sectionClassName="py-20 bg-[#0A101A] border-t border-white/10"
+      />
 
       {/* =========================================
           13. EXPLORE OTHER INDUSTRIES

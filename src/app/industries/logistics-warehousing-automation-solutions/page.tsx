@@ -53,6 +53,7 @@ import {
   Route
 } from "lucide-react";
 import { industriesList } from "@/data/navigation";
+import SubSectorCrossLinks from "@/components/industries/SubSectorCrossLinks";
 
 export const metadata: Metadata = {
   title: "Logistics & Warehouse Automation: AGV & Conveyors",
@@ -1127,6 +1128,16 @@ export default function LogisticsWarehousingAutomationPage() {
               </div>
             </Link>
           </div>
+
+          <SubSectorCrossLinks
+            slugs={[
+              "corrugated-board-carton-converting",
+              "commercial-print-binding-finishing",
+              "commercial-laundry-textile-finishing",
+              "timber-processing-sawmills-kiln-drying"
+            ]}
+            startIndex={2}
+          />
         </div>
       </section>
 

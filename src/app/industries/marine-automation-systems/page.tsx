@@ -51,6 +51,7 @@ import {
   LifeBuoy
 } from "lucide-react";
 import { industriesList } from "@/data/navigation";
+import SubSectorCrossLinks from "@/components/industries/SubSectorCrossLinks";
 
 export const metadata: Metadata = {
   title: "Marine Automation Systems & Offshore Vessel Controls",
@@ -1139,6 +1140,13 @@ export default function MarineAutomationSystemsPage() {
           </div>
         </div>
       </section>
+
+      <SubSectorCrossLinks
+        slugs={["marine-winch-crane-deck-machinery"]}
+        heading="Specialized Marine &amp; Offshore Verticals"
+        description="Class-compliant deck machinery drives, active heave compensation winches, and 316L saltwater enclosures:"
+        sectionClassName="py-20 bg-[#0A101A] border-t border-white/10"
+      />
 
       {/* =========================================
           13. EXPLORE OTHER INDUSTRY SECTORS

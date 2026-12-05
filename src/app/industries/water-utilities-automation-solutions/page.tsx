@@ -50,6 +50,7 @@ import {
   Server
 } from "lucide-react";
 import { industriesList } from "@/data/navigation";
+import SubSectorCrossLinks from "@/components/industries/SubSectorCrossLinks";
 
 export const metadata: Metadata = {
   title: "Water & Utilities Automation: SCADA & Telemetry UK",
@@ -1186,6 +1187,14 @@ export default function WaterUtilitiesAutomationPage() {
               </div>
             </Link>
           </div>
+
+          <SubSectorCrossLinks
+            slugs={[
+              "industrial-wastewater-effluent-treatment",
+              "biomass-waste-to-energy-combustion"
+            ]}
+            startIndex={5}
+          />
         </div>
       </section>
 

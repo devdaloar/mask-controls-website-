@@ -195,6 +195,14 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link 
+                  href="/industries/" 
+                  className="text-xs font-semibold text-[#6DA7BF] hover:underline inline-flex items-center gap-1 mt-1"
+                >
+                  View All 42 Industries &rarr;
+                </Link>
+              </li>
             </ul>
           </div>
 

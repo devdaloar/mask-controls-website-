@@ -40,6 +40,7 @@ import {
   ArrowUpRight
 } from "lucide-react";
 import { industriesList, servicesList } from "@/data/navigation";
+import { industryMicroVerticals, microVerticalClusters } from "@/data/industry-micro-verticals";
 
 export const metadata: Metadata = {
   title: "Industrial Automation Across Manufacturing Sectors",
@@ -101,13 +102,21 @@ export default function IndustriesHubPage() {
             "worstRating": "1"
           }
         },
-        "description": "Comprehensive automation engineering, bespoke control panels, and PLC system solutions designed for high-compliance, high-precision industrial sectors.",
-        "hasPart": industriesList.map((ind) => ({
-          "@type": "Service",
-          "name": ind.title,
-          "url": `https://maskcontrols.com${ind.href}`,
-          "description": ind.description
-        }))
+        "description": "Comprehensive automation engineering, bespoke control panels, and PLC system solutions designed for 42 high-compliance, high-precision industrial sectors and micro-verticals.",
+        "hasPart": [
+          ...industriesList.map((ind) => ({
+            "@type": "Service",
+            "name": ind.title,
+            "url": `https://maskcontrols.com${ind.href}`,
+            "description": ind.description
+          })),
+          ...industryMicroVerticals.map((mv) => ({
+            "@type": "Service",
+            "name": mv.title,
+            "url": `https://maskcontrols.com${mv.href}`,
+            "description": mv.description
+          }))
+        ]
       }
     ]
   };
@@ -307,8 +316,8 @@ export default function IndustriesHubPage() {
               {/* Trust Counters */}
               <div className="mt-10 pt-8 border-t border-white/10 grid grid-cols-3 gap-4">
                 <div>
-                  <div className="text-xl sm:text-2xl font-bold text-white">7 Critical</div>
-                  <div className="text-xs text-slate-400 mt-0.5">Sectors Supported</div>
+                  <div className="text-xl sm:text-2xl font-bold text-white">42 Sectors</div>
+                  <div className="text-xs text-slate-400 mt-0.5">7 Core &amp; 35 Micro-Verticals</div>
                 </div>
                 <div>
                   <div className="text-xl sm:text-2xl font-bold text-[#6DA7BF]">100% Bespoke</div>
@@ -353,6 +362,86 @@ export default function IndustriesHubPage() {
                 </div>
               </div>
             </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* =========================================
+          3B. ALL 35 SPECIALIZED INDUSTRY MICRO-VERTICALS
+      ========================================= */}
+      <section id="micro-verticals" className="py-20 bg-[#070D16] border-b border-white/5 scroll-mt-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          <div className="max-w-3xl mx-auto text-center mb-16">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+              Complete Sector Directory
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-extrabold text-white mt-3">
+              35 Specialized Industry Micro-Verticals
+            </h2>
+            <p className="text-slate-300 text-sm sm:text-base mt-4 font-light leading-relaxed">
+              Every UK manufacturing process carries distinct electrical standards, hygiene directives, and machine safety rules. Explore all 35 dedicated vertical engineering blueprints across Phase 1 and Phase 2 below.
+            </p>
+          </div>
+
+          <div className="space-y-16">
+            {microVerticalClusters.map((clusterName) => {
+              const items = industryMicroVerticals.filter((v) => v.cluster === clusterName);
+              return (
+                <div key={clusterName} className="space-y-6">
+                  <div className="flex items-center justify-between border-b border-white/10 pb-3">
+                    <h3 className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2.5">
+                      <Layers className="w-5 h-5 text-[#6DA7BF]" />
+                      <span>{clusterName}</span>
+                    </h3>
+                    <span className="text-xs font-mono text-[#6DA7BF] bg-[#6DA7BF]/10 border border-[#6DA7BF]/20 px-2.5 py-1 rounded-full">
+                      {items.length} Verticals
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {items.map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        className="rounded-2xl bg-[#0C121C] border border-white/10 hover:border-[#6DA7BF]/50 overflow-hidden transition-all duration-300 group flex flex-col justify-between shadow-lg"
+                      >
+                        <div>
+                          <div className="relative h-44 w-full bg-[#090E16] overflow-hidden border-b border-white/10">
+                            <Image
+                              src={item.image}
+                              alt={`${item.title} - MASK Control Systems Ltd`}
+                              fill
+                              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                              className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-70" />
+                            <div className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0C121C]/85 backdrop-blur-md border border-white/10 text-[10px] font-mono font-semibold text-[#6DA7BF]">
+                              {item.badge}
+                            </div>
+                          </div>
+
+                          <div className="p-5">
+                            <h4 className="text-base sm:text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2 leading-snug">
+                              {item.title}
+                            </h4>
+                            <p className="text-xs text-slate-400 font-light leading-relaxed">
+                              {item.description}
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="px-5 pb-5 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-semibold text-[#6DA7BF]">
+                          <span>Explore Engineering Guide</span>
+                          <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
           </div>
 
         </div>
@@ -434,15 +523,24 @@ export default function IndustriesHubPage() {
                   </div>
                 </div>
 
-                <div className="mt-8 pt-6 border-t border-white/10 flex items-center justify-between">
-                  <div className="text-xs text-slate-400">Looking for a specific industry?</div>
-                  <Link 
-                    href="#sectors" 
-                    className="text-xs font-bold text-[#6DA7BF] hover:text-[#5B95AD] flex items-center gap-1 group"
-                  >
-                    <span>Browse All Sectors</span>
-                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
-                  </Link>
+                <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+                  <div className="text-xs text-slate-400">Exploring a niche manufacturing process?</div>
+                  <div className="flex items-center gap-4">
+                    <Link 
+                      href="#micro-verticals" 
+                      className="text-xs font-bold text-white hover:text-[#6DA7BF] flex items-center gap-1 group"
+                    >
+                      <span>35 Micro-Verticals</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                    </Link>
+                    <Link 
+                      href="#sectors" 
+                      className="text-xs font-bold text-[#6DA7BF] hover:text-[#5B95AD] flex items-center gap-1 group"
+                    >
+                      <span>7 Core Sectors</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                    </Link>
+                  </div>
                 </div>
               </div>
             </div>
@@ -564,6 +662,86 @@ export default function IndustriesHubPage() {
       </section>
 
       {/* =========================================
+          3B. ALL 35 SPECIALIZED INDUSTRY MICRO-VERTICALS
+      ========================================= */}
+      <section id="micro-verticals" className="py-20 bg-[#070D16] border-b border-white/5 scroll-mt-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          <div className="max-w-3xl mx-auto text-center mb-16">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+              Complete Sector Directory
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-extrabold text-white mt-3">
+              35 Specialized Industry Micro-Verticals
+            </h2>
+            <p className="text-slate-300 text-sm sm:text-base mt-4 font-light leading-relaxed">
+              Every UK manufacturing process carries distinct electrical standards, hygiene directives, and machine safety rules. Explore all 35 dedicated vertical engineering blueprints across Phase 1 and Phase 2 below.
+            </p>
+          </div>
+
+          <div className="space-y-16">
+            {microVerticalClusters.map((clusterName) => {
+              const items = industryMicroVerticals.filter((v) => v.cluster === clusterName);
+              return (
+                <div key={clusterName} className="space-y-6">
+                  <div className="flex items-center justify-between border-b border-white/10 pb-3">
+                    <h3 className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2.5">
+                      <Layers className="w-5 h-5 text-[#6DA7BF]" />
+                      <span>{clusterName}</span>
+                    </h3>
+                    <span className="text-xs font-mono text-[#6DA7BF] bg-[#6DA7BF]/10 border border-[#6DA7BF]/20 px-2.5 py-1 rounded-full">
+                      {items.length} Verticals
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {items.map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        className="rounded-2xl bg-[#0C121C] border border-white/10 hover:border-[#6DA7BF]/50 overflow-hidden transition-all duration-300 group flex flex-col justify-between shadow-lg"
+                      >
+                        <div>
+                          <div className="relative h-44 w-full bg-[#090E16] overflow-hidden border-b border-white/10">
+                            <Image
+                              src={item.image}
+                              alt={`${item.title} - MASK Control Systems Ltd`}
+                              fill
+                              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                              className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-70" />
+                            <div className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0C121C]/85 backdrop-blur-md border border-white/10 text-[10px] font-mono font-semibold text-[#6DA7BF]">
+                              {item.badge}
+                            </div>
+                          </div>
+
+                          <div className="p-5">
+                            <h4 className="text-base sm:text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2 leading-snug">
+                              {item.title}
+                            </h4>
+                            <p className="text-xs text-slate-400 font-light leading-relaxed">
+                              {item.description}
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="px-5 pb-5 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-semibold text-[#6DA7BF]">
+                          <span>Explore Engineering Guide</span>
+                          <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+        </div>
+      </section>
+
+      {/* =========================================
           4. COMMON CHALLENGES WE SOLVE ACROSS SECTORS
       ========================================= */}
       <section className="py-20 bg-[#070D16]">
@@ -600,6 +778,86 @@ export default function IndustriesHubPage() {
                 </div>
               </div>
             ))}
+          </div>
+
+        </div>
+      </section>
+
+      {/* =========================================
+          3B. ALL 35 SPECIALIZED INDUSTRY MICRO-VERTICALS
+      ========================================= */}
+      <section id="micro-verticals" className="py-20 bg-[#070D16] border-b border-white/5 scroll-mt-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          <div className="max-w-3xl mx-auto text-center mb-16">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+              Complete Sector Directory
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-extrabold text-white mt-3">
+              35 Specialized Industry Micro-Verticals
+            </h2>
+            <p className="text-slate-300 text-sm sm:text-base mt-4 font-light leading-relaxed">
+              Every UK manufacturing process carries distinct electrical standards, hygiene directives, and machine safety rules. Explore all 35 dedicated vertical engineering blueprints across Phase 1 and Phase 2 below.
+            </p>
+          </div>
+
+          <div className="space-y-16">
+            {microVerticalClusters.map((clusterName) => {
+              const items = industryMicroVerticals.filter((v) => v.cluster === clusterName);
+              return (
+                <div key={clusterName} className="space-y-6">
+                  <div className="flex items-center justify-between border-b border-white/10 pb-3">
+                    <h3 className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2.5">
+                      <Layers className="w-5 h-5 text-[#6DA7BF]" />
+                      <span>{clusterName}</span>
+                    </h3>
+                    <span className="text-xs font-mono text-[#6DA7BF] bg-[#6DA7BF]/10 border border-[#6DA7BF]/20 px-2.5 py-1 rounded-full">
+                      {items.length} Verticals
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {items.map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        className="rounded-2xl bg-[#0C121C] border border-white/10 hover:border-[#6DA7BF]/50 overflow-hidden transition-all duration-300 group flex flex-col justify-between shadow-lg"
+                      >
+                        <div>
+                          <div className="relative h-44 w-full bg-[#090E16] overflow-hidden border-b border-white/10">
+                            <Image
+                              src={item.image}
+                              alt={`${item.title} - MASK Control Systems Ltd`}
+                              fill
+                              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                              className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-70" />
+                            <div className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0C121C]/85 backdrop-blur-md border border-white/10 text-[10px] font-mono font-semibold text-[#6DA7BF]">
+                              {item.badge}
+                            </div>
+                          </div>
+
+                          <div className="p-5">
+                            <h4 className="text-base sm:text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2 leading-snug">
+                              {item.title}
+                            </h4>
+                            <p className="text-xs text-slate-400 font-light leading-relaxed">
+                              {item.description}
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="px-5 pb-5 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-semibold text-[#6DA7BF]">
+                          <span>Explore Engineering Guide</span>
+                          <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
           </div>
 
         </div>
@@ -684,6 +942,86 @@ export default function IndustriesHubPage() {
       </section>
 
       {/* =========================================
+          3B. ALL 35 SPECIALIZED INDUSTRY MICRO-VERTICALS
+      ========================================= */}
+      <section id="micro-verticals" className="py-20 bg-[#070D16] border-b border-white/5 scroll-mt-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          <div className="max-w-3xl mx-auto text-center mb-16">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+              Complete Sector Directory
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-extrabold text-white mt-3">
+              35 Specialized Industry Micro-Verticals
+            </h2>
+            <p className="text-slate-300 text-sm sm:text-base mt-4 font-light leading-relaxed">
+              Every UK manufacturing process carries distinct electrical standards, hygiene directives, and machine safety rules. Explore all 35 dedicated vertical engineering blueprints across Phase 1 and Phase 2 below.
+            </p>
+          </div>
+
+          <div className="space-y-16">
+            {microVerticalClusters.map((clusterName) => {
+              const items = industryMicroVerticals.filter((v) => v.cluster === clusterName);
+              return (
+                <div key={clusterName} className="space-y-6">
+                  <div className="flex items-center justify-between border-b border-white/10 pb-3">
+                    <h3 className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2.5">
+                      <Layers className="w-5 h-5 text-[#6DA7BF]" />
+                      <span>{clusterName}</span>
+                    </h3>
+                    <span className="text-xs font-mono text-[#6DA7BF] bg-[#6DA7BF]/10 border border-[#6DA7BF]/20 px-2.5 py-1 rounded-full">
+                      {items.length} Verticals
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {items.map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        className="rounded-2xl bg-[#0C121C] border border-white/10 hover:border-[#6DA7BF]/50 overflow-hidden transition-all duration-300 group flex flex-col justify-between shadow-lg"
+                      >
+                        <div>
+                          <div className="relative h-44 w-full bg-[#090E16] overflow-hidden border-b border-white/10">
+                            <Image
+                              src={item.image}
+                              alt={`${item.title} - MASK Control Systems Ltd`}
+                              fill
+                              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                              className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-70" />
+                            <div className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0C121C]/85 backdrop-blur-md border border-white/10 text-[10px] font-mono font-semibold text-[#6DA7BF]">
+                              {item.badge}
+                            </div>
+                          </div>
+
+                          <div className="p-5">
+                            <h4 className="text-base sm:text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2 leading-snug">
+                              {item.title}
+                            </h4>
+                            <p className="text-xs text-slate-400 font-light leading-relaxed">
+                              {item.description}
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="px-5 pb-5 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-semibold text-[#6DA7BF]">
+                          <span>Explore Engineering Guide</span>
+                          <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+        </div>
+      </section>
+
+      {/* =========================================
           6. CROSS-LINKING CORE SERVICES HUB
       ========================================= */}
       <section className="py-20 bg-[#070D16]">
@@ -741,6 +1079,86 @@ export default function IndustriesHubPage() {
       </section>
 
       {/* =========================================
+          3B. ALL 35 SPECIALIZED INDUSTRY MICRO-VERTICALS
+      ========================================= */}
+      <section id="micro-verticals" className="py-20 bg-[#070D16] border-b border-white/5 scroll-mt-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          <div className="max-w-3xl mx-auto text-center mb-16">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+              Complete Sector Directory
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-extrabold text-white mt-3">
+              35 Specialized Industry Micro-Verticals
+            </h2>
+            <p className="text-slate-300 text-sm sm:text-base mt-4 font-light leading-relaxed">
+              Every UK manufacturing process carries distinct electrical standards, hygiene directives, and machine safety rules. Explore all 35 dedicated vertical engineering blueprints across Phase 1 and Phase 2 below.
+            </p>
+          </div>
+
+          <div className="space-y-16">
+            {microVerticalClusters.map((clusterName) => {
+              const items = industryMicroVerticals.filter((v) => v.cluster === clusterName);
+              return (
+                <div key={clusterName} className="space-y-6">
+                  <div className="flex items-center justify-between border-b border-white/10 pb-3">
+                    <h3 className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2.5">
+                      <Layers className="w-5 h-5 text-[#6DA7BF]" />
+                      <span>{clusterName}</span>
+                    </h3>
+                    <span className="text-xs font-mono text-[#6DA7BF] bg-[#6DA7BF]/10 border border-[#6DA7BF]/20 px-2.5 py-1 rounded-full">
+                      {items.length} Verticals
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {items.map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        className="rounded-2xl bg-[#0C121C] border border-white/10 hover:border-[#6DA7BF]/50 overflow-hidden transition-all duration-300 group flex flex-col justify-between shadow-lg"
+                      >
+                        <div>
+                          <div className="relative h-44 w-full bg-[#090E16] overflow-hidden border-b border-white/10">
+                            <Image
+                              src={item.image}
+                              alt={`${item.title} - MASK Control Systems Ltd`}
+                              fill
+                              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                              className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-70" />
+                            <div className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0C121C]/85 backdrop-blur-md border border-white/10 text-[10px] font-mono font-semibold text-[#6DA7BF]">
+                              {item.badge}
+                            </div>
+                          </div>
+
+                          <div className="p-5">
+                            <h4 className="text-base sm:text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2 leading-snug">
+                              {item.title}
+                            </h4>
+                            <p className="text-xs text-slate-400 font-light leading-relaxed">
+                              {item.description}
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="px-5 pb-5 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-semibold text-[#6DA7BF]">
+                          <span>Explore Engineering Guide</span>
+                          <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+        </div>
+      </section>
+
+      {/* =========================================
           7. CALL TO ACTION (Living Island Card)
       ========================================= */}
       <section className="px-3 sm:px-6 lg:px-8 py-16">
@@ -780,6 +1198,86 @@ export default function IndustriesHubPage() {
             <div className="pt-6 text-xs text-slate-500">
               Direct Engineering Consultation • Tailored Sector Scoping • Worldwide Deployment Reach
             </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* =========================================
+          3B. ALL 35 SPECIALIZED INDUSTRY MICRO-VERTICALS
+      ========================================= */}
+      <section id="micro-verticals" className="py-20 bg-[#070D16] border-b border-white/5 scroll-mt-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          <div className="max-w-3xl mx-auto text-center mb-16">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#6DA7BF] bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+              Complete Sector Directory
+            </span>
+            <h2 className="text-3xl sm:text-5xl font-extrabold text-white mt-3">
+              35 Specialized Industry Micro-Verticals
+            </h2>
+            <p className="text-slate-300 text-sm sm:text-base mt-4 font-light leading-relaxed">
+              Every UK manufacturing process carries distinct electrical standards, hygiene directives, and machine safety rules. Explore all 35 dedicated vertical engineering blueprints across Phase 1 and Phase 2 below.
+            </p>
+          </div>
+
+          <div className="space-y-16">
+            {microVerticalClusters.map((clusterName) => {
+              const items = industryMicroVerticals.filter((v) => v.cluster === clusterName);
+              return (
+                <div key={clusterName} className="space-y-6">
+                  <div className="flex items-center justify-between border-b border-white/10 pb-3">
+                    <h3 className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2.5">
+                      <Layers className="w-5 h-5 text-[#6DA7BF]" />
+                      <span>{clusterName}</span>
+                    </h3>
+                    <span className="text-xs font-mono text-[#6DA7BF] bg-[#6DA7BF]/10 border border-[#6DA7BF]/20 px-2.5 py-1 rounded-full">
+                      {items.length} Verticals
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {items.map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        className="rounded-2xl bg-[#0C121C] border border-white/10 hover:border-[#6DA7BF]/50 overflow-hidden transition-all duration-300 group flex flex-col justify-between shadow-lg"
+                      >
+                        <div>
+                          <div className="relative h-44 w-full bg-[#090E16] overflow-hidden border-b border-white/10">
+                            <Image
+                              src={item.image}
+                              alt={`${item.title} - MASK Control Systems Ltd`}
+                              fill
+                              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                              className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-[#0C121C] via-transparent to-transparent opacity-70" />
+                            <div className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#0C121C]/85 backdrop-blur-md border border-white/10 text-[10px] font-mono font-semibold text-[#6DA7BF]">
+                              {item.badge}
+                            </div>
+                          </div>
+
+                          <div className="p-5">
+                            <h4 className="text-base sm:text-lg font-bold text-white group-hover:text-[#6DA7BF] transition-colors mb-2 leading-snug">
+                              {item.title}
+                            </h4>
+                            <p className="text-xs text-slate-400 font-light leading-relaxed">
+                              {item.description}
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="px-5 pb-5 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-semibold text-[#6DA7BF]">
+                          <span>Explore Engineering Guide</span>
+                          <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
           </div>
 
         </div>

@@ -50,6 +50,7 @@ import {
   Wind
 } from "lucide-react";
 import { industriesList } from "@/data/navigation";
+import SubSectorCrossLinks from "@/components/industries/SubSectorCrossLinks";
 
 export const metadata: Metadata = {
   title: "Pharma & Medical Automation: GAMP 5 & 21 CFR Part 11",
@@ -1154,6 +1155,14 @@ export default function PharmaceuticalMedicalAutomationPage() {
               </div>
             </Link>
           </div>
+
+          <SubSectorCrossLinks
+            slugs={[
+              "pharmaceutical-formulation-blending",
+              "paints-inks-industrial-coatings"
+            ]}
+            startIndex={3}
+          />
         </div>
       </section>
 

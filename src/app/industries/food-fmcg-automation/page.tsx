@@ -39,6 +39,7 @@ import {
   Flame
 } from "lucide-react";
 import { industriesList } from "@/data/navigation";
+import SubSectorCrossLinks from "@/components/industries/SubSectorCrossLinks";
 
 export const metadata: Metadata = {
   title: "Food & FMCG Automation: Hygienic Control Panels UK",
@@ -1035,6 +1036,16 @@ export default function FoodFmcgAutomationPage() {
               </div>
             </Link>
           </div>
+
+          <SubSectorCrossLinks
+            slugs={[
+              "meat-poultry-seafood-processing",
+              "confectionery-chocolate-manufacturing",
+              "grain-handling-milling-feed-processing",
+              "cold-storage-industrial-refrigeration"
+            ]}
+            startIndex={7}
+          />
         </div>
       </section>
 

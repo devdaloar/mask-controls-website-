@@ -50,6 +50,7 @@ import {
   ScanEye
 } from "lucide-react";
 import { industriesList } from "@/data/navigation";
+import SubSectorCrossLinks from "@/components/industries/SubSectorCrossLinks";
 
 export const metadata: Metadata = {
   title: "Automotive Automation for Tier 2 & Tier 3 Suppliers",
@@ -1132,6 +1133,18 @@ export default function AutomotiveAutomationPage() {
               </div>
             </Link>
           </div>
+
+          <SubSectorCrossLinks
+            slugs={[
+              "metal-stamping-pressing-forming",
+              "cnc-machining-flexible-cells",
+              "aggregate-quarry-crushing-plants",
+              "asphalt-concrete-batching-plants",
+              "brick-tile-ceramic-kiln-automation",
+              "glass-bottle-container-manufacturing"
+            ]}
+            startIndex={3}
+          />
         </div>
       </section>
 

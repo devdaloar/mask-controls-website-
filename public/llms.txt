@@ -1,0 +1,112 @@
+# MASK Control Systems Limited (maskcontrols.com)
+
+> Specialist UK industrial automation systems integrator, bespoke electrical control panel manufacturer (BS 7671 / BS EN 61439 Form 1 to Form 4 / BS EN 60204-1), and certified multi-platform PLC / SCADA software engineering partner.
+> Headquarters: Unit 11, Simmonds Place, Kingsmill Industrial Estate, Saunders Way, Cullompton, Devon, EX15 1BS, United Kingdom.
+> Direct Engineering Phone: +44 7412 999343 | Email: sales@maskcontrols.com | Service Availability: 24/7 UK & Worldwide Deployment.
+
+## Core Engineering Services
+- [All Services Hub](https://maskcontrols.com/services/): Overview of turnkey mechanical, electrical, control panel, and software integration services.
+- [Automation & Bespoke Machinery](https://maskcontrols.com/automation/): Turnkey automated production machines, robotic cells, and line upgrades.
+- [Electrical Control Panel Design & Build](https://maskcontrols.com/electrical-control-panel-design/): Bespoke LV switchboards, Form 4 Type 2-7 MCCs, ATEX Ex d/p cabinets, and IP69K 316L stainless enclosures.
+- [PLC Programming & Software](https://maskcontrols.com/plc-programming/): Multi-platform PLC, HMI, SCADA, motion control, and failsafe safety logic.
+- [Design & Build Services](https://maskcontrols.com/design-build-services/): End-to-end 3D mechanical CAD, EPLAN electrical schematics, panel manufacture, and commissioning.
+- [Systems Integration](https://maskcontrols.com/systems-integration/): Multi-vendor PROFINET, EtherNet/IP, Modbus TCP, OPC UA, and MES/ERP plant floor connectivity.
+- [Installation & Commissioning](https://maskcontrols.com/installation-commissioning/): On-site UK/global installation, I/O verification, FAT/SAT testing, and handover documentation.
+- [Remote Monitoring & Telemetry](https://maskcontrols.com/remote-monitoring/): Secure IIoT cloud SCADA dashboards, RTU telemetry, and IEC 62443 hardened remote access.
+- [Service, Breakdown & 24/7 Support](https://maskcontrols.com/service-and-breakdown/): Rapid breakdown dispatch, fault finding, and preventative maintenance SLAs.
+
+## Supported PLC Platforms
+- [Siemens PLC Systems](https://maskcontrols.com/siemens-plc/): TIA Portal, S7-1200, S7-1500, S7-300/400 migrations, WinCC, PROFINET, PROFIsafe.
+- [Allen-Bradley / Rockwell PLC](https://maskcontrols.com/allen-bradley-plc/): ControlLogix, CompactLogix, GuardLogix, Studio 5000, FactoryTalk View, EtherNet/IP.
+- [Schneider Electric PLC](https://maskcontrols.com/schneider-electric-plc/): Modicon M221, M241, M251, M262, M580, EcoStruxure Machine Expert & Control Expert.
+- [ABB PLC Systems](https://maskcontrols.com/abb-plc/): AC500, AC500-eCo, AC500-XC extreme environments, Automation Builder.
+- [Omron PLC Systems](https://maskcontrols.com/omron-plc/): Sysmac Studio NJ/NX, CJ2, EtherCAT servo motion, FH vision integration.
+- [Delta Automation PLC](https://maskcontrols.com/delta-automation-plc/): DVP, AS Series modular PLCs, DOP HMIs, ASDA servo drives.
+- [Phoenix Contact PLCnext](https://maskcontrols.com/phoenix-contact-plc/): PLCnext Engineer, Axioline I/O, SafetyBridge, IIoT edge computing.
+- [Mitsubishi Electric PLC](https://maskcontrols.com/mitsubishi-plc/): MELSEC iQ-R, iQ-F, FX5U/FX3U, GX Works3, GOT2000 HMIs, CC-Link IE.
+- [Unitronics PLC Integration](https://maskcontrols.com/unitronics-plc/): UniStream, Vision all-in-one PLC + HMI systems.
+
+## Industries We Serve (7 Core Sectors & 35 Specialized Micro-Verticals)
+- [Industries Hub Directory](https://maskcontrols.com/industries/)
+
+### Core Sectors
+- [Food & FMCG Automation](https://maskcontrols.com/industries/food-fmcg-automation/)
+- [Aerospace & Defence Automation](https://maskcontrols.com/industries/aerospace-defence/)
+- [Pharmaceutical & Medical Automation](https://maskcontrols.com/industries/pharmaceutical-medical/)
+- [Marine Automation Systems](https://maskcontrols.com/industries/marine-automation-systems/)
+- [Automotive Automation (Tier 2/3)](https://maskcontrols.com/industries/automotive-automation-for-tier-2-3-suppliers/)
+- [Logistics & Warehousing Automation](https://maskcontrols.com/industries/logistics-warehousing-automation-solutions/)
+- [Water & Utilities Automation](https://maskcontrols.com/industries/water-utilities-automation-solutions/)
+
+### Specialized Food, Beverage & Cold Chain Verticals
+- [Dairy & Milk Processing Automation](https://maskcontrols.com/industries/dairy-milk-processing-automation/)
+- [Craft Brewing & Distilling Automation](https://maskcontrols.com/industries/brewing-distilling-automation/)
+- [Industrial Bakery Automation](https://maskcontrols.com/industries/industrial-bakery-automation/)
+- [Meat, Poultry & Seafood Processing](https://maskcontrols.com/industries/meat-poultry-seafood-processing/)
+- [Confectionery & Chocolate Manufacturing](https://maskcontrols.com/industries/confectionery-chocolate-manufacturing/)
+- [Grain Handling, Milling & Feed Processing](https://maskcontrols.com/industries/grain-handling-milling-feed-processing/)
+- [Cold Storage & Industrial Refrigeration](https://maskcontrols.com/industries/cold-storage-industrial-refrigeration/)
+- [Plastics & Polymer Extrusion Lines](https://maskcontrols.com/industries/plastics-polymer-extrusion-lines/)
+
+### Specialized Pharma, Chemicals & Cleanroom Verticals
+- [Pharmaceutical Formulation & Blending](https://maskcontrols.com/industries/pharmaceutical-formulation-blending/)
+- [Specialty Chemicals & Exd Batch Reactions](https://maskcontrols.com/industries/specialty-chemicals-batch-reactions/)
+- [Paints, Resins & Industrial Coatings](https://maskcontrols.com/industries/paints-inks-industrial-coatings/)
+- [Cleanroom HVAC & Pressure Cascades](https://maskcontrols.com/industries/cleanroom-hvac-pressure-cascades/)
+
+### Specialized Energy, Water & Critical Infrastructure Verticals
+- [Battery Energy Storage Systems (BESS) SCADA](https://maskcontrols.com/industries/bess-battery-storage-scada/)
+- [Municipal Clean Water Treatment](https://maskcontrols.com/industries/municipal-clean-water-treatment/)
+- [Industrial Wastewater & Effluent Treatment](https://maskcontrols.com/industries/industrial-wastewater-effluent-treatment/)
+- [Biomass & Waste-to-Energy Combustion](https://maskcontrols.com/industries/biomass-waste-to-energy-combustion/)
+- [Data Centre Chiller Plant Automation](https://maskcontrols.com/industries/data-centre-chiller-plant-automation/)
+- [Data Centre Emergency Power & ATS](https://maskcontrols.com/industries/data-centre-emergency-power-ats/)
+
+### Specialized Automotive, CNC & Heavy Materials Verticals
+- [Automotive Press Line Automation](https://maskcontrols.com/industries/automotive-press-line-automation/)
+- [EV Battery Pack & Module Assembly](https://maskcontrols.com/industries/ev-battery-pack-assembly/)
+- [Metal Stamping, Pressing & Forming](https://maskcontrols.com/industries/metal-stamping-pressing-forming/)
+- [CNC Machining & Flexible Cells (FMS)](https://maskcontrols.com/industries/cnc-machining-flexible-cells/)
+- [Aggregate, Quarry & Crushing Plants](https://maskcontrols.com/industries/aggregate-quarry-crushing-plants/)
+- [Asphalt & Concrete Batching Plants](https://maskcontrols.com/industries/asphalt-concrete-batching-plants/)
+- [Brick, Tile & Ceramic Kiln Automation](https://maskcontrols.com/industries/brick-tile-ceramic-kiln-automation/)
+- [Glass Bottle & Container Manufacturing](https://maskcontrols.com/industries/glass-bottle-container-manufacturing/)
+
+### Specialized Aerospace, Marine, Logistics & Commercial Verticals
+- [Aerospace Surface Treatment & Plating](https://maskcontrols.com/industries/aerospace-surface-treatment-plating/)
+- [Marine Winch, Crane & Deck Machinery](https://maskcontrols.com/industries/marine-winch-crane-deck-machinery/)
+- [Automated Storage & Retrieval Systems (ASRS)](https://maskcontrols.com/industries/asrs-automated-storage-retrieval/)
+- [Commercial Packaging & Cartoning](https://maskcontrols.com/industries/commercial-packaging-cartoning/)
+- [End-of-Line Robotic Palletising](https://maskcontrols.com/industries/robotic-palletising-automation/)
+- [Corrugated Board & Carton Converting](https://maskcontrols.com/industries/corrugated-board-carton-converting/)
+- [Commercial Print, Binding & Finishing](https://maskcontrols.com/industries/commercial-print-binding-finishing/)
+- [Commercial Laundry & Textile Finishing](https://maskcontrols.com/industries/commercial-laundry-textile-finishing/)
+- [Timber Processing, Sawmills & Kiln Drying](https://maskcontrols.com/industries/timber-processing-sawmills-kiln-drying/)
+
+## Technical Engineering Blog & Standards Guides
+- [Technical Blog Archive](https://maskcontrols.com/blog/)
+- [Industrial Cybersecurity & IEC 62443 UK Guide](https://maskcontrols.com/blog/industrial-cybersecurity-iec-62443-ot-plc-protection-guide/)
+- [Top 10 PLC System Integrators & Control Panel Builders in the UK](https://maskcontrols.com/blog/top-plc-system-integrators-uk/)
+- [How Industrial Automation Boosts Output & Cuts Downtime](https://maskcontrols.com/blog/industrial-automation-reduce-downtime-factory-output/)
+- [6 Key Benefits of Legacy PLC Migration for UK Manufacturers](https://maskcontrols.com/blog/legacy-plc-migration-benefits-uk-manufacturers/)
+- [How to Choose a Bespoke Control Panel Manufacturer in the UK](https://maskcontrols.com/blog/how-to-choose-control-panel-manufacturer-uk/)
+- [Control Panel Forms of Separation (BS EN 61439-2 Form 1 to Form 4)](https://maskcontrols.com/blog/control-panel-forms-of-separation-bs-en-61439-guide/)
+- [EMC & Noise Mitigation in VFD Control Panels (BS EN 61800-3)](https://maskcontrols.com/blog/vfd-emc-noise-mitigation-grounding-shielding-guide/)
+- [Short-Circuit Current Ratings (SCCR) & Fault Level Calculations (BS EN 61439-1)](https://maskcontrols.com/blog/control-panel-sccr-fault-level-calculation-guide/)
+- [ATEX & DSEAR Hazardous Area Control Panel Design Guide](https://maskcontrols.com/blog/atex-dsear-hazardous-area-control-panel-design-guide/)
+- [Multi-Vendor PLC Integration: PROFINET & EtherNet/IP Guide](https://maskcontrols.com/blog/multi-vendor-plc-integration-profinet-ethernet-ip-guide/)
+- [Control Panel Thermal Management & Enclosure Cooling Guide](https://maskcontrols.com/blog/control-panel-thermal-management-cooling-guide/)
+- [Safety PLC vs Safety Relay (ISO 13849-1 & IEC 62061)](https://maskcontrols.com/blog/safety-plc-vs-safety-relay-iso-13849-guide/)
+- [IP66 vs IP69K Hygienic Control Panel Design Guide](https://maskcontrols.com/blog/ip66-vs-ip69k-hygienic-control-panel-design-guide/)
+- [Industrial Control Panel Standards in the UK (BS 7671 & EN 60204-1)](https://maskcontrols.com/blog/industrial-control-panel-standards-bs-7671-en-60204-1-guide/)
+- [Legacy PLC Migration Strategy Guide](https://maskcontrols.com/blog/legacy-plc-migration-strategy-guide/)
+- [Siemens TIA Portal vs Allen-Bradley Studio 5000 UK Guide](https://maskcontrols.com/blog/siemens-tia-portal-vs-allen-bradley-studio-5000-guide/)
+- [Why UK Manufacturers Are Outsourcing PLC Work](https://maskcontrols.com/blog/why-uk-manufacturers-are-outsourcing-plc-work/)
+- [Industrial Automation Systems & Bespoke PLC Solutions](https://maskcontrols.com/blog/industrial-automation-systems-plc-solutions/)
+
+## Company & Contact
+- [About MASK Control Systems Ltd](https://maskcontrols.com/about/)
+- [Featured Case Studies & Projects](https://maskcontrols.com/projects/)
+- [Client Testimonials](https://maskcontrols.com/testimonials/)
+- [Contact Us & Request a Quotation](https://maskcontrols.com/contact/)
+- [Privacy Policy](https://maskcontrols.com/privacy-policy/)
